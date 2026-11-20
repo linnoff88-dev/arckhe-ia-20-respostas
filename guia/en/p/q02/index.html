@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How can I get Codex to manage Claude? Do I need an API integration? — AI in Practice</title>
+<meta name="description" content="No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.">
+<meta property="og:title" content="How can I get Codex to manage Claude? Do I need an API integration? — AI in Practice">
+<meta property="og:description" content="No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.">
+<meta property="og:image" content="https://inematds.github.io/ia-20-respostas/guia/assets/img/q02.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ia-20-respostas/guia/p/q02/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/ia-20-respostas/guia/en/p/q02/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/ia-20-respostas/guia/es/p/q02/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#854d0e;--amb2:#a16207;--sky:#0369a1;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+body.light .hero .glow{opacity:.5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+a{color:var(--amb);text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.mut{color:var(--mut)}.amb{color:var(--amb)}
+body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+.chip{display:inline-block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+body.light nav{background:rgba(246,247,249,.85)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
+nav .sep{color:var(--mut);opacity:.45}
+nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
+.lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+.lang a{color:var(--mut);padding:.2em .45em;border-radius:6px}.lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
+.tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+.btn{display:inline-block;background:#FACC15;color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+@media(max-width:860px){nav .links a.sec{display:none}}
+@media(max-width:560px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap}nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between}nav .btn{padding:.45em .7em;font-size:.82rem}.tgl{width:34px;height:34px}}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(250,204,21,.16),transparent 70%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:70px 22px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;letter-spacing:-.025em}
+.hero p.lead{font-size:1.15rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:38ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+.hero figure img{width:100%;height:auto;display:block}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:44px 22px}}
+.resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+.resumo p{font-size:1.1rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+.grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g4{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.g2,.g4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+a.card{color:var(--txt);transition:border-color .2s,transform .2s}a.card:hover{border-color:var(--amb);transform:translateY(-2px)}
+.card h3{font-size:1.02rem;margin-bottom:.4em}.card p{color:var(--mut);font-size:.92rem;margin:0}
+.card .ic{font-size:1.4rem;display:block;margin-bottom:.4em}
+.card .n{font-family:Sora;font-size:.75rem;color:var(--amb);letter-spacing:.1em;text-transform:uppercase}
+.big{margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line)}.big img{width:100%;display:block}
+.rapido ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;counter-reset:q}
+@media(max-width:760px){.rapido ol{grid-template-columns:1fr}}
+.rapido li{counter-increment:q;display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.rapido li:before{content:counter(q,decimal-leading-zero);font-family:Sora;font-weight:800;color:var(--amb);font-size:.95rem}
+.rapido a{color:var(--txt);font-weight:600;font-family:Sora;font-size:.95rem;line-height:1.35}.rapido a:hover{color:var(--amb)}
+.rapido span{display:block;color:var(--mut);font-size:.9rem;margin-top:.25em}
+.rapido span a.det{display:inline;font-family:Inter;font-weight:600;font-size:.85rem;color:var(--amb);white-space:nowrap}
+.sec-h{display:flex;align-items:center;gap:12px;margin-bottom:1.6em}.sec-h .ic{font-size:1.8rem}
+.q{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:34px;padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:70px}
+.q:first-of-type{border-top:none}
+@media(max-width:880px){.q{grid-template-columns:1fr;gap:20px}}
+.q figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:var(--bg2)}
+.q figure img{width:100%;height:100%;object-fit:cover;display:block}
+.q .side{position:sticky;top:80px;align-self:start;display:flex;flex-direction:column;gap:16px}
+@media(max-width:880px){.q .side{position:static;order:2}}
+.q h3{font-size:clamp(1.2rem,2.4vw,1.5rem);font-weight:800;letter-spacing:-.015em;margin:.35em 0 .8em}
+.q .curta{background:rgba(250,204,21,.08);border:1px solid rgba(250,204,21,.35);border-left:4px solid #FACC15;border-radius:12px;padding:14px 16px;font-weight:600;font-size:1.04rem}
+body.light .q .curta{background:#fff8d6;border-color:#f3d97a}
+.q .curta small{display:block;font-family:Sora;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amb);font-weight:600;margin-bottom:.3em}
+.q .lbl{font-family:Sora;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600;margin:1.4em 0 .4em}
+.q .texto p{margin:.5em 0;max-width:68ch}
+.q ul.pontos{margin:.4em 0 0;padding:0;list-style:none}
+.q ul.pontos li{padding:.35em 0 .35em 1.6em;position:relative}
+.q ul.pontos li:before{content:"→";position:absolute;left:0;color:var(--amb);font-weight:700}
+.diag{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;overflow:hidden}
+.diag .dt{font-family:Sora;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:12px}
+.diag [data-i]{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease;transition-delay:calc(var(--i)*220ms)}
+.diag.vis [data-i]{opacity:1;transform:none}
+/* fluxo */
+.df{display:flex;flex-direction:column;gap:0}
+.df .st{display:flex;align-items:center;gap:12px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:Sora;font-weight:600;font-size:.9rem}
+.df .st b{flex:0 0 26px;height:26px;border-radius:8px;background:#FACC15;color:#1a1206;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+.df .ar{height:22px;width:2px;margin-left:24px;background:repeating-linear-gradient(to bottom,var(--amb) 0 4px,transparent 4px 8px);background-size:2px 8px;animation:dash 1s linear infinite}
+@keyframes dash{to{background-position:0 8px}}
+/* compara */
+.dc{display:grid;gap:12px}.dc.c2{grid-template-columns:1fr 1fr}.dc.c3{grid-template-columns:1fr 1fr 1fr}
+@media(max-width:520px){.dc.c2,.dc.c3{grid-template-columns:1fr}}
+.dc .col{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
+.dc .col h4{margin:0 0 .5em;font-family:Sora;font-size:.92rem;display:flex;gap:6px;align-items:center}
+.dc .col.bom{border-color:var(--ok)}.dc .col.bom h4 .t{color:var(--ok)}
+.dc .col.alerta{border-color:var(--bad)}.dc .col.alerta h4 .t{color:var(--bad)}
+.dc .col ul{margin:0;padding:0;list-style:none;font-size:.88rem;color:var(--mut)}
+.dc .col li{padding:.25em 0}
+/* camadas */
+.dl{display:flex;justify-content:center}
+.dl .ly{border:1px dashed var(--line);border-radius:16px;padding:26px 12px 12px;position:relative;width:100%;text-align:center}
+.dl .ly>span{position:absolute;top:6px;left:0;right:0;font-family:Sora;font-size:.8rem;font-weight:600;color:var(--mut)}
+.dl .core{border:none;padding:16px;background:#FACC15;color:#1a1206;border-radius:12px;font-family:Sora;font-weight:800;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(250,204,21,.12)}}
+/* ciclo */
+.dy{position:relative;width:min(340px,100%);aspect-ratio:1;margin:0 auto}
+.dy .ring{position:absolute;inset:18%;border:2px dashed var(--line);border-radius:50%}
+.dy .orb{position:absolute;inset:18%;animation:spin 6s linear infinite}
+.dy .orb:after{content:"";position:absolute;top:-7px;left:calc(50% - 7px);width:14px;height:14px;border-radius:50%;background:#FACC15;box-shadow:0 0 14px #FACC15}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dy .nd{position:absolute;width:40%;translate:-50% -50%;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:7px 8px;font-family:Sora;font-weight:600;font-size:.78rem;text-align:center;line-height:1.25}
+.dy .nd b{color:var(--amb)}
+/* tempo */
+.dtm{position:relative;display:grid;gap:10px}
+.dtm .mk{display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px;align-items:start}
+.dtm .mk i{width:16px;height:16px;border-radius:50%;border:3px solid #FACC15;margin-top:4px;background:var(--bg)}
+.dtm .mk:last-child i{border-style:dashed}
+.dtm .mk strong{font-family:Sora;display:block}.dtm .mk span{color:var(--mut);font-size:.88rem}
+/* barras */
+.db .br{margin:8px 0}.db .br .l{display:flex;justify-content:space-between;font-size:.86rem;font-family:Sora;font-weight:600}
+.db .br .tr{height:14px;background:var(--bg2);border-radius:999px;overflow:hidden;margin-top:4px}
+.db .br .fl{height:100%;width:0;background:#FACC15;border-radius:999px;transition:width 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*250ms)}
+.db .br:nth-child(3) .fl{background:var(--ok)}
+.diag.vis .db .fl{width:var(--w)}
+.db .nota{margin-top:10px;font-size:.86rem;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){.diag [data-i]{opacity:1;transform:none;transition:none}.df .ar,.dy .orb,.dl .core{animation:none}.db .fl{width:var(--w)!important;transition:none}}
+.aviso{border:1px solid var(--line);border-left:4px solid var(--bad);border-radius:12px;padding:14px 16px;color:var(--mut);font-size:.92rem;margin-top:22px}
+.topo{display:inline-block;margin-top:10px;font-size:.85rem;color:var(--mut)}
+footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:3px}
+/* detalhe + relacionados */
+.q .acoes{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:1.4em}
+.btn.mais{font-size:.92rem}
+ul.rel{list-style:none;margin:.4em 0 0;padding:0;display:grid;gap:8px}
+ul.rel li a{display:flex;gap:10px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;color:var(--txt);transition:border-color .2s}
+ul.rel li a:hover{border-color:var(--amb)}
+ul.rel .tp{flex:0 0 auto;font-family:Sora;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#1a1206;background:#FACC15;border-radius:6px;padding:.15em .5em}
+ul.rel .tp.curso{background:var(--sky);color:#04121c}
+ul.rel .nm{font-family:Sora;font-weight:600;font-size:.92rem}
+ul.rel .ds{display:block;color:var(--mut);font-size:.86rem;font-weight:400;font-family:Inter;margin-top:.15em}
+.rel-vazio,.rel-nota{color:var(--mut);font-size:.88rem;margin:.4em 0 0}
+.det{max-width:820px;margin:0 auto;padding:0 22px}
+.det .volta{display:inline-block;margin:28px 0 18px;color:var(--mut);font-size:.9rem}.det .volta:hover{color:var(--amb)}
+.det h1{font-size:clamp(1.7rem,4.4vw,2.5rem);font-weight:800;letter-spacing:-.02em;margin:.35em 0 .7em}
+.det .curta{background:rgba(250,204,21,.08);border:1px solid rgba(250,204,21,.35);border-left:4px solid #FACC15;border-radius:12px;padding:14px 16px;font-weight:600;font-size:1.06rem}
+body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
+.det .curta small{display:block;font-family:Sora;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amb);font-weight:600;margin-bottom:.3em}
+.det figure{margin:24px 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:var(--bg2)}
+.det figure img{width:100%;height:100%;object-fit:cover;display:block}
+.det .intro{font-size:1.12rem;line-height:1.7}
+.det h2{font-size:clamp(1.25rem,2.8vw,1.55rem);font-weight:800;letter-spacing:-.015em;margin:1.8em 0 .5em}
+.det p{margin:.6em 0;max-width:70ch}
+.det .lbl{font-family:Sora;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600;margin:2em 0 .5em}
+.det .ex{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:12px;padding:14px 16px;margin:1em 0}
+.det .ex small{display:block;font-family:Sora;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);font-weight:600;margin-bottom:.3em}
+.det ol.passos{counter-reset:p;list-style:none;padding:0;margin:.4em 0}
+.det ol.passos li{counter-increment:p;position:relative;padding:.55em 0 .55em 2.6em;border-bottom:1px solid var(--line)}
+.det ol.passos li:before{content:counter(p);position:absolute;left:0;top:.5em;width:1.8em;height:1.8em;border-radius:8px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.det ul.erros,.det ul.pontos{list-style:none;padding:0;margin:.4em 0}
+.det ul.erros li,.det ul.pontos li{position:relative;padding:.4em 0 .4em 1.7em}
+.det ul.erros li:before{content:"✗";position:absolute;left:0;color:var(--bad);font-weight:700}
+.det ul.pontos li:before{content:"→";position:absolute;left:0;color:var(--amb);font-weight:700}
+.det .diag{margin:1.4em 0}
+.det .pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:40px 0 50px}
+.det .pn a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--txt);font-family:Sora;font-weight:600;font-size:.9rem;line-height:1.35}
+.det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
+.det .pn a.nx{text-align:right;grid-column:2}
+@media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
+</style>
+</head>
+<body><nav><div class="wrap">
+  <a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a>
+  <span class="sep">|</span>
+  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <div class="links">
+    <a class="sec" href="../../#rapido">Questions</a>
+    <span class="lang"><a href="../../../p/q02/">PT</a><a class="on" href="../../../en/p/q02/">EN</a><a href="../../../es/p/q02/">ES</a></span>
+    <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
+    <a class="btn" href="https://github.com/inematds/ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></nav>
+<main class="det">
+  <a class="volta" href="../../#q02">← All questions</a><br>
+  <span class="chip">Question 02 · 🖥️ Tools and desktop workflows</span>
+  <h1>How can I get Codex to manage Claude? Do I need an API integration?</h1>
+  <div class="curta"><small>Short answer</small>No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.</div>
+  <figure><img src="../../../assets/img/q02.jpg" alt="Illustration for question 2: How can I get Codex to manage Claude? Do I need an API integration?" width="1280" height="720"></figure>
+  <p class="intro">Having one agent supervise another sounds like something for programmers, with API integration. In practice, you can set it up with both apps open side by side, as long as you manage the context and security.</p>
+  <div class="lbl">The answer</div><p>With both apps open, you can ask Codex to keep an eye on Claude: check what it produced, navigate, answer a question, open another session, or unblock something that stalled overnight.</p><p>What makes this work is the context you provide: the goal and the decisions you would make in Claude&#x27;s place.</p><p>Note: to interact with the screen, Codex needs permission to control the computer (mouse, keyboard, and windows). Grant that permission only on a machine and account with no sensitive data open, and supervise the first few sessions.</p><p>You can also coordinate the two through the command line, but the desktop apps get the job done without adding another system to maintain.</p>
+  <h2>How it works without an API</h2><p>An API (a direct connection between programs through code) isn’t needed here. Codex uses computer control: it sees the screen, moves the mouse, types, and switches windows, as a person would.</p><p>That lets it read Claude’s response, type the next instruction, approve a step, or open a new session when the previous one gets stuck.</p><h2>Context is what makes the difference</h2><p>Codex can make good decisions only if it knows what you want. Before leaving it on its own, write down the goal, what counts as done, and how it should handle the most likely questions.</p><p>Example: if Claude asks you to choose between two options, pick the simpler one; if it asks to delete files, stop and let me know. The clearer these rules are, the less the supervisor has to improvise.</p><h2>Security comes first</h2><p>Computer control is a powerful permission. The agent can click anything that’s open: email, banking, company folders. So use a separate computer or user account, with no sensitive data open and no passwords saved in the browser.</p><p>For the first few runs, watch the screen and stop it at the first sign of unusual behavior.</p><h2>When to switch to the terminal</h2><p>If coordinating the agents becomes part of your daily routine, the CLI (command-line interface, where programs receive instructions as text) may be worth using. It’s more predictable than clicking around the screen, but you’ll need to build and maintain scripts. To get started, the desktop apps are enough.</p>
+  <div class="ex"><small>An example</small>Imagine an analyst who has Claude organize system documentation overnight. He asks Codex to check at intervals whether Claude has stopped with a question, respond according to the rules in the goal file, and record what it did. In the morning, the analyst reads the notes before checking the result.</div>
+  <div class="diag"><div class="dt">The idea in one image</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>You provide the context</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Codex observes the screen</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Claude does the work</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Codex checks and unblocks</div></div></div>
+  <div class="lbl">In practice</div><ol class="passos"><li>Prepare a separate user account or computer, with no sensitive data open.</li><li>Write the goal, completion criteria, and decision rules in a file.</li><li>Open both apps and give the file to each of them.</li><li>Give Codex computer control permission only in that account.</li><li>Monitor the first runs and adjust the rules wherever it hesitated.</li><li>Ask Codex to record what it did so you can review it later.</li></ol>
+  <div class="lbl">Common mistakes</div><ul class="erros"><li>Giving it computer control on your main computer: one wrong click can affect real data.</li><li>Just saying “take care of Claude”: without criteria, the supervisor is guessing.</li><li>Leaving it unsupervised the first time: problems are most likely to show up at the beginning.</li></ul>
+  <div class="lbl">Key takeaway</div><ul class="pontos"><li>No API: one agent looks at the other&#x27;s screen.</li><li>Explain the goal and your decision criteria.</li><li>Computer control is a powerful permission: use it carefully.</li></ul>
+  <div class="lbl">INEMA projects and courses about this</div><ul class="rel"><li><a href="https://inematds.github.io/use-both-claude-codex/guia/en/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">use-both-claude-codex</span><span class="ds">Six workflows for using Claude and Codex together: one plans, the other reviews.</span></span></a></li><li><a href="https://inematds.github.io/astra-computer-use/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Computer Use com o GPT-6 Astra</span><span class="ds">How AI operates programs through the screen when there’s no API.</span></span></a></li><li><a href="https://inematds.github.io/agente-claude-codex/guia/en/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">agente-claude-codex</span><span class="ds">Make your setup model-independent: CLAUDE.md becomes AGENTS.md.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p>
+  <nav class="pn" aria-label="Questions"><a class="pv" href="../q01/"><small>← Previous question</small>Is it worth using an app that controls all your agents from your phone?</a><a class="nx" href="../q03/"><small>Next question →</small>With desktop apps this good, when is the terminal still worth using?</a></nav>
+</main>
+<footer><div class="wrap">
+  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
+  <p style="margin-top:18px">AI in Practice · Free, open content from INEMA.CLUB · <a href="https://github.com/inematds/ia-20-respostas">inematds/ia-20-respostas</a> · <a href="https://inema.club">INEMA.CLUB</a></p>
+</div></footer>
+<script>
+(function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
+if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
+t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
+var ds=document.querySelectorAll('.diag');
+if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
+ds.forEach(function(d){io.observe(d)});})();
+</script>
+</body>
+</html>

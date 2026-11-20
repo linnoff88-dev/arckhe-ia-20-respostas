@@ -1,0 +1,1715 @@
+{
+ "lang": "en",
+ "ui": {
+  "title": "AI in Practice: 20 Answers — Tools, Consulting, Security, and Local Models",
+  "description": "20 questions people working with AI are asking today, answered with short explanations, images, and animated illustrations: desktop workflows, consulting, fundraising, security, and local models.",
+  "brand": "AI in Practice",
+  "nav_secoes": "Sections",
+  "nav_perguntas": "Questions",
+  "nav_ferramentas": "Tools",
+  "toggle": "Switch theme",
+  "hero_chip": "20 questions · 8 topics",
+  "hero_titulo": "AI in Practice: <span class=\"amb\">20 Answers</span>, Straight to the Point",
+  "hero_lead": "Tools on your computer, consulting, money, security, and local models — each answer with short text, an animated illustration, and a detailed explanation page.",
+  "cta1": "See the questions",
+  "cta2": "View on GitHub",
+  "hero_alt": "AI in Practice banner: 20 answers",
+  "resumo_chip": "In brief",
+  "resumo": "This page brings together 20 questions that come up every week among people who work with artificial intelligence: how to organize tools on a computer, where service opportunities are, how much money to raise, how to test security responsibly, and which model to run on your own machine. Each question has a short answer for people in a hurry, an explanation for those who want to understand, an image, and an animated illustration that sums up the idea. Anyone who wants to go deeper can open the detailed explanation for each question, with an example, step-by-step instructions, common mistakes, and INEMA projects and courses on the topic. There’s nothing to install: just read in order or jump to the topic that interests you.",
+  "secoes_chip": "The 8 topics",
+  "secoes_titulo": "Choose where to start",
+  "secoes_sub": "The questions are grouped into eight topics. Tap a topic to jump straight to its questions.",
+  "grade_alt": "The eight topics covered in the 20 answers",
+  "rapido_chip": "In a hurry?",
+  "rapido_titulo": "All 20 answers in one line",
+  "rapido_sub": "Read only the short answer. Tap a question to see the full answer on this page, or tap “details” to open the detailed explanation.",
+  "curta": "Short answer",
+  "explica": "The explanation",
+  "guardar": "Key takeaway",
+  "ilustra": "The idea in one image",
+  "pergunta": "Question",
+  "topo": "Back to top",
+  "ferramentas_chip": "Mentioned in the answers",
+  "ferramentas_titulo": "Tools and resources",
+  "ferramentas_sub": "What appears in the answers and what it does. None are required.",
+  "aviso": "Security testing requires the system owner's written permission and an agreed scope beforehand. This page covers protection and authorized assessments.",
+  "rodape": "Free, open content from INEMA.CLUB",
+  "img_alt": "Illustration for question",
+  "det_link": "Read the detailed explanation",
+  "det_voltar": "All questions",
+  "det_resposta": "The answer",
+  "det_exemplo": "An example",
+  "det_passos": "In practice",
+  "det_erros": "Common mistakes",
+  "det_anterior": "Previous question",
+  "det_proxima": "Next question",
+  "rel_titulo": "INEMA projects and courses about this",
+  "rel_projeto": "Project",
+  "rel_curso": "Course",
+  "rel_vazio": "We don't have a specific project on this topic yet. See the full catalog at <a href=\"https://inema.club\" target=\"_blank\" rel=\"noopener\">inema.club</a>.",
+  "rel_nota": "Some of these materials are in Portuguese.",
+  "det_rapido": "details"
+ },
+ "secoes": [
+  {
+   "id": "ferramentas",
+   "emoji": "🖥️",
+   "titulo": "Tools and desktop workflows",
+   "resumo": "How to organize apps, the terminal, and agents in your day-to-day work."
+  },
+  {
+   "id": "futuro",
+   "emoji": "🧭",
+   "titulo": "The coming months and consulting",
+   "resumo": "What to watch out for and where service opportunities lie."
+  },
+  {
+   "id": "dinheiro",
+   "emoji": "💰",
+   "titulo": "Fundraising",
+   "resumo": "How much to raise and what to calculate first."
+  },
+  {
+   "id": "testes",
+   "emoji": "🛡️",
+   "titulo": "Security testing",
+   "resumo": "How often to test, how to structure an agent, and where to run the model."
+  },
+  {
+   "id": "aprender",
+   "emoji": "🎓",
+   "titulo": "Learning security and talking to clients",
+   "resumo": "Where to start and how to approach a company."
+  },
+  {
+   "id": "sistemas",
+   "emoji": "🧩",
+   "titulo": "Custom AI systems",
+   "resumo": "When to sell a system and how to keep it up to date."
+  },
+  {
+   "id": "modelos",
+   "emoji": "🧠",
+   "titulo": "Model access and local models",
+   "resumo": "Official programs, training from scratch, and the right size for your machine."
+  },
+  {
+   "id": "recursos",
+   "emoji": "🧰",
+   "titulo": "Tools mentioned",
+   "resumo": "A list of what appears in the answers."
+  }
+ ],
+ "perguntas": [
+  {
+   "id": "q01",
+   "secao": "ferramentas",
+   "p": "Is it worth using an app that controls all your agents from your phone?",
+   "curta": "It depends on how you work: for some people it's helpful; for others, it becomes another source of pressure.",
+   "texto": [
+    "Apps like this (Duet, which shows your agents and projects on your phone, is one example) work well for people who already have their tools connected through MCP servers (connectors that let an AI assistant use other programs, such as email, calendars, or spreadsheets) and want to keep an eye on projects away from their computer.",
+    "The downside is opening the app and finding seventeen reminders about things you haven't done yet. Instead of helping you stay organized, that adds stress.",
+    "One alternative is to deliberately open the assistant session you want to work on now, without every unfinished project vying for your attention."
+   ],
+   "pontos": [
+    "If the app helps you manage projects while you're away, keep using it.",
+    "If every notification makes you feel guilty, open one session at a time.",
+    "It's a workflow preference, not a rule."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Everything on your phone",
+      "itens": [
+       "Notifications all day",
+       "Unfinished projects nagging you",
+       "Useful when you're away from your computer"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "A session you choose",
+      "itens": [
+       "You choose what to open",
+       "One task at a time",
+       "Less stress"
+      ],
+      "tom": "bom"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "Keeping track of AI agents on your phone seems like a time-saver. But the same tool that frees one person can tie another down, so it's worth deciding deliberately instead of using it out of habit.",
+    "secoes": [
+     {
+      "t": "What these apps offer",
+      "p": [
+       "An app like this brings the status of your agents (AI assistants that carry out tasks on their own) into one place: what finished, what stopped, and what’s waiting for your response. It only works well if the tools are already connected through MCP connectors (Model Context Protocol, the standard that lets an assistant use email, calendars, spreadsheets, and other programs).",
+       "Without that foundation, the app shows little, and you end up going back to your computer anyway."
+      ]
+     },
+     {
+      "t": "When it really helps",
+      "p": [
+       "It helps people who spend part of the day away from their desk: client visits, travel, back-to-back meetings. At those times, approving a step, answering an agent’s question, or unblocking a task from your phone keeps work from sitting idle for hours.",
+       "It also helps people with a few active projects who can check the list without feeling behind."
+      ]
+     },
+     {
+      "t": "When it gets in the way",
+      "p": [
+       "It gets in the way when every alert feels like a small demand. Dozens of half-finished projects appearing on your screen all day pull your attention in every direction and keep you from finishing anything.",
+       "A clear sign: you open the app, feel guilty, close it, and take no action. In that case, it’s creating anxiety, not organization."
+      ]
+     },
+     {
+      "t": "A simple rule",
+      "p": [
+       "Ask yourself what happens after you open the app. If you resolve something within a few minutes most of the time, it’s useful. If you mostly just see pending tasks, try the opposite approach: deliberately open the session for the project you’re working on now and leave everything else closed."
+      ]
+     }
+    ],
+    "exemplo": "Imagine a consultant with six automation projects underway. During a week of client visits, she uses the app on her phone to approve steps between meetings. During an office week, she turns off notifications and opens one session at a time, starting with the project whose deadline is closest.",
+    "passos": [
+     "List the projects that are actually active this week.",
+     "Try the app for a few days with notifications enabled for only one or two projects.",
+     "Each time you open it, note whether you resolved something or just saw pending tasks.",
+     "Turn off alerts for inactive projects or archive them.",
+     "Based on your notes, decide whether to keep the app, use it only for travel, or remove it."
+    ],
+    "erros": [
+     "Turning on notifications for everything: the volume of alerts hides what’s urgent.",
+     "Using the app before configuring the connectors: it shows little and becomes just another screen.",
+     "Treating the choice as a fixed rule: what works during a week of travel may not work during an office week."
+    ]
+   }
+  },
+  {
+   "id": "q02",
+   "secao": "ferramentas",
+   "p": "How can I get Codex to manage Claude? Do I need an API integration?",
+   "curta": "No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.",
+   "texto": [
+    "With both apps open, you can ask Codex to keep an eye on Claude: check what it produced, navigate, answer a question, open another session, or unblock something that stalled overnight.",
+    "What makes this work is the context you provide: the goal and the decisions you would make in Claude's place.",
+    "Note: to interact with the screen, Codex needs permission to control the computer (mouse, keyboard, and windows). Grant that permission only on a machine and account with no sensitive data open, and supervise the first few sessions.",
+    "You can also coordinate the two through the command line, but the desktop apps get the job done without adding another system to maintain."
+   ],
+   "pontos": [
+    "No API: one agent looks at the other's screen.",
+    "Explain the goal and your decision criteria.",
+    "Computer control is a powerful permission: use it carefully."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "You provide the context",
+     "Codex observes the screen",
+     "Claude does the work",
+     "Codex checks and unblocks"
+    ]
+   },
+   "detalhe": {
+    "intro": "Having one agent supervise another sounds like something for programmers, with API integration. In practice, you can set it up with both apps open side by side, as long as you manage the context and security.",
+    "secoes": [
+     {
+      "t": "How it works without an API",
+      "p": [
+       "An API (a direct connection between programs through code) isn’t needed here. Codex uses computer control: it sees the screen, moves the mouse, types, and switches windows, as a person would.",
+       "That lets it read Claude’s response, type the next instruction, approve a step, or open a new session when the previous one gets stuck."
+      ]
+     },
+     {
+      "t": "Context is what makes the difference",
+      "p": [
+       "Codex can make good decisions only if it knows what you want. Before leaving it on its own, write down the goal, what counts as done, and how it should handle the most likely questions.",
+       "Example: if Claude asks you to choose between two options, pick the simpler one; if it asks to delete files, stop and let me know. The clearer these rules are, the less the supervisor has to improvise."
+      ]
+     },
+     {
+      "t": "Security comes first",
+      "p": [
+       "Computer control is a powerful permission. The agent can click anything that’s open: email, banking, company folders. So use a separate computer or user account, with no sensitive data open and no passwords saved in the browser.",
+       "For the first few runs, watch the screen and stop it at the first sign of unusual behavior."
+      ]
+     },
+     {
+      "t": "When to switch to the terminal",
+      "p": [
+       "If coordinating the agents becomes part of your daily routine, the CLI (command-line interface, where programs receive instructions as text) may be worth using. It’s more predictable than clicking around the screen, but you’ll need to build and maintain scripts. To get started, the desktop apps are enough."
+      ]
+     }
+    ],
+    "exemplo": "Imagine an analyst who has Claude organize system documentation overnight. He asks Codex to check at intervals whether Claude has stopped with a question, respond according to the rules in the goal file, and record what it did. In the morning, the analyst reads the notes before checking the result.",
+    "passos": [
+     "Prepare a separate user account or computer, with no sensitive data open.",
+     "Write the goal, completion criteria, and decision rules in a file.",
+     "Open both apps and give the file to each of them.",
+     "Give Codex computer control permission only in that account.",
+     "Monitor the first runs and adjust the rules wherever it hesitated.",
+     "Ask Codex to record what it did so you can review it later."
+    ],
+    "erros": [
+     "Giving it computer control on your main computer: one wrong click can affect real data.",
+     "Just saying “take care of Claude”: without criteria, the supervisor is guessing.",
+     "Leaving it unsupervised the first time: problems are most likely to show up at the beginning."
+    ]
+   }
+  },
+  {
+   "id": "q03",
+   "secao": "ferramentas",
+   "p": "With desktop apps this good, when is the terminal still worth using?",
+   "curta": "When you need to see exactly what's happening, step by step.",
+   "texto": [
+    "For example, you might move automated tests from GitHub Actions (GitHub's service for running tasks in the cloud, which charges for usage time) to computers in your own office. With the terminal (using Warp, for example, which can access other machines on the network), you can see every incoming request and make sure each task runs on the right computer.",
+    "In a typical build, you don't need to follow every line of code. It's enough for the result to work and the right tests to pass.",
+    "No one needs to copy someone else's setup. Everyone will have their own mix of tools; what matters is that they work together."
+   ],
+   "pontos": [
+    "Terminal: when you need to see every step.",
+    "App: when the result and tests are enough.",
+    "Tools that work together matter more than the “right” interface."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Terminal",
+      "itens": [
+       "See every incoming request",
+       "Choose the machine for each task",
+       "Fine-grained control"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Desktop app",
+      "itens": [
+       "See the result",
+       "Tests passing",
+       "Less maintenance"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "Desktop apps handle most AI work. Still, there are situations where seeing every step matters, and knowing how to spot them helps you avoid both too much and too little oversight.",
+    "secoes": [
+     {
+      "t": "What the terminal shows",
+      "p": [
+       "The terminal (the text-based command screen) shows what’s happening in real time: each incoming request, each error, and which computer is running each task. A desktop app usually summarizes this and gives you only the result.",
+       "When the problem is in the process rather than the result, that detail helps you find the cause."
+      ]
+     },
+     {
+      "t": "Signs the terminal is useful",
+      "p": [
+       "It’s useful when the work involves several computers, something fails without a clear message, there’s a cost based on usage time, or you need to confirm where each task is running.",
+       "For example, moving GitHub Actions automated tests to your office’s own computers: you need to see whether each task reaches the right computer and whether anything keeps running—and costing money—in the cloud."
+      ]
+     },
+     {
+      "t": "When the app is enough",
+      "p": [
+       "For most builds, following every line doesn’t help. The real test is whether the result works and the right tests pass. The right tests check what matters to the user, not just whether the code compiles.",
+       "If you trust the tests, you can trust the result without watching the process."
+      ]
+     },
+     {
+      "t": "Choose the combination that works for you",
+      "p": [
+       "There’s no ideal setup to copy. One person uses apps for everything and the terminal only for debugging; another does the opposite. What matters is that the tools exchange information without you copying and pasting between them."
+      ]
+     }
+    ],
+    "exemplo": "Imagine the technical lead at an office who wants to stop paying for cloud tests. He asks the assistant to configure two computers of their own to run the tests. In the terminal, he tracks each task arriving and confirms that none are still running in the cloud. Once everything is stable, he goes back to using only the app day to day.",
+    "passos": [
+     "Ask whether the problem is with the result or the process that led to it.",
+     "Use the app when checking the result and tests is enough.",
+     "Open the terminal when there are several computers, time-based costs, or unexplained failures.",
+     "Confirm that the tests cover what matters before relying only on the result.",
+     "Go back to the app once the process is stable."
+    ],
+    "erros": [
+     "Following every line in every project: it takes attention without improving the result.",
+     "Trusting only the app’s “it worked” message for a task with usage costs: something may still be running and charging you.",
+     "Copying someone else’s setup: it solves their problems, not yours."
+    ]
+   }
+  },
+  {
+   "id": "q04",
+   "secao": "futuro",
+   "p": "Over the next six months, what deserves more attention: new models or something else?",
+   "curta": "Security is more concerning than the next model is exciting.",
+   "texto": [
+    "Today's models are already capable enough for a lot of useful work. The bigger concern is that people who already know how to attack systems can now do it with much more automation and at a far greater scale.",
+    "Meanwhile, companies keep launching apps they don't fully understand.",
+    "That's why it makes sense to spend more time protecting what has already been built, helping companies see their risks, and preparing your own business for a more challenging environment."
+   ],
+   "pontos": [
+    "Today's models can already do a lot.",
+    "Automated attacks are growing faster than defenses.",
+    "Protecting what already exists has become a priority."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Less exciting",
+      "itens": [
+       "Another new model",
+       "Small gains over the current one"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "More concerning",
+      "itens": [
+       "Attacks at scale",
+       "Apps launched without being understood",
+       "Companies without protection"
+      ],
+      "tom": "alerta"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "A new model comes out every month, and it’s easy to spend your attention comparing which one is better. For people already using AI at work, a more useful question for the coming months is: are the things you’ve already built protected?",
+    "secoes": [
+     {
+      "t": "Current models are already good enough",
+      "p": [
+       "For summarizing, writing, analyzing spreadsheets, automating routines, and programming, the models available today already handle most tasks. A new model tends to improve what already works, not open a door that was closed.",
+       "Waiting for the next release before getting started is usually just putting it off."
+      ]
+     },
+     {
+      "t": "What changes for security",
+      "p": [
+       "People who already know how to attack systems can use AI to automate more of that work: look for flaws across many websites at once, write more convincing scam messages, and test passwords and incorrect settings at scale.",
+       "At the same time, many companies publish apps built with AI without fully understanding what’s inside them. That combination increases risk."
+      ]
+     },
+     {
+      "t": "Where the weak points are",
+      "p": [
+       "The most common problems are simple: access keys left in code, systems that aren’t updated, accounts without two-step verification, and overly broad permissions given to agents and connectors.",
+       "None of this requires a new model to fix. It requires time, a checklist, and discipline."
+      ]
+     },
+     {
+      "t": "How to divide your attention",
+      "p": [
+       "A reasonable approach is to set aside a regular part of the week for protection: review access, update systems, and test backups. Every check should be done only on systems you own or with written permission from the owner.",
+       "Use the rest of your time to build and keep up with releases without rushing."
+      ]
+     }
+    ],
+    "exemplo": "Imagine a small accounting firm that used AI to create a client portal for sending documents. Instead of switching models, one of the partners spends an afternoon reviewing who has access to the portal, turns on two-step verification, and asks the assistant to look for exposed keys in the code. It finds an old password stored in a file, and the partner changes it.",
+    "passos": [
+     "List everything you’ve published or automated with AI.",
+     "Review who and which agents have access to each system, and remove any unnecessary access.",
+     "Turn on two-step verification for important accounts.",
+     "Look for keys and passwords stored in code and change any you find.",
+     "Test whether the backups can actually be restored.",
+     "Set a regular time each week to repeat this review."
+    ],
+    "erros": [
+     "Switching models to solve a process problem: the risk stays the same.",
+     "Assuming a small system won’t be targeted: automated attacks don’t choose targets by size.",
+     "Testing third-party systems without written permission: it’s illegal, even with good intentions."
+    ]
+   }
+  },
+  {
+   "id": "q05",
+   "secao": "futuro",
+   "p": "Where are the opportunities for people selling AI services?",
+   "curta": "In consulting, advisory, education, and security awareness—not just building things.",
+   "texto": [
+    "People who only develop software are already feeling the pressure: freelancer sites list complex projects at very low prices. If your only offer is “I'll build this with AI,” you're competing with more and more people and tools.",
+    "Companies still need someone who understands what they're trying to achieve, knows where it's worth investing, can find problems, and can teach the team to use the tools the right way.",
+    "There are still good development clients. But more attention is worth giving to business consulting and team training."
+   ],
+   "pontos": [
+    "“I build with AI” on its own doesn't set you apart.",
+    "Understanding the business and teaching the team are more valuable.",
+    "Development is still part of the work, but it's one part of a broader service."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "Understand the goal",
+     "Recommend where to invest",
+     "Find the problems",
+     "Train the team"
+    ]
+   },
+   "detalhe": {
+    "intro": "Building with AI has become easier for everyone, and that changes what clients are willing to pay for. If you sell services, you need to know where value still exists that people can’t get just anywhere.",
+    "secoes": [
+     {
+      "t": "Why building alone puts pressure on prices",
+      "p": [
+       "When the only offer is “I’ll build this system with AI,” the client compares you with other providers and with tools they can use themselves. More people can deliver something similar, and prices go down.",
+       "That’s why complex projects are sometimes offered for low prices. Technical skill still matters, but on its own it has become easy to replace."
+      ]
+     },
+     {
+      "t": "What the company can’t solve alone",
+      "p": [
+       "Knowing what’s worth automating, in what order, how much to invest, and what to leave out takes business knowledge. Spotting problems before they become losses, including security issues, takes experience.",
+       "Getting the team to use the tools day to day takes training. These three things weigh more in the client’s decision than the build itself."
+      ]
+     },
+     {
+      "t": "Service formats",
+      "p": [
+       "Some possible formats: an AI usage assessment with a report on where to invest; monthly advisory to support adoption; team training by department; and scam and security awareness training for all employees.",
+       "Development becomes part of the package when the assessment shows that building something is worthwhile."
+      ]
+     },
+     {
+      "t": "How to start changing your offer",
+      "p": [
+       "Start with the clients you already serve. They know your work and may accept an assessment or short training as a first step. Each of these engagements gives you real examples to show new clients."
+      ]
+     }
+    ],
+    "exemplo": "Imagine a developer who built websites and custom automations and saw prices fall. He starts by offering an assessment: he interviews the team, maps the tasks that take the most time, and identifies where AI can help. Then he proposes training and builds a tool only when it makes sense.",
+    "passos": [
+     "List what your clients ask about beyond having something built.",
+     "Create an assessment offer with a clearly defined scope: what is and isn’t included.",
+     "Prepare short training for teams, with examples from the client’s industry.",
+     "Include security and scam awareness.",
+     "Offer it to current clients first and record the results.",
+     "Use those cases to introduce the service to new clients."
+    ],
+    "erros": [
+     "Competing only on price on freelancer sites: there will always be someone cheaper.",
+     "Selling consulting without understanding the client’s business: it becomes guesswork with a fancy name.",
+     "Walking away from the technical work: it gives your assessment and training credibility."
+    ]
+   }
+  },
+  {
+   "id": "q06",
+   "secao": "dinheiro",
+   "p": "If you're raising investment today, should you aim for 18 months of runway, 24 months, or more?",
+   "curta": "There's no fixed number: raise enough to reach the next milestone that increases the company's value, plus a buffer. If you can, start with your own money.",
+   "texto": [
+    "Starting with your own resources (also called bootstrapping) keeps you in control.",
+    "If you need an investor, here’s a practical way to decide how much runway to raise: count how many months remain until the next milestone that will make the company clearly more valuable (revenue, customers, a finished product), then add about six months of buffer for delays. Test that timeline in a pessimistic scenario; if the numbers don’t work, you’re short on cash. If your calculation comes out between 18 and 24 months, go with 24: fundraising often takes longer than planned these days.",
+    "More money gives you room to get through a rough patch, but a large round with suffocating terms creates another problem. When comparing offers from angel investors (people who invest their own money in early-stage companies) or venture capital funds (firms that invest other people’s money in companies that could grow quickly), remember that where the money comes from, what investors expect from it, and how much control you keep matter as much as the amount on offer."
+   ],
+   "pontos": [
+    "Runway = months until the next milestone + a buffer of ~6 months.",
+    "Test the timeline against a pessimistic scenario.",
+    "Evaluate runway and terms together."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Your own money",
+      "itens": [
+       "Full control",
+       "Growth limited by available cash"
+      ],
+      "tom": "bom"
+     },
+     {
+      "t": "Outside investment",
+      "itens": [
+       "More runway",
+       "Terms and expectations",
+       "Less control"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "Raising too little forces you back into the market in a hurry and from a weak position. Raising too much, or on bad terms, costs you control. That’s why runway is one of the most important decisions to make early on.",
+    "secoes": [
+     {
+      "t": "What runway means",
+      "p": [
+       "Runway is how many months the company can keep going with the money it has. The basic calculation is cash divided by monthly net burn (what goes out minus what comes in). If you have 1 million in cash and net burn is 50,000 per month, you have 20 months of runway. These numbers are just an example.",
+       "Runway doesn’t have to last forever. It needs to get the company to a point where raising the next round is easier, whether the money comes from customers or investors."
+      ]
+     },
+     {
+      "t": "Set the milestone first",
+      "p": [
+       "The timeline comes from the milestone, not the other way around. Choose a milestone that an investor or customer will recognize as real progress: steady recurring revenue, a certain number of paying customers, or a product in use without you standing next to it. A vague goal like \"grow\" doesn’t give you anything to calculate.",
+       "Then estimate how many months it will take to get there and add a buffer. Remember that a new fundraise also takes months, from the first conversation to the money landing in your account."
+      ]
+     },
+     {
+      "t": "The pessimistic scenario",
+      "p": [
+       "Recalculate assuming sales come in more slowly, a contract is delayed, and a cost goes up. If the money runs out before you reach the milestone in that scenario, you’re short on cash. You have three options: raise more, cut costs, or choose a closer milestone.",
+       "This calculation also shows when to act. Start talking to investors while you still have several months of runway, not when you have only a few weeks left."
+      ]
+     },
+     {
+      "t": "Start with your own resources",
+      "p": [
+       "Bootstrapping (growing with your own cash and customer revenue) is slower, but every month you validate the business without an investor makes the company more valuable. When you raise money, you’ll negotiate from a stronger position and give up a smaller stake. Outside capital makes sense when speed is critical and the money buys something that revenue can’t fund in time."
+      ]
+     }
+    ],
+    "exemplo": "Assumption: a company spends 80,000 per month and estimates it will take 14 months to reach 50 paying customers. With 6 months of buffer, the timeline is 20 months, or 1.6 million. In the pessimistic scenario, reaching the milestone takes 18 months; with the buffer, the calculation calls for 24 months. So the ask should be close to 1.9 million, not 1.6.",
+    "passos": [
+     "Set a concrete, verifiable milestone that will make the company more valuable.",
+     "Calculate actual monthly net burn based on the past few months.",
+     "Estimate the months until the milestone in both the likely and pessimistic scenarios.",
+     "Add a buffer of about six months and the time needed for the next fundraise.",
+     "Compare the result with what you can do using your own resources.",
+     "Evaluate each investor’s terms, not just the amount offered."
+    ],
+    "erros": [
+     "Choosing 18 or 24 months out of habit, without a milestone behind the choice.",
+     "Calculating only the best-case scenario, which almost never happens.",
+     "Starting to raise with little runway and negotiating in a hurry.",
+     "Taking the largest check without reading the terms that come with it."
+    ]
+   }
+  },
+  {
+   "id": "q07",
+   "secao": "dinheiro",
+   "p": "What should you calculate before deciding how much to raise?",
+   "curta": "Model what you'll do with the money in both the good and bad scenarios.",
+   "texto": [
+    "Answer with numbers: what are your monthly fixed costs? How much does growth cost? If the product gets more customers, how much will the infrastructure bill increase? How much buffer do you need for delays or a contract that takes longer than expected?",
+    "Run both an optimistic and a pessimistic scenario. Then ask whether you'll need another round.",
+    "Watch out for the valuation trap (the value an investor says the company is worth): raising at a high valuation and then needing money at a lower one can force you to give up far more of the company than you expected. The largest available round isn't always the best one."
+   ],
+   "pontos": [
+    "Fixed costs, cost of growth, infrastructure per customer, and a buffer.",
+    "Always model two scenarios: good and bad.",
+    "A high valuation today can cost you dearly tomorrow."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "Monthly fixed costs",
+     "Cost of growth",
+     "Infrastructure (servers) per new customer",
+     "Buffer for delays",
+     "Good and bad scenarios"
+    ]
+   },
+   "detalhe": {
+    "intro": "How much to raise isn’t a guess or the maximum someone offers. It comes from a simple spreadsheet showing what the money will pay for and how long it will last.",
+    "secoes": [
+     {
+      "t": "Build the basic spreadsheet",
+      "p": [
+       "Separate costs into three groups. Fixed costs: salaries, rent, tools, accountant. Growth costs: planned hires, marketing, sales. Variable costs: anything that increases with each new customer, such as servers, AI model usage, and support.",
+       "For AI products, pay special attention to the third group. Each customer who uses the product more may generate more API calls (paid connections your system makes to the model service). Measure the cost per customer using real usage data, not the price list."
+      ]
+     },
+     {
+      "t": "Two scenarios, month by month",
+      "p": [
+       "Project both scenarios month by month, not just as totals. In the optimistic scenario, sales come in at the planned pace. In the pessimistic scenario, sales come in more slowly, contracts take longer to sign, and some costs rise. See which month cash runs out in each case.",
+       "The difference between the two scenarios shows the size of the risk. If it’s large, you need more buffer or a ready-to-use cost-cutting plan."
+      ]
+     },
+     {
+      "t": "The next round",
+      "p": [
+       "Ask whether this money will get the company to the point where it can support itself or whether it will need another round. If it will need another, what needs to be ready for that round to succeed? That becomes the goal for this raise."
+      ]
+     },
+     {
+      "t": "Valuation and dilution",
+      "p": [
+       "Valuation is the amount an investor says the company is worth. Dilution is the share of the company you give up in each round. Hypothetical example: raising 2 million at a 10 million post-money valuation costs you 20% of the company.",
+       "If the company doesn’t grow as expected and the next round happens at a lower valuation, the same amount costs a much larger share. There may also be clauses that protect the previous investor. A realistic valuation today is often safer than an inflated one. This isn’t financial advice; consult a lawyer about contracts."
+      ]
+     }
+    ],
+    "exemplo": "Hypothetical example: fixed costs of 60,000 per month, plus 30,000 per month for growth and about 20 reais in server costs per customer. In the optimistic scenario, the company reaches 1,000 customers in 18 months. In the pessimistic one, it reaches 600. The spreadsheet makes it clear that the ask needs to cover the pessimistic scenario and still leave a few months of runway.",
+    "passos": [
+     "List monthly fixed costs using actual amounts.",
+     "Separate the cost of growing from the cost of running the business.",
+     "Measure infrastructure cost per customer using usage data.",
+     "Project the optimistic and pessimistic scenarios month by month.",
+     "Decide what needs to be ready before the next round.",
+     "Calculate what percentage of the company each offer costs."
+    ],
+    "erros": [
+     "Using cloud list prices instead of actual usage, which is often higher.",
+     "Looking only at the total without seeing which month cash runs out.",
+     "Choosing the offer with the highest valuation and ignoring the clauses."
+    ]
+   }
+  },
+  {
+   "id": "q08",
+   "secao": "testes",
+   "p": "How often should you run automated security tests?",
+   "curta": "One possible schedule: a quick check every week and a deep analysis every month.",
+   "texto": [
+    "A practical cadence is to divide the work into levels: a quick weekly check and a deeper monthly review.",
+    "A third level, with much broader and more expensive tests, can happen every quarter. This full assessment still requires a specialist or an advanced tool; in the meantime, a hired specialist can cover this role.",
+    "Over time, save the patterns found in each round so the tests become more useful and you don’t have to explain the same approach to the agent every time."
+   ],
+   "pontos": [
+    "Weekly: quick check.",
+    "Monthly: deep analysis.",
+    "Quarterly: comprehensive testing, with a specialist if needed."
+   ],
+   "diag": {
+    "tipo": "tempo",
+    "marcos": [
+     {
+      "t": "Every week",
+      "d": "Quick check"
+     },
+     {
+      "t": "Every month",
+      "d": "Deep analysis"
+     },
+     {
+      "t": "Every quarter",
+      "d": "Comprehensive test (specialist or advanced tool)"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "A security test done just once gets outdated quickly: the code changes, new dependencies are added, and new vulnerabilities appear. A regular cadence makes security routine instead of a surprise.",
+    "secoes": [
+     {
+      "t": "What to include in the weekly check",
+      "p": [
+       "The quick check should be inexpensive and automatic. It looks for dependencies with known vulnerabilities, passwords or keys left in the code, exposed settings, and unnecessarily open ports. It runs on its own and only alerts someone when it finds something.",
+       "An AI agent can summarize the report and separate urgent issues from those that can wait. A person should still review the fix."
+      ]
+     },
+     {
+      "t": "What to include in the monthly review",
+      "p": [
+       "The deeper review looks at the system’s logic. Who can access what? Can one user see another user’s data? Can the login handle repeated attempts? Did the new parts of the code open up a new path? It takes more time, uses more resources, and requires someone to review the results carefully.",
+       "Also do one right after major changes instead of waiting until the end of the month."
+      ]
+     },
+     {
+      "t": "The full quarterly test",
+      "p": [
+       "The full assessment tries to chain small vulnerabilities together until they lead to something serious, as an attacker would. Since this level still requires experience and advanced tools, a hired specialist usually covers it. Ask for a report that includes the steps they used so you can automate whatever is possible later."
+      ]
+     },
+     {
+      "t": "Memory between rounds",
+      "p": [
+       "Keep a file with findings, what was fixed, false alarms, and approaches that worked. In the next round, give that file to the agent as context. That way, it won’t repeat approaches that were already ruled out, and it can check whether old vulnerabilities have returned.",
+       "Always test only systems you own or have written permission from the owner to test."
+      ]
+     }
+    ],
+    "exemplo": "A small software company schedules a dependency and code key scan every Monday, with alerts sent to the team chat. During the first week of the month, an agent reviews the permissions on new routes. Every three months, a specialist runs a full test, and the findings go into the patterns file that the agent reads in later rounds.",
+    "passos": [
+     "List the systems you own or have written permission to test.",
+     "Automate the weekly check and send an alert only when it finds something.",
+     "Set a fixed date each month for the deeper review.",
+     "Plan the quarterly test with a specialist and define the scope in writing.",
+     "Record findings, fixes, and false alarms in one file.",
+     "Give that file to the agent at the start of each round."
+    ],
+    "erros": [
+     "Running tests only after something goes wrong, turning prevention into reaction.",
+     "Letting reports pile up without anyone responsible for fixing the issues.",
+     "Testing third-party systems without permission, which could be a crime."
+    ]
+   }
+  },
+  {
+   "id": "q09",
+   "secao": "testes",
+   "p": "What's the difference between a security agent and an uncensored model with a few tools?",
+   "curta": "The model is only one part; the system around it determines the result.",
+   "texto": [
+    "An “uncensored model” is an AI model with safeguards removed so it won’t refuse risky requests. That alone doesn’t make it a security tool: the software around the model determines which tools it can use, what it remembers, how it follows up on a finding, and what it tries when an approach fails.",
+    "A system built specifically for security testing gives a model a much more useful workflow than a generic chat window. Talks at security conferences like Black Hat are a good starting point for seeing how these agents and their tools are put together.",
+    "That’s why it’s useful to keep the model separate from the system around it: the same model can produce very different results depending on how the system is built."
+   ],
+   "pontos": [
+    "Model ≠ system.",
+    "Tools, memory, and strategy make the difference.",
+    "Same model, different results."
+   ],
+   "diag": {
+    "tipo": "camadas",
+    "camadas": [
+     "Model",
+     "Tools",
+     "Memory",
+     "What to do when it fails"
+    ]
+   },
+   "detalhe": {
+    "intro": "It’s common to think that an AI model with safeguards removed is all you need for a powerful security tool. In practice, what makes the work effective is the system built around the model.",
+    "secoes": [
+     {
+      "t": "What a harness is",
+      "p": [
+       "A harness is the software that wraps around the model. It provides tools, keeps track of what’s been done, decides what to do next, and sets limits. The model suggests actions; the harness carries them out, checks the results, and sends them back to the model.",
+       "Without it, the model is just a conversation. It can explain a technique, but it can’t test anything or remember what it has already tried."
+      ]
+     },
+     {
+      "t": "The four parts",
+      "p": [
+       "Tools: scanners (programs that scan a system for known vulnerabilities), a browser, a terminal, each enabled for a specific task. Memory: a record of what was seen, the targets, and the hypotheses. Follow-up: when it finds something, the system investigates further instead of jumping to another topic. Plan B: when an approach fails, there’s a list of alternatives instead of blindly repeating the same attempt.",
+       "Tools are often connected through MCP (a standard for connecting external tools to AI models) or custom scripts."
+      ]
+     },
+     {
+      "t": "Removing safeguards isn’t enough",
+      "p": [
+       "An uncensored model just stops refusing requests. It doesn’t gain a method, memory, or access to tools. In many cases, a regular model in a well-built system with a clear scope is more effective. Anyone using a model without safeguards also needs to set the limits themselves: what can be accessed, how far to go, and when to stop."
+      ]
+     },
+     {
+      "t": "How to evaluate a system",
+      "p": [
+       "When comparing tools, replace the question \"which model does it use?\" with these: which tools does it call, how does it track progress, what does it do when a step fails, how does it stay within scope, and does it keep a record of what it did? Talks at security conferences like Black Hat show examples of these architectures."
+      ]
+     }
+    ],
+    "exemplo": "Two teams use the same model to test their own application. The first pastes code snippets into a chat window and gets scattered suggestions. The second uses a system that runs a scanner, saves the findings, revisits each suspicious point, and records everything. With the same model, the second team ends up with a list of confirmed vulnerabilities.",
+    "passos": [
+     "Define the scope and authorized systems in writing.",
+     "Choose which tools the agent can use and enable only those.",
+     "Create a persistent record of findings and attempts.",
+     "Write down what the agent should try when a step fails.",
+     "Compare systems by their structure, not just by the model name."
+    ],
+    "erros": [
+     "Thinking that removing a model’s safeguards creates a security tool.",
+     "Giving broad tool access without scope limits.",
+     "Evaluating an agent without reviewing the record of what it actually ran."
+    ]
+   }
+  },
+  {
+   "id": "q10",
+   "secao": "testes",
+   "p": "Should I run the model on my machine, through a provider, or on a service like RunPod?",
+   "curta": "These are three ways to access a model: more control at one end, more convenience at the other.",
+   "texto": [
+    "Running it yourself gives you more control over the setup. A hosted service takes care of the infrastructure and charges for that convenience. RunPod, a service that rents out powerful GPU computers by the hour, is one option for hosting a model when your machine can't handle it.",
+    "Keep separate where the model runs from where the tools run. Moving the model to the cloud doesn't automatically move the rest of the testing workflow with it.",
+    "And always: test only with the system owner's permission and with the scope (what can and can't be tested) agreed in writing beforehand."
+   ],
+   "pontos": [
+    "Local = control.",
+    "Provider = paid convenience.",
+    "The model and tools can run in different places."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "On your machine",
+      "itens": [
+       "Full control",
+       "Depends on your hardware"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Provider",
+      "itens": [
+       "They manage the infrastructure",
+       "You pay for convenience"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Rented cloud",
+      "itens": [
+       "On-demand GPU",
+       "You configure it"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "Where the model runs affects cost, privacy, speed, and maintenance work. There’s no right option for everyone; the right one depends on your data, hardware, and usage volume.",
+    "secoes": [
+     {
+      "t": "On your computer",
+      "p": [
+       "Tools such as Ollama, or MLX on Macs with Apple chips, run open models on your computer. The data stays there, and you control the version and configuration. The limitation is the hardware: large models need a lot of memory and a powerful GPU (a graphics card used for AI calculations). That’s why ordinary computers usually run only smaller models."
+      ]
+     },
+     {
+      "t": "Through a provider",
+      "p": [
+       "Services such as Claude or Codex provide ready-to-use, advanced models by subscription or API. You don’t manage servers, updates, or capacity. In return, the data passes through the provider, its usage rules apply, and the model may change without notice. Read the data policy and usage rules before sending sensitive information or running security tests."
+      ]
+     },
+     {
+      "t": "Renting a GPU",
+      "p": [
+       "Services such as RunPod rent a computer with a powerful GPU by the hour. You can run larger open models without buying hardware, but you install, configure, and shut everything down yourself. A machine left running keeps charging you. This works well for short bursts of use: a test lasting a few days, a batch of processing, or a comparison between models."
+      ]
+     },
+     {
+      "t": "The model and its tools",
+      "p": [
+       "The model can be in the cloud while the testing tools run on your network, or the other way around. Decide where each part belongs based on what it needs to reach and which data it touches. Secure the connection between the two parts so you don’t expose the rented GPU or the test traffic. Always run tests only with written permission and a written scope."
+      ]
+     }
+    ],
+    "exemplo": "A consulting firm tests a client’s system under a signed contract and scope. The client’s data can’t leave its network, so the tools run on a local computer. The larger open model runs on a rented GPU for three days and is accessed through a secure tunnel. When the work is done, the machine is shut down.",
+    "passos": [
+     "Classify the data: what can and can’t leave your network.",
+     "Check whether your hardware can run the model you need.",
+     "Estimate how many hours you’ll use it each month.",
+     "Choose where the model runs and, separately, where the tools run.",
+     "Secure the connection between them, and shut down anything rented when you’re done.",
+     "Agree on the scope of any test in writing before you start."
+    ],
+    "erros": [
+     "Sending sensitive data to a provider without reading its data policy.",
+     "Leaving a rented GPU running and paying for unused hours.",
+     "Assuming that putting the model in the cloud moves the rest of the workflow there too."
+    ]
+   }
+  },
+  {
+   "id": "q11",
+   "secao": "testes",
+   "p": "Do you write different instructions for smaller models than for frontier models?",
+   "curta": "Yes: be much more explicit with smaller models.",
+   "texto": [
+    "Frontier models are better at understanding what you mean, so you can leave more things implied.",
+    "With smaller models, it helps to give clearer goals, more context, and more guidance when they get stuck.",
+    "For security work, everything starts with the client's specific question: Are customer records exposed? Can a payment safeguard be bypassed? Or do they need a general assessment? These are different engagements, and the request and scope should reflect that."
+   ],
+   "pontos": [
+    "Frontier model: you can imply more.",
+    "Smaller model: clear goal, context, and guidance.",
+    "The client's question defines the scope."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Frontier model",
+      "itens": [
+       "Short prompt",
+       "Understands what's implied"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Smaller model",
+      "itens": [
+       "Clear goal",
+       "More context",
+       "Guidance when it gets stuck"
+      ],
+      "tom": "bom"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "Many people switch models to save money or gain speed and are surprised when the results get worse. In most cases, the problem isn’t the model; it’s the instruction, which was written for a model that understood more on its own.",
+    "secoes": [
+     {
+      "t": "What changes from one model to another",
+      "p": [
+       "An advanced model fills in gaps with common sense. If you ask it to review a contract, it assumes you want it to look at deadlines, penalties, and unusual clauses. A smaller model does exactly what’s written and stops there.",
+       "That’s why the same instruction (the prompt, or text you send to the AI) can produce a great result with one model and a shallow result with another. The smaller model isn’t dumb; it just needs more guidance."
+      ]
+     },
+     {
+      "t": "Three ways to help smaller models",
+      "p": [
+       "First, a clear goal: say what success looks like in a way you can verify. Instead of asking it to analyze the website, ask it to list pages that show customer data without requiring a login.",
+       "Second, context (the background information the AI needs to understand the situation): what system it is, who it is for, and what has already been tested. Third, direction when it gets stuck: if it repeats the same attempt twice, tell it to try a different approach and suggest one."
+      ]
+     },
+     {
+      "t": "In security, scope comes first",
+      "p": [
+       "Scope is the agreed limit of the work: what can be tested, how, and how far to go. It comes from the client’s question, not from a desire to test everything.",
+       "Checking whether customer data is exposed is one investigation. Checking whether the payment lock can be bypassed is another. A general review is a third. Each calls for different instructions, tools, and reports, and a smaller model can hit the target only if the scope is written in the instructions."
+      ]
+     },
+     {
+      "t": "When a smaller model makes sense",
+      "p": [
+       "Smaller models are usually cheaper and faster. They’re useful for repetitive, well-defined tasks where you can describe the steps. For open-ended tasks, where even you don’t know the path yet, an advanced model tends to get more done. Test both with the same task before deciding."
+      ]
+     }
+    ],
+    "exemplo": "A company wants to know whether its website’s customer area shows someone else’s data when the order number in the address is changed. With an advanced model, it’s enough to describe the goal. With a smaller model, the instruction needs to say which page to check, which two test accounts to use, what counts as a data leak, and what to do if the first attempt doesn’t work.",
+    "passos": [
+     "Write the client’s question in one sentence before giving any instructions.",
+     "Turn that question into a scope: what is allowed, what isn’t, and how far to go.",
+     "Define what counts as a result in a way that can be checked.",
+     "Add the context the model can’t guess.",
+     "Run the same task with the smaller model and the advanced one, then compare.",
+     "Save the instruction that worked so you can reuse it."
+    ],
+    "erros": [
+     "Using the same short prompt with a smaller model that you use with an advanced model: it won’t fill in what’s missing.",
+     "Starting a test without a written scope, which mixes different tasks and confuses the report.",
+     "Letting the agent keep trying the same approach, wasting time and money without making progress."
+    ]
+   }
+  },
+  {
+   "id": "q12",
+   "secao": "testes",
+   "p": "Does the agent get “smarter” as it tests? And is trying to change a price the same as succeeding?",
+   "curta": "An attempt isn't proof: it only counts when the server actually accepts the change.",
+   "texto": [
+    "Imagine an authorized test on a small online store: the agent tries to buy a product by changing the price along the way.",
+    "There's a big difference between an agent trying something and proving it worked. Seeing an attempt to change a price doesn't prove that the server (the store's computer that actually records the order) accepted the change.",
+    "During testing, the system gathers information: a failed approach may reveal an address or detail worth investigating in the next attempt. In practice, it's still useful to have a person guiding the agent; write down what worked so you can repeat the test without explaining everything again."
+   ],
+   "pontos": [
+    "Attempt ≠ proof.",
+    "Each failure can teach you something for next time.",
+    "A person still needs to guide the process."
+   ],
+   "diag": {
+    "tipo": "ciclo",
+    "passos": [
+     "Try",
+     "Observe the response",
+     "Verify on the server",
+     "Learn for next time"
+    ]
+   },
+   "detalhe": {
+    "intro": "Security reports from AI agents often come packed with findings. The question that separates serious work from rushed work is simple: was this attempted or proven?",
+    "secoes": [
+     {
+      "t": "An attempt and proof aren’t the same",
+      "p": [
+       "The agent may change a product’s price during checkout and show the change in its log. That’s only an attempt. The server (the store’s computer that records the actual order) makes the decision.",
+       "It’s proven when the server accepts the change: the order is saved with the altered price, the wrong amount is charged, and the system confirms it. Without that confirmation, the finding is a hypothesis, not a flaw."
+      ]
+     },
+     {
+      "t": "How to check whether it worked",
+      "p": [
+       "Look at the server’s response, not just what the agent sent. Check the final state: the order in the store’s dashboard, the cart total after reloading the page, or the record in the test database.",
+       "A good rule is to repeat the test from scratch. If a flaw appears only once and can’t be reproduced, be skeptical. Ask the agent for evidence (a screenshot, full response, or order number) for each claim."
+      ]
+     },
+     {
+      "t": "The agent learns during the test",
+      "p": [
+       "During a session, the agent gathers information. A failed attempt may reveal an internal address, an error message, or a hidden field worth investigating next. In this sense, it gets smarter as the test goes on.",
+       "But in general, that learning isn’t saved for next time. If no one records what worked, the next test starts from scratch."
+      ]
+     },
+     {
+      "t": "Why someone still needs to be involved",
+      "p": [
+       "A person guiding the work decides which clues are worth pursuing, cuts off useless paths, and checks whether the proof is real. They also make sure the agent stays within the agreed scope. All of this should happen only in an environment you own or with the system owner’s written permission."
+      ]
+     }
+    ],
+    "exemplo": "During an authorized test of a small store, the agent reports that it bought a pair of headphones for one dollar. In the store dashboard, the order shows the regular price: the server recalculated it. The finding becomes an observation, not a flaw. But the error message revealed a coupon address no one knew about, and that becomes the next target of the test.",
+    "passos": [
+     "Agree on the scope and get written permission before starting.",
+     "Ask the agent for evidence for each finding, not just a description.",
+     "Check the result in the system’s final state, such as the saved order.",
+     "Repeat important findings from scratch to see if they hold up.",
+     "Record what worked, what failed, and what clues came up.",
+     "Use those notes as the starting point for the next test."
+    ],
+    "erros": [
+     "Reporting an attempt as a confirmed flaw, which hurts the credibility of the work.",
+     "Trusting only the agent’s log without checking what the server actually saved.",
+     "Not recording what worked, forcing you to explain everything again for each test."
+    ]
+   }
+  },
+  {
+   "id": "q13",
+   "secao": "aprender",
+   "p": "Do I need to get good at programming with AI before learning security?",
+   "curta": "Not necessarily: start with what you want to do.",
+   "texto": [
+    "Building something without examining the engineering details and inspecting a system for flaws are very different activities. Security requires attention to detail.",
+    "Becoming a developer and then retraining in security takes a lot of work—and may not even interest you.",
+    "Some people are better suited to teaching, consulting, or helping companies recognize when they need a specialist. Choose your role before taking on another long curriculum."
+   ],
+   "pontos": [
+    "Building and inspecting are different jobs.",
+    "Choose your role before choosing a course.",
+    "Teaching and advising are options too."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Teaching",
+      "itens": [
+       "Explain risks",
+       "Train teams"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Consulting",
+      "itens": [
+       "Assess the situation",
+       "Recommend a specialist"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Specialist",
+      "itens": [
+       "Technical tests",
+       "Lots of detail"
+      ],
+      "tom": "neutro"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "Many people think they first need to become programmers before they can think about security. That order can cost years and take them somewhere they never wanted to go.",
+    "secoes": [
+     {
+      "t": "Building and inspecting are different",
+      "p": [
+       "People who build with AI want things to work. They often accept the code without reading every detail because the focus is on delivering.",
+       "People who inspect take the opposite approach: they question everything, read the details, and ask what happens if someone does something unexpected. Programming helps you understand what you’re inspecting, but the core security skills are attention to detail and curiosity about what could go wrong."
+      ]
+     },
+     {
+      "t": "Choose the role first",
+      "p": [
+       "Security isn’t just one job. Some people test systems for flaws, some protect and monitor them, some teach, some consult, and some help companies realize they need a specialist.",
+       "Each role requires different preparation. People who want to test need hands-on technical practice. People who want to advise companies need to understand risks and processes and know how to explain them. Choosing first helps you avoid spending months on a long curriculum that doesn’t lead where you want to go."
+      ]
+     },
+     {
+      "t": "Your current experience matters",
+      "p": [
+       "A professional in their 40s or 50s who knows their industry well already has an advantage. They know where sensitive data is, which processes are fragile, and how people really work. That matters a lot for teaching, advising, and connecting a company with a technical specialist."
+      ]
+     }
+    ],
+    "exemplo": "An accountant who uses AI at the office doesn’t need to become a developer to work in security. They can learn the most common risks to tax and client data, create a checklist for firms like theirs, and refer to a technical specialist when the case calls for system testing.",
+    "passos": [
+     "List what you like to do: build, investigate, teach, or advise.",
+     "Choose a security role that fits that list.",
+     "Find out what the role requires in practice, not which curriculum is the longest.",
+     "Start with a small project related to your industry.",
+     "Learn programming only to the extent that the role requires."
+    ],
+    "erros": [
+     "Taking a long programming course before knowing whether you want to work in the field, wasting time without direction.",
+     "Assuming only people who test systems work in security, overlooking paths such as teaching and consulting.",
+     "Undervaluing your industry experience, which is often your biggest advantage."
+    ]
+   }
+  },
+  {
+   "id": "q14",
+   "secao": "aprender",
+   "p": "How can I learn security? Is there a course you'd recommend?",
+   "curta": "Learn by testing your own apps and reading what the agents try; first, choose between offensive and defensive security.",
+   "texto": [
+    "Much of the learning comes from testing your own applications and reading, step by step, what the agent tried.",
+    "When you come across something you don’t understand, stop and investigate: what does this term mean? Why did it try this approach? What would prevent this problem?",
+    "Also decide whether you’re interested in offensive security (attacking to find vulnerabilities, with permission) or defensive security (protecting systems), since the courses are different. Be transparent with clients about your experience: not having a certification is fine; pretending to be an expert in everything isn’t."
+   ],
+   "pontos": [
+    "Test what you own and read through the agent's steps.",
+    "Don't understand something? Look it up right away.",
+    "Offensive or defensive: choose before taking a course."
+   ],
+   "diag": {
+    "tipo": "ciclo",
+    "passos": [
+     "Test your own app",
+     "Read what the agent did",
+     "Stop when something isn't clear",
+     "Research and take notes"
+    ]
+   },
+   "detalhe": {
+    "intro": "There are plenty of security courses and little guidance on where to start. The most effective path usually combines practice in a safe environment, careful review of what the agent does, and a clear choice of direction.",
+    "secoes": [
+     {
+      "t": "Start with what you own",
+      "p": [
+       "Test only applications you built yourself or environments created for practice. Testing someone else’s system without written permission may be a crime, even if you mean well.",
+       "There are applications deliberately built with vulnerabilities for study, such as OWASP Juice Shop (from OWASP, an open community dedicated to application security). It’s free and runs on your computer. There are also CTFs (Capture The Flag competitions, where participants look for hidden vulnerabilities to earn points), which are great for practice."
+      ]
+     },
+     {
+      "t": "Read what the agent tried",
+      "p": [
+       "When you ask an AI agent to test your application, the value is in the record of its steps. Read each attempt and ask: what was it trying to find out here? Why this approach? What would prevent this?",
+       "Did you stop understanding a term? Pause and look it up right away. This habit turns each test into a lesson tailored to your own system."
+      ]
+     },
+     {
+      "t": "Offensive or defensive",
+      "p": [
+       "Offensive security means attacking to find vulnerabilities, always with permission. It includes a pentest (a commissioned penetration test). Defensive security means protecting systems: configuring, monitoring, and responding to incidents.",
+       "The areas of study are different. For those pursuing offensive security in web systems, the PortSwigger Web Security Academy is free. TryHackMe and Hack The Box have free content and paid plans, with learning paths for both sides. The OWASP Top 10 is a good starting reference for both."
+      ]
+     },
+     {
+      "t": "Be honest about your experience",
+      "p": [
+       "Tell clients what you’ve done and what you haven’t. Not having a certification doesn’t stop you from starting with small jobs. Promising what you can’t deliver is what destroys trust."
+      ]
+     }
+    ],
+    "exemplo": "Someone runs OWASP Juice Shop on their own computer and asks an agent to look for login vulnerabilities. In the log, they see the term SQL injection (when a form field lets database commands through), which they don’t know. They stop, read an explanation, understand why that field was vulnerable, and make a note of how the protection would work in their own application.",
+    "passos": [
+     "Decide whether to start with offensive or defensive security.",
+     "Set up your own practice environment, such as OWASP Juice Shop.",
+     "Ask the agent to test and save the full record of its steps.",
+     "Look up every term or approach you didn’t understand.",
+     "Choose a learning platform that fits the direction you picked.",
+     "Write down what you learned in simple language, as if you were explaining it to a client."
+    ],
+    "erros": [
+     "Practicing on real third-party websites, which may be illegal even if you cause no damage.",
+     "Looking only at the agent’s final result and missing the learning in its steps.",
+     "Buying courses on both sides at once and scattering your focus."
+    ]
+   }
+  },
+  {
+   "id": "q15",
+   "secao": "aprender",
+   "p": "How should you approach a company about potential security issues?",
+   "curta": "Don't show up saying their system is terrible: offer to help check it and ask for permission.",
+   "texto": [
+    "A better approach: companies in their industry are facing certain issues—would they like help checking whether those issues affect them too?",
+    "Give them a reason to talk. Ask for permission. Explain what you can examine and what you're qualified to do.",
+    "Showing up and saying “I've found all your flaws” is a terrible way to start a relationship."
+   ],
+   "pontos": [
+    "Talk about the industry, not their flaws.",
+    "Ask permission before looking.",
+    "Be clear about what you can do."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Don't",
+      "itens": [
+       "“Your system is terrible”",
+       "“I've found all your flaws”"
+      ],
+      "tom": "alerta"
+     },
+     {
+      "t": "Do",
+      "itens": [
+       "“Companies in your industry are seeing X”",
+       "“Would you like help checking?”",
+       "Ask for permission"
+      ],
+      "tom": "bom"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "You may think a company is exposed to a problem and want to help. How you approach them determines whether they become a client, shut the door, or even create a legal problem.",
+    "secoes": [
+     {
+      "t": "No testing before contact",
+      "p": [
+       "Don’t test any of the company’s systems before getting written permission. Not even a small test or one to use as an example. Without permission, it may be treated as an intrusion.",
+       "Also, don’t publicly expose anyone’s flaw, whether on social media, in a group, or as an example in a talk. That damages the relationship and may harm the company and its customers."
+      ]
+     },
+     {
+      "t": "Start the conversation with the industry",
+      "p": [
+       "Talk about problems companies in the same industry are facing, based on public information: common scams, reported data breaches, and risks from tools the industry often uses.",
+       "Then ask whether they’d like help checking whether any of this affects them. That gives the conversation a reason, avoids accusing anyone, and leaves the decision to the company."
+      ]
+     },
+     {
+      "t": "Be clear about what you do",
+      "p": [
+       "Explain what you can examine and what you’re qualified to do. For example, you can review account settings and permissions but not conduct a full penetration test. If the work goes beyond your limits, say that you can refer a specialist.",
+       "Once they agree, put the scope, dates, company contact, and what to do if anything unexpected happens in writing."
+      ]
+     },
+     {
+      "t": "If the company already has a channel",
+      "p": [
+       "Some companies have a vulnerability disclosure program with rules for people who find flaws. If one exists, follow its rules. If not, keep the conversation respectful and get formal permission."
+      ]
+     }
+    ],
+    "exemplo": "A consultant notices that many clinics in town use the same online scheduling system. Instead of testing one clinic’s website, they contact the manager and explain that clinics have been hit by message scams using patient data. They ask whether she wants an access settings review. She agrees, and they sign a document defining the scope before any checks begin.",
+    "passos": [
+     "Research public, known risks in the company’s industry.",
+     "Prepare a short message about the industry, not the company’s flaws.",
+     "Explain what you can examine and what is outside your expertise.",
+     "Ask permission and wait for a response without testing anything first.",
+     "Put the scope, dates, and contact in writing before starting.",
+     "Deliver the results privately to the company."
+    ],
+    "erros": [
+     "Testing the system before getting permission to have proof, which may be a crime and destroys trust.",
+     "Opening by saying you found all their flaws, which puts the company on the defensive.",
+     "Publicly exposing a flaw to apply pressure, which harms customers and your reputation.",
+     "Promising more than you know how to do, which creates problems in the middle of the work."
+    ]
+   }
+  },
+  {
+   "id": "q16",
+   "secao": "sistemas",
+   "p": "Is there still a market for selling a custom “AI operating system”?",
+   "curta": "There might be, but “it's a system with AI” isn't enough to convince anyone.",
+   "texto": [
+    "The company may already have a tool that meets all its needs. Saying your version is more customizable may not make a difference to them.",
+    "A foundational business system gives people something to build on—it doesn't promise that every company needs someone to install that exact thing.",
+    "The offer is stronger as part of a broader service: understand the business, find what's missing, and deliver the system if it solves that problem. Another feature on its own doesn't create demand."
+   ],
+   "pontos": [
+    "A new feature doesn't create demand.",
+    "Start with the business problem.",
+    "Bring in the system if it solves the problem."
+   ],
+   "diag": {
+    "tipo": "fluxo",
+    "passos": [
+     "Understand the business",
+     "Find what's missing",
+     "Will the system solve it?",
+     "Deliver it"
+    ]
+   },
+   "detalhe": {
+    "intro": "Many people who have learned to build agents and automations think about packaging them as a custom product for companies. The question is whether anyone will buy it, and why.",
+    "secoes": [
+     {
+      "t": "Buyers want results",
+      "p": [
+       "A manager isn’t looking for an AI system. They want to serve more customers with the same team, make fewer order mistakes, or close the books faster. If the conversation starts with technology, they have to figure out for themselves how it changes their day. Almost no one makes that effort.",
+       "So the right question isn’t whether there’s a market for the system, but whether there’s a problem expensive enough that someone will pay to solve it."
+      ]
+     },
+     {
+      "t": "The competitor is already installed",
+      "p": [
+       "Most companies already use spreadsheets, an ERP (business management system), a CRM (customer management system), or a paid AI assistant. Even if it’s imperfect, it already works and the team knows how to use it.",
+       "Switching has a cost: training people, migrating data, and taking on risk. Your solution needs to do much better to make that worthwhile. Being a little more customized rarely covers the cost of switching."
+      ]
+     },
+     {
+      "t": "Sell the assessment first",
+      "p": [
+       "The strongest approach is a service with several stages. First, you understand the process, measure where time or money is lost, and suggest an improvement. Only then do you bring in a tool, which could be your system, an off-the-shelf tool, or a simple integration.",
+       "That way you’re paid for understanding the business, which is harder to copy than code. The system is the result of the assessment, not the starting point."
+      ]
+     },
+     {
+      "t": "A foundation isn’t a product",
+      "p": [
+       "A foundational system with agents, memory, and connectors is great for helping you build faster. By itself, it isn’t something the client understands or wants to buy.",
+       "The value appears when that foundation becomes a narrow, clear solution, such as sorting orders for a specific industry, with results you can measure."
+      ]
+     }
+    ],
+    "exemplo": "A consulting firm offers an AI operating system for accounting firms but can’t close contracts. It changes its approach: it spends two weeks measuring where the team loses hours and discovers the bottleneck is following up with clients for documents. It delivers just one agent that handles those follow-ups, shows the hours saved, and then sells the rest in stages.",
+    "passos": [
+     "Choose a type of company and a process you know well.",
+     "Talk with a few managers and record how much the problem costs in time or money.",
+     "List what they already use and why it doesn’t solve the problem.",
+     "Offer a short assessment with a defined deliverable before talking about a system.",
+     "Deliver the smallest solution that solves the problem and measure before and after.",
+     "Use the measured result to make the case for the next step."
+    ],
+    "erros": [
+     "Starting with the technical architecture: the client can’t evaluate it and loses interest.",
+     "Ignoring the tool the company already uses: it’s your real competitor.",
+     "Promising a system that does everything: an open-ended scope becomes a project without an end or a clear result."
+    ]
+   }
+  },
+  {
+   "id": "q17",
+   "secao": "sistemas",
+   "p": "How do you keep an MCP server and a CLI up to date when the API changes?",
+   "curta": "Make that check part of the release process.",
+   "texto": [
+    "First, the terminology: the API is the interface your system provides so other programs can communicate with it. The MCP server (the connector AI assistants use) and the CLI (the command-line version used in the terminal) are two ways to use that same interface.",
+    "Add a simple rule to AGENTS.md (the instruction file coding agents read when they open a project): when the API changes, check the MCP server and CLI and make any necessary updates.",
+    "The API is the foundation these interfaces depend on. Changing the foundation and forgetting what was built on top of it creates an organization and maintenance problem.",
+    "A release is only complete when its connected interfaces have been updated too."
+   ],
+   "pontos": [
+    "Add a rule to AGENTS.md.",
+    "The API is the foundation; MCP and CLI sit on top.",
+    "A release isn't complete until everything is updated."
+   ],
+   "diag": {
+    "tipo": "camadas",
+    "camadas": [
+     "API (the foundation)",
+     "MCP server",
+     "CLI",
+     "Rule in AGENTS.md"
+    ]
+   },
+   "detalhe": {
+    "intro": "When a system offers an API, MCP server, and CLI, an API change can break the other two without anyone noticing. The user is the first to feel it.",
+    "secoes": [
+     {
+      "t": "Why everything gets out of sync",
+      "p": [
+       "Each interface is usually written at a different time, sometimes by different people. The API gets a new field, a name changes, or a parameter becomes required. The MCP server and CLI stay on the old version.",
+       "The result is an AI assistant calling a function that no longer exists, or a terminal command returning an unexplained error. It’s not a lack of technical skill; a step in the process is missing."
+      ]
+     },
+     {
+      "t": "A single source of truth",
+      "p": [
+       "It helps to describe the API in a formal file, such as an OpenAPI specification (a standard document that lists each route, field, and response). Some MCP and CLI code can then be generated or checked automatically.",
+       "Even without code generation, this file becomes the reference the coding agent checks to see what changed."
+      ]
+     },
+     {
+      "t": "Clear instructions for the agent",
+      "p": [
+       "In AGENTS.md, specific rules work better. Instead of asking it to keep everything up to date, say which folders to check, which tests to run, and what to record in the change history.",
+       "That way, when you ask the agent to change the API, it knows the task includes the other interfaces too and doesn’t stop halfway."
+      ]
+     },
+     {
+      "t": "A test that blocks the release",
+      "p": [
+       "The strongest safeguard is an automated test that calls the API through MCP and the CLI and checks that the responses match. If they don’t, the release doesn’t go out.",
+       "That makes the rule a barrier in the process instead of something that depends on memory."
+      ]
+     }
+    ],
+    "exemplo": "A team renames the customer field to customer_id in the API. Without a process, the MCP server keeps sending the old name and the assistant starts failing silently. With a rule in AGENTS.md and a test that calls each interface, the coding agent updates all three in the same task, and the test confirms it before release.",
+    "passos": [
+     "Describe the API in a specification file such as OpenAPI, and keep it with the code.",
+     "Write the list of MCP and CLI folders to check for every change in AGENTS.md.",
+     "Create a short test that calls the main functions through all three interfaces.",
+     "Make that test mandatory before publishing a version.",
+     "Record what changed in the API and interfaces in the change history.",
+     "Notify users when a change requires them to update the MCP or CLI."
+    ],
+    "erros": [
+     "Leaving the rule vague in AGENTS.md: the agent takes the shortest path and skips steps.",
+     "Testing only the API: the problem usually appears in the layers above it.",
+     "Removing a field without warning: users on an older version break without knowing why."
+    ]
+   }
+  },
+  {
+   "id": "q18",
+   "secao": "modelos",
+   "p": "Is access to a provider's cybersecurity program the same as using an uncensored model?",
+   "curta": "No: a provider-approved security workflow and a model with its safeguards removed are different things.",
+   "texto": [
+    "Some AI providers have programs for security professionals: you identify yourself, explain the work, and the provider grants broader use with rules and oversight. An uncensored model has none of that.",
+    "In defensive work, be clear about what belongs to you, what the client has authorized, and what you're testing. Don't expect the provider to guess the context behind an ambiguous request.",
+    "One practical difference: in the provider's program, you pay for usage and the provider handles hosting; you host and maintain your own model yourself."
+   ],
+   "pontos": [
+    "Approved program ≠ model without safeguards.",
+    "Always make context and authorization explicit.",
+    "In the program, the provider handles operations."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Provider program",
+      "itens": [
+       "Approved and governed by rules",
+       "Context is disclosed",
+       "Client authorization"
+      ],
+      "tom": "bom"
+     },
+     {
+      "t": "Model without safeguards",
+      "itens": [
+       "Restrictions removed",
+       "No oversight",
+       "Higher risk"
+      ],
+      "tom": "alerta"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "People who work in security sometimes need answers that a regular assistant refuses to provide. There are two ways to get them, with very different risks and responsibilities.",
+    "secoes": [
+     {
+      "t": "What a program offers",
+      "p": [
+       "In a cybersecurity program, the provider knows who you are and what you do. In return, it allows more technical answers for defensive work, such as analyzing a flaw or reviewing vulnerable code.",
+       "There are still rules, usage records, and the possibility that access may be reviewed. This also protects you: there’s a record showing the use was legitimate."
+      ]
+     },
+     {
+      "t": "What changes without restrictions",
+      "p": [
+       "An unrestricted model (a modified version that doesn’t refuse requests) answers anything, including incorrectly and with confidence. There’s no one on the other side checking the context.",
+       "The person running the model takes full responsibility for what was asked, where it was used, and what went wrong. Use it only on systems you own or have written permission to test."
+      ]
+     },
+     {
+      "t": "Written context can prevent refusals",
+      "p": [
+       "Many refusals happen because the request looks like an attack. It helps to say who owns the system, what the authorized scope is, and what the defensive goal is, such as fixing or detecting an issue.",
+       "Keeping the client’s authorization and agreed scope on file is basic practice in this field, with or without AI."
+      ]
+     },
+     {
+      "t": "Cost and operations",
+      "p": [
+       "With a program, you pay for usage, and the provider manages servers, updates, and performance. With your own model, you need a computer, maintenance, and access controls. The choice depends on usage volume, data sensitivity, and the team available."
+      ]
+     }
+    ],
+    "exemplo": "A company hires a professional to test its own payment system. They use the provider’s program, describe the authorized scope in the request, and keep the contract. When they need to analyze data that can’t leave the company, they run a local model inside the client’s network, with written permission to do so.",
+    "passos": [
+     "Check whether the provider you already use has a program for security professionals.",
+     "Gather documentation of your work and client permissions before requesting access.",
+     "In each request, say who owns the system, the scope, and the defensive goal.",
+     "Keep a record of conversations related to each job.",
+     "Use an unrestricted local model only in an environment you own or are authorized to test, separate from everything else."
+    ],
+    "erros": [
+     "Assuming unrestricted means more accurate: the model can be just as confidently wrong.",
+     "Testing a third-party system without written permission: that’s a crime, with or without AI.",
+     "Hiding context to get around a refusal: an ambiguous request leads to more blocks and less trust."
+    ]
+   }
+  },
+  {
+   "id": "q19",
+   "secao": "modelos",
+   "p": "Is it still worth learning to build a model from scratch?",
+   "curta": "Understanding how it works is useful; spending money on training from scratch needs a clear reason.",
+   "texto": [
+    "Have a reason for the training project. A small model for a specific task is very different from trying to create yet another general-purpose model.",
+    "For most people, the more useful path is learning to adapt existing models and get the behavior you need from them.",
+    "And be skeptical of claims about models that “improve on their own”: not every claim like that proves it already happens the way people imagine."
+   ],
+   "pontos": [
+    "Train from scratch only for a clear reason.",
+    "Adapting an existing model solves more problems.",
+    "“Improves on its own” needs evidence."
+   ],
+   "diag": {
+    "tipo": "compara",
+    "cols": [
+     {
+      "t": "Train from scratch",
+      "itens": [
+       "Expensive",
+       "Makes sense for a specific task"
+      ],
+      "tom": "neutro"
+     },
+     {
+      "t": "Adapt what's available",
+      "itens": [
+       "Less expensive",
+       "Tailored behavior"
+      ],
+      "tom": "bom"
+     }
+    ]
+   },
+   "detalhe": {
+    "intro": "Training a model from scratch seems like a way to master AI. In practice, there are cheaper ways to gain the same understanding and get the result you want.",
+    "secoes": [
+     {
+      "t": "Understanding is different from building",
+      "p": [
+       "Building a small model in a course with little text and limited hardware teaches you a lot: what tokens (pieces of text) and parameters (the numbers the model learns) are, and why the model makes mistakes.",
+       "You can do that on an ordinary computer for little cost. Training a useful general-purpose model takes a lot of data, hardware, and time, and puts you in competition with companies that do only that."
+      ]
+     },
+     {
+      "t": "When training makes sense",
+      "p": [
+       "A custom model may be worthwhile for a narrow task, such as classifying documents in an industry, running on a small device, or working with data that can’t leave the company.",
+       "Even in those cases, people almost always start from an existing small model, not from scratch."
+      ]
+     },
+     {
+      "t": "The steps for adapting a model",
+      "p": [
+       "Start with the simplest and least expensive option. First, write good instructions and include examples in the request. Next, give the model your documents at response time, a technique called RAG (searching your own knowledge base).",
+       "Last comes fine-tuning, which trains an existing model a little further with your examples. Many problems can be solved in the first two steps."
+      ]
+     },
+     {
+      "t": "Improve on your own, with evidence",
+      "p": [
+       "When someone says a model improves on its own, ask how they measured it, on which task, and compared with what. Without a before-and-after test, it’s just a claim. The same applies to your project: define the metric before training."
+      ]
+     }
+    ],
+    "exemplo": "A company wants a model that classifies customer complaints. Before considering training, it tests an existing model with instructions and a few examples, then measures accuracy on a set of complaints that have already been classified. Only if accuracy falls short does it fine-tune a small model.",
+    "passos": [
+     "Write one sentence describing the task the model needs to do and how you’ll measure accuracy.",
+     "Set aside a set of real examples with the correct answers for testing.",
+     "Test an existing model with only instructions and examples in the request.",
+     "If it lacks company knowledge, add a search of your documents.",
+     "Consider fine-tuning only if the previous steps don’t meet the goal.",
+     "To learn how it works, do a small study project without expecting production use."
+    ],
+    "erros": [
+     "Starting with training: it costs time and money before you know whether an existing model will work.",
+     "Training without a test set: there’s no way to know whether it got better.",
+     "Believing in automatic improvement without numbers: impressions of improvement can be misleading."
+    ]
+   }
+  },
+  {
+   "id": "q20",
+   "secao": "modelos",
+   "p": "What size local model should I start with on a Mac with 48 GB of RAM?",
+   "curta": "Start around 15 to 20 billion parameters to leave plenty of headroom.",
+   "texto": [
+    "Parameters are the model's “learned numbers”; the more parameters it has, the more memory it uses. A rough rule of thumb is to reserve about half your RAM for the model—around 24 GB here. It's a conservative starting point (your Mac can use more), not a technical limit.",
+    "Here's the math: in the most common compressed version (quantized to 4 bits), each billion parameters takes around 0.6 GB. A 20-billion-parameter model comes to about 12 GB, and the rest of the 24 GB covers the conversation's memory. The system and other programs continue to use the other half.",
+    "Don't start by choosing the biggest model that fits on the machine: with some headroom, the computer remains usable while the model runs. On a Mac, look for the MLX version of the model, optimized for Apple's chips."
+   ],
+   "pontos": [
+    "48 GB ÷ 2 ≈ 24 GB for the model.",
+    "4 bits: ~0.6 GB per billion → 20 billion ≈ 12 GB.",
+    "On a Mac, use the MLX version."
+   ],
+   "diag": {
+    "tipo": "barras",
+    "unidade": "GB",
+    "barras": [
+     {
+      "t": "Mac RAM",
+      "v": 48
+     },
+     {
+      "t": "Reserved for the model (half)",
+      "v": 24
+     },
+     {
+      "t": "20-billion model at 4 bits",
+      "v": 12
+     }
+    ],
+    "nota": "The remaining reserved memory is for the conversation. Approximate values."
+   },
+   "detalhe": {
+    "intro": "Running a model on your own Mac gives you privacy and avoids per-question costs. But choosing one that’s too large makes everything slow, and a memory estimate can help you choose the right size the first time.",
+    "secoes": [
+     {
+      "t": "Unified memory on Mac",
+      "p": [
+       "On Macs with Apple chips, memory is unified: the processor and graphics use the same RAM. That means the 48 GB can run the model without a separate graphics card.",
+       "In return, everything shares the same space: the model, browser, open apps, and the system itself."
+      ]
+     },
+     {
+      "t": "Model size and conversation length",
+      "p": [
+       "The model uses memory in two ways. First, there’s the model file itself: at 4 bits, about 0.6 GB per billion parameters. Quantization (compressing the model’s numbers) at 8 bits uses close to twice as much, as an estimate.",
+       "Second, there’s the context (how much conversation and how many documents the model considers at once). The more text you paste in, the more memory it uses, in addition to the model file."
+      ]
+     },
+     {
+      "t": "The calculation, step by step",
+      "p": [
+       "Set aside about half the RAM: 24 GB. A 20-billion-parameter model at 4 bits uses about 12 GB. That leaves about 12 GB for context, enough for long conversations and medium-sized documents without strain.",
+       "A much larger model may load, but it leaves little room to spare and can slow down the Mac for other work."
+      ]
+     },
+     {
+      "t": "Tools to get started",
+      "p": [
+       "LM Studio and Ollama download and run models in a few clicks or with a command. On Hugging Face (a public model repository), look for MLX versions (a format optimized for Apple chips) or 4-bit quantized versions. Test the model on your real tasks before deciding it works for you."
+      ]
+     }
+    ],
+    "exemplo": "Someone with a 48 GB Mac installs LM Studio and downloads a roughly 20-billion-parameter model in a 4-bit MLX version. They use it to summarize contracts and answer emails, with the browser and spreadsheet open at the same time. Since the computer stays responsive, they try a slightly larger model and compare the quality on the same tasks.",
+    "passos": [
+     "Check how much memory your Mac uses during your normal work in Activity Monitor.",
+     "Install LM Studio or Ollama.",
+     "Download a model with 15 to 20 billion parameters at 4 bits, preferably an MLX version.",
+     "Test it on three or four real tasks and note the quality and speed.",
+     "Watch memory pressure while using it with your usual apps open.",
+     "Move up in size only if you have room and the current quality isn’t enough."
+    ],
+    "erros": [
+     "Choosing the largest model that fits: there’s little memory left and the Mac gets slow.",
+     "Forgetting to account for context: long documents use memory beyond the model file.",
+     "Judging a model by a single test: always compare it on your real tasks."
+    ]
+   }
+  }
+ ],
+ "ferramentas": [
+  {
+   "t": "Codex and Claude desktop apps",
+   "d": "One helps monitor and unblock the other through the screen."
+  },
+  {
+   "t": "Warp",
+   "d": "A terminal for accessing other machines on the network."
+  },
+  {
+   "t": "Tests on your own computers",
+   "d": "Move test tasks from GitHub Actions to office machines (such as a Mac mini) and save money."
+  },
+  {
+   "t": "Layered security testing",
+   "d": "Quick weekly check, deeper monthly review, and a full quarterly test with a specialist."
+  },
+  {
+   "t": "RunPod",
+   "d": "An option for hosting your own model on a rented GPU."
+  },
+  {
+   "t": "Black Hat talks",
+   "d": "A starting point for learning about custom-built security agents and their tools."
+  },
+  {
+   "t": "Security courses",
+   "d": "Choose first: offensive (with authorization) or defensive."
+  },
+  {
+   "t": "MLX models",
+   "d": "Model versions optimized to run on a Mac."
+  }
+ ]
+}

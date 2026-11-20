@@ -1,0 +1,250 @@
+{
+ "q01": [
+  {
+   "nome": "rAgentic-cs",
+   "d": "Control Claude Code and Codex through Telegram, with sessions that keep running."
+  },
+  {
+   "nome": "Claude como gestor de agentes",
+   "d": "Coordinate multiple agent sessions on one screen without losing track."
+  },
+  {
+   "nome": "claude-session-kit",
+   "d": "Lean sessions: checkpoints, switching sessions without losing context, and visible usage limits."
+  }
+ ],
+ "q02": [
+  {
+   "nome": "use-both-claude-codex",
+   "d": "Six workflows for using Claude and Codex together: one plans, the other reviews."
+  },
+  {
+   "nome": "Computer Use com o GPT-6 Astra",
+   "d": "How AI operates programs through the screen when there’s no API."
+  },
+  {
+   "nome": "agente-claude-codex",
+   "d": "Make your setup model-independent: CLAUDE.md becomes AGENTS.md."
+  }
+ ],
+ "q03": [
+  {
+   "nome": "Do chat ao agente, degrau 1 — o terminal",
+   "d": "Folders, rules, secrets, Git, and VPS basics for people who’ve never used the terminal."
+  },
+  {
+   "nome": "CLI-x — o terminal como interface dos agentes",
+   "d": "Why the terminal became the entry point for agents."
+  },
+  {
+   "nome": "Codex Básico",
+   "d": "Codex in the terminal and graphical interface, from beginner to advanced."
+  }
+ ],
+ "q04": [
+  {
+   "nome": "auditoria-seguranca",
+   "d": "A read-only script that tests your server connections for recent vulnerabilities."
+  },
+  {
+   "nome": "blinda-site",
+   "d": "A look inside website security: diagnosis, plan, backup, and simulation."
+  },
+  {
+   "nome": "LOOP-R Engenharia 4 · Segurança do loop autônomo",
+   "d": "Permissions by stage, injection through read content, and safeguards for agents."
+  }
+ ],
+ "q05": [
+  {
+   "nome": "Profissional 2030 · Consultor de IA",
+   "d": "Diagnosis, pilot, and value measurement to help companies adopt AI."
+  },
+  {
+   "nome": "Formação Vendas com IA 1 — 43 oportunidades",
+   "d": "Choose your role before selling: consultant, auditor, trainer, or technician."
+  },
+  {
+   "nome": "raio-x-margem",
+   "d": "A toolkit to show, in dollars, where a business is losing money."
+  }
+ ],
+ "q06": [
+  {
+   "nome": "empresa-de-ia",
+   "d": "Cost-per-task calculator: helps estimate monthly spending before deciding how much to raise."
+  }
+ ],
+ "q07": [
+  {
+   "nome": "empresa-de-ia",
+   "d": "A process X-ray and an AI-powered cost-per-task calculator."
+  }
+ ],
+ "q08": [
+  {
+   "nome": "ia-sem-censura-defensiva",
+   "d": "Test your own app’s security with prompts and scope rules."
+  },
+  {
+   "nome": "blinda-site",
+   "d": "Local diagnosis, plan, and backup before touching production."
+  },
+  {
+   "nome": "auditoria-seguranca",
+   "d": "A quick, read-only check of server connections."
+  }
+ ],
+ "q09": [
+  {
+   "nome": "ia-sem-censura-defensiva",
+   "d": "Use an uncensored model the right way: only on systems you own, with a written scope."
+  },
+  {
+   "nome": "inema-agent-runtime",
+   "d": "How an agent discovers and uses tools with clear rules."
+  }
+ ],
+ "q10": [
+  {
+   "nome": "Kit Local — the local lab",
+   "d": "Run models on your machine with Ollama: what fits each configuration."
+  },
+  {
+   "nome": "Qual modelo de IA usar",
+   "d": "The right model for each task, with simple rules for choosing."
+  },
+  {
+   "nome": "CCOpen — Claude Code for free or next to nothing",
+   "d": "Switch the model to a local one or an inexpensive provider."
+  }
+ ],
+ "q11": [
+  {
+   "nome": "Qual modelo de IA usar",
+   "d": "When a top-tier model is worth it and when a smaller one will do."
+  },
+  {
+   "nome": "7pa — Ficha do Agente",
+   "d": "Seven simple questions that become ready-to-use agent instructions."
+  },
+  {
+   "nome": "diga-o-que-importa",
+   "d": "The 5-4-3 rule for teaching an agent: questions, autonomy, and test cases."
+  }
+ ],
+ "q12": [
+  {
+   "nome": "execucao-longa",
+   "d": "Verifiable completion criteria and state files that keep the agent on track."
+  },
+  {
+   "nome": "hindsight",
+   "d": "Long-term memory: the agent saves and consolidates what it learns."
+  },
+  {
+   "nome": "sil-loop-r",
+   "d": "Record failures and approve lessons before they become rules."
+  }
+ ],
+ "q13": [
+  {
+   "nome": "Do chat ao agente, degrau 1 — o terminal",
+   "d": "The terminal, Git, and server basics you need to understand what you’re testing."
+  },
+  {
+   "nome": "Profissional 2030 · Auditor de IA",
+   "d": "Inventory, risk triage, and reporting without needing to be a programmer."
+  }
+ ],
+ "q14": [
+  {
+   "nome": "Profissional 2030 · Auditor de IA",
+   "d": "Scope and authorization, risk inventory, and reporting (not a pentest)."
+  },
+  {
+   "nome": "prof2030-lab",
+   "d": "A fictional company with 12 planted AI vulnerabilities for you to practice on."
+  },
+  {
+   "nome": "ia-sem-censura-defensiva",
+   "d": "Practice by testing your own app, with scope rules."
+  }
+ ],
+ "q15": [
+  {
+   "nome": "Formação Vendas com IA 4 — from zero to the first client",
+   "d": "An authorized audit as a first step into the field."
+  },
+  {
+   "nome": "Profissional 2030 · Auditor de IA",
+   "d": "How to define the scope and deliver a report the client can understand."
+  },
+  {
+   "nome": "blinda-site",
+   "d": "A diagnosis to offer after authorization: analyzes the website without changing anything."
+  }
+ ],
+ "q16": [
+  {
+   "nome": "AI Consultant — from label to results",
+   "d": "Start with the business’s real constraint, not the system’s label."
+  },
+  {
+   "nome": "Engenharia de Sistemas Operacionais de IA",
+   "d": "After understanding the client’s problem: the six layers of an AI command center."
+  },
+  {
+   "nome": "os-agentes",
+   "d": "A skill that guides you through building the foundation of an agent system, one layer at a time."
+  }
+ ],
+ "q17": [
+  {
+   "nome": "MCP — Model Context Protocol from the ground up",
+   "d": "From the concept to building your own MCP server."
+  },
+  {
+   "nome": "inema-agent-runtime",
+   "d": "A ladder of options: API, MCP, CLI, or screen, and when to use each."
+  },
+  {
+   "nome": "faxina-agentes",
+   "d": "A single, organized AGENTS.md with the rules the agent follows."
+  }
+ ],
+ "q18": [
+  {
+   "nome": "ia-sem-censura-defensiva",
+   "d": "The three options (provider, local, cloud) and the scope rules for each."
+  },
+  {
+   "nome": "LOOP-R Engenharia 4 · Segurança do loop autônomo",
+   "d": "Permissions and safeguards for people who have agents test systems."
+  }
+ ],
+ "q19": [
+  {
+   "nome": "Kit Local — the local lab",
+   "d": "Before training, understand what ready-made models can already do on your machine."
+  },
+  {
+   "nome": "Qual modelo de IA usar",
+   "d": "Before training, see which ready-made model can already handle your task."
+  }
+ ],
+ "q20": [
+  {
+   "nome": "Kit Local — the local lab",
+   "d": "Simulate how much model will fit in your memory before downloading."
+  },
+  {
+   "nome": "jarvis-local",
+   "d": "A voice assistant that runs 100% on your machine, with Ollama."
+  },
+  {
+   "nome": "CCOpen — Claude Code for free or next to nothing",
+   "d": "Use a local model on your machine to power the agent."
+  }
+ ]
+}

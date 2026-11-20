@@ -1,0 +1,25 @@
+{
+  "estilo": "Ilustração editorial 3D moderna, cinematográfica, formato 16:9 horizontal. Fundo escuro grafite (#0c0c10) com luz neutra e branca (nada de tom amarelado na foto inteira); um único acento de cor amarelo #FACC15 em poucos pontos de luz ou num objeto. Composição limpa, um assunto só, alto impacto, profundidade de campo. SEM NENHUM TEXTO, letra, número, logotipo ou marca na imagem. Pessoas adultas realistas, diversas. Se houver robô: humanoide industrial de tamanho adulto, estilo Tesla Optimus, visor preto liso, sem olhos/boca/rosto de tela; nunca robô pequeno, fofo ou mascote.",
+  "cenas": {
+    "q01": "Uma pessoa à noite olhando o celular cheio de notificações empilhadas que flutuam como cartões brilhantes ao redor dela, expressão cansada; ao fundo, um computador desligado.",
+    "q02": "Dois monitores lado a lado numa mesa escura; num deles um assistente de IA trabalha, no outro um segundo assistente observa e aponta para a primeira tela com um feixe de luz fino; mãos humanas relaxadas em primeiro plano segurando uma xícara.",
+    "q03": "Um terminal de linhas de código projetado no ar, conectado por cabos de luz a três pequenos computadores tipo Mac mini empilhados numa prateleira; uma pessoa inspeciona com atenção.",
+    "q04": "Um escudo translúcido protegendo uma pequena cidade de prédios de vidro, enquanto milhares de pequenos drones escuros se aproximam em enxame no horizonte; clima de tensão.",
+    "q05": "Um consultor sentado à mesa com a equipe de uma pequena empresa, desenhando num quadro de vidro um mapa simples de caminhos; a equipe atenta; ambiente de reunião moderna.",
+    "q06": "Uma balança de dois pratos: num lado uma pequena planta crescendo de um vaso com moedas, no outro um saco grande de dinheiro amarrado com correntes finas.",
+    "q07": "Mesa de trabalho vista de cima com uma calculadora, um caderno com gráficos desenhados à mão, duas setas de cenário (uma subindo, outra descendo) feitas de luz sobre o papel.",
+    "q08": "Um calendário físico grande de parede com alguns dias marcados por luzes pequenas e um dia grande marcado por uma luz forte, ao lado de um cadeado aberto examinado por uma lupa.",
+    "q09": "Um núcleo brilhante (o modelo) dentro de uma armadura mecânica complexa feita de engrenagens, braços de ferramentas e gavetas de memória; contraste entre o núcleo simples e a estrutura ao redor.",
+    "q10": "Três caminhos saindo de um mesmo ponto: um leva a um computador em casa, outro a um prédio de data center de um provedor, outro a uma fileira de servidores alugados na nuvem; vista aérea.",
+    "q11": "Uma mão entregando um mapa detalhado com rotas desenhadas a um robô humanoide estilo Tesla Optimus, visor preto liso, numa sala escura, enquanto outro robô ao fundo já anda sozinho sem mapa.",
+    "q12": "Um analista de segurança diante de uma tela com um carrinho de compras, e uma lupa revelando que a etiqueta de preço alterada não foi aceita pelo servidor (um selo de bloqueio sem texto).",
+    "q13": "Uma encruzilhada com três portas iluminadas num corredor escuro: uma com um quadro de aula, outra com uma mesa de reunião, outra com uma bancada de laboratório de segurança; uma pessoa decidindo.",
+    "q14": "Uma pessoa estudando à noite com um notebook, cercada por post-its colados na parede ligados por fios, uma lupa sobre uma linha de log; clima de investigação.",
+    "q15": "Dois profissionais se cumprimentando com um aperto de mão numa porta de escritório, um deles segurando uma pasta; postura respeitosa e acolhedora.",
+    "q16": "Uma caixa de ferramentas moderna e elegante sobre a mesa de um empresário, que olha mais para um mapa do próprio negócio aberto ao lado do que para a caixa.",
+    "q17": "Uma base de concreto (a fundação) com duas torres construídas em cima; um trabalhador ajusta um parafuso na base e as torres se ajustam junto, unidas por cabos de luz.",
+    "q18": "Duas chaves sobre uma mesa: uma chave oficial com cordão e crachá de acesso, outra chave serrada e improvisada; iluminação dramática separando as duas.",
+    "q19": "Um ateliê onde uma pessoa ajusta uma máquina pronta com ferramentas finas, enquanto ao fundo uma enorme fábrica vazia de construir máquinas do zero fica no escuro.",
+    "q20": "Um notebook prateado aberto sobre a mesa com um cérebro de luz compacto pairando acima, ocupando só metade de um recipiente de vidro transparente — sobra espaço."
+  }
+}
