@@ -101,7 +101,7 @@
    "d": "Usa correctamente un modelo sin barreras: solo en sistemas propios y con el alcance por escrito."
   },
   {
-   "nome": "inema-agent-runtime",
+   "nome": "ARCKHÉ-agent-runtime",
    "d": "Cómo el agente descubre y usa herramientas con reglas claras."
   }
  ],
@@ -205,7 +205,7 @@
    "d": "Del concepto a la creación de tu propio servidor MCP."
   },
   {
-   "nome": "inema-agent-runtime",
+   "nome": "ARCKHÉ-agent-runtime",
    "d": "Escalera de opciones: API, MCP, CLI o pantalla, y cuándo usar cada una."
   },
   {

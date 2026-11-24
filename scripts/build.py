@@ -6,8 +6,8 @@ import json, html, pathlib
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SLUG = "ia-20-respostas"
-REPO = f"https://github.com/inematds/{SLUG}"
-BASE = f"https://inematds.github.io/{SLUG}/guia/"
+REPO = f"https://github.com/linnoff88-dev/{SLUG}"
+BASE = f"https://linnoff88-dev.github.io/
 LANGS = {"pt": ("pt-BR", "guia/index.html", ""), "en": ("en", "guia/en/index.html", "en"), "es": ("es", "guia/es/index.html", "es")}
 E = html.escape
 
@@ -28,7 +28,7 @@ body.light nav{background:rgba(246,247,249,.85)}
 nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
-nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
 nav .clubpro{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
@@ -296,7 +296,7 @@ def barra(ui, sel, inicio, links=""):
     return f"""<nav><div class="wrap">
   <a class="brand" href="{inicio}"><span class="emoji">💬</span> {E(ui["brand"])}</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span>
   <div class="links">
     {links}
     <span class="lang">{sel}</span>
@@ -309,7 +309,7 @@ def barra(ui, sel, inicio, links=""):
 def rodape(ui):
     return f"""<footer><div class="wrap">
   <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">{E(ui["brand"])} · {E(ui["rodape"])} · <a href="{REPO}">inematds/{SLUG}</a> · <a href="https://inema.club">INEMA.CLUB</a></p>
+  <p style="margin-top:18px">{E(ui["brand"])} · {E(ui["rodape"])} · <a href="{REPO}">linnoff88-dev/{SLUG}</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div></footer>
 <script>{JS}</script>
 </body>

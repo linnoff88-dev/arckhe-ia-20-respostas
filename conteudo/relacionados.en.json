@@ -101,7 +101,7 @@
    "d": "Use an uncensored model the right way: only on systems you own, with a written scope."
   },
   {
-   "nome": "inema-agent-runtime",
+   "nome": "ARCKHÉ-agent-runtime",
    "d": "How an agent discovers and uses tools with clear rules."
   }
  ],
@@ -205,7 +205,7 @@
    "d": "From the concept to building your own MCP server."
   },
   {
-   "nome": "inema-agent-runtime",
+   "nome": "ARCKHÉ-agent-runtime",
    "d": "A ladder of options: API, MCP, CLI, or screen, and when to use each."
   },
   {
