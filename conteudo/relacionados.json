@@ -16,7 +16,7 @@
    "t": "projeto",
    "nome": "claude-session-kit",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Sessões enxutas: checkpoint, troca de sessão sem perder o fio e cota à vista.",
+   "d": "Sessões enxutas: checkpoint, troca de sessêo sem perder o fio e cota à vista.",
    "i18n": true
   }
  ],
@@ -32,7 +32,7 @@
    "t": "curso",
    "nome": "Computer Use com o GPT-6 Astra",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Como a IA opera programas pela tela quando não existe API."
+   "d": "Como a IA opera programas pela tela quando nêo existe API."
   },
   {
    "t": "projeto",
@@ -74,14 +74,14 @@
    "t": "projeto",
    "nome": "blinda-site",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Segurança do site vista por dentro: diagnóstico, plano, backup e simulação.",
+   "d": "Segurança do site vista por dentro: diagnóstico, plano, backup e simulaçêo.",
    "i18n": true
   },
   {
    "t": "curso",
    "nome": "LOOP-R Engenharia 4 · Segurança do loop autônomo",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Permissões por etapa, injeção pelo conteúdo lido e travas para agentes."
+   "d": "Permissões por etapa, injeçêo pelo conteúdo lido e travas para agentes."
   }
  ],
  "q05": [
@@ -89,11 +89,11 @@
    "t": "curso",
    "nome": "Profissional 2030 · Consultor de IA",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Diagnóstico, piloto e medição de valor para ajudar empresas a adotar IA."
+   "d": "Diagnóstico, piloto e mediçêo de valor para ajudar empresas a adotar IA."
   },
   {
    "t": "curso",
-   "nome": "Formação Vendas com IA 1 — 43 oportunidades",
+   "nome": "Formaçêo Vendas com IA 1 — 43 oportunidades",
    "url": "https://linnoff88-dev.github.io/
    "d": "Escolha o seu papel antes de vender: consultor, auditor, treinador ou técnico."
   },
@@ -135,14 +135,14 @@
    "t": "projeto",
    "nome": "blinda-site",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Diagnóstico local, plano e backup antes de mexer em produção.",
+   "d": "Diagnóstico local, plano e backup antes de mexer em produçêo.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "auditoria-seguranca",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Verificação rápida, só de leitura, das conexões do servidor.",
+   "d": "Verificaçêo rápida, só de leitura, das conexões do servidor.",
    "i18n": true
   }
  ],
@@ -167,7 +167,7 @@
    "t": "curso",
    "nome": "Kit Local — o laboratório local",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Rodar modelos na sua máquina com Ollama: o que cabe em cada configuração."
+   "d": "Rodar modelos na sua máquina com Ollama: o que cabe em cada configuraçêo."
   },
   {
    "t": "projeto",
@@ -195,7 +195,7 @@
    "t": "projeto",
    "nome": "7pa — Ficha do Agente",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Sete perguntas simples que viram a instrução pronta do agente.",
+   "d": "Sete perguntas simples que viram a instruçêo pronta do agente.",
    "i18n": true
   },
   {
@@ -211,7 +211,7 @@
    "t": "projeto",
    "nome": "execucao-longa",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Critério de pronto verificável e arquivos de estado para o agente não se perder.",
+   "d": "Critério de pronto verificável e arquivos de estado para o agente nêo se perder.",
    "i18n": true
   },
   {
@@ -248,7 +248,7 @@
    "t": "curso",
    "nome": "Profissional 2030 · Auditor de IA",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Escopo e autorização, inventário de riscos e relatório (não é pentest)."
+   "d": "Escopo e autorizaçêo, inventário de riscos e relatório (nêo é pentest)."
   },
   {
    "t": "projeto",
@@ -267,9 +267,9 @@
  "q15": [
   {
    "t": "curso",
-   "nome": "Formação Vendas com IA 4 — do zero ao primeiro cliente",
+   "nome": "Formaçêo Vendas com IA 4 — do zero ao primeiro cliente",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Auditoria com autorização por escrito como porta de entrada."
+   "d": "Auditoria com autorizaçêo por escrito como porta de entrada."
   },
   {
    "t": "curso",
@@ -281,7 +281,7 @@
    "t": "projeto",
    "nome": "blinda-site",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Diagnóstico para oferecer depois da autorização: analisa o site sem alterar nada.",
+   "d": "Diagnóstico para oferecer depois da autorizaçêo: analisa o site sem alterar nada.",
    "i18n": true
   }
  ],
@@ -290,7 +290,7 @@
    "t": "curso",
    "nome": "Consultor de IA — do rótulo ao resultado",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Comece pela restrição real do negócio, não pelo rótulo do sistema."
+   "d": "Comece pela restriçêo real do negócio, nêo pelo rótulo do sistema."
   },
   {
    "t": "curso",
@@ -311,7 +311,7 @@
    "t": "curso",
    "nome": "MCP — Model Context Protocol do zero",
    "url": "https://linnoff88-dev.github.io/
-   "d": "Do conceito à construção do seu próprio servidor MCP."
+   "d": "Do conceito à construçêo do seu próprio servidor MCP."
   },
   {
    "t": "projeto",
