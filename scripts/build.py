@@ -7,13 +7,13 @@ import json, html, pathlib
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SLUG = "ia-20-respostas"
 REPO = f"https://github.com/linnoff88-dev/{SLUG}"
-BASE = f"https://linnoff88-dev.github.io/
+BASE = f"https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 LANGS = {"pt": ("pt-BR", "guia/index.html", ""), "en": ("en", "guia/en/index.html", "en"), "es": ("es", "guia/es/index.html", "es")}
 E = html.escape
 
 CSS = r"""
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#fde68a;--sky:#38bdf8;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#854d0e;--amb2:#a16207;--sky:#0369a1;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;--amb2:#fde68a;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#854d0e;--amb2:#AA85B1;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}

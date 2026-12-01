@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![AI in Practice: 20 Answers](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![AI in Practice: 20 Answers](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 
 ## What it is
 
@@ -10,7 +10,7 @@ This page brings together 20 questions that come up every week among people who 
 
 ## 📖 Page
 
-Full page (PT/EN/ES): **https://linnoff88-dev.github.io/
+Full page (PT/EN/ES): **https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 
 ## How it is organized
 

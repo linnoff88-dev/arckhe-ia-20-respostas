@@ -3,19 +3,19 @@
   {
    "t": "projeto",
    "nome": "rAgentic-cs",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Controle o Claude Code e o Codex pelo Telegram, com sessões que continuam rodando."
   },
   {
    "t": "curso",
    "nome": "Claude como gestor de agentes",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Coordene várias sessões de agentes numa tela só, sem se perder."
   },
   {
    "t": "projeto",
    "nome": "claude-session-kit",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Sessões enxutas: checkpoint, troca de sessêo sem perder o fio e cota à vista.",
    "i18n": true
   }
@@ -24,20 +24,20 @@
   {
    "t": "projeto",
    "nome": "use-both-claude-codex",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Seis fluxos para usar Claude e Codex juntos: um planeja, o outro revisa.",
    "i18n": true
   },
   {
    "t": "curso",
    "nome": "Computer Use com o GPT-6 Astra",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Como a IA opera programas pela tela quando nêo existe API."
   },
   {
    "t": "projeto",
    "nome": "agente-claude-codex",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Deixe o seu setup independente de modelo: CLAUDE.md vira AGENTS.md.",
    "i18n": true
   }
@@ -46,19 +46,19 @@
   {
    "t": "curso",
    "nome": "Do chat ao agente, degrau 1 — o terminal",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Pasta, regras, segredos, Git e VPS para quem nunca usou o terminal."
   },
   {
    "t": "curso",
    "nome": "CLI-x — o terminal como interface dos agentes",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Por que o terminal virou a porta de entrada dos agentes."
   },
   {
    "t": "curso",
    "nome": "Codex Básico",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "O Codex no terminal e na interface gráfica, do básico ao avançado."
   }
  ],
@@ -66,21 +66,21 @@
   {
    "t": "projeto",
    "nome": "auditoria-seguranca",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Script só de leitura que testa as conexões do seu servidor contra falhas recentes.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "blinda-site",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Segurança do site vista por dentro: diagnóstico, plano, backup e simulaçêo.",
    "i18n": true
   },
   {
    "t": "curso",
    "nome": "LOOP-R Engenharia 4 · Segurança do loop autônomo",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Permissões por etapa, injeçêo pelo conteúdo lido e travas para agentes."
   }
  ],
@@ -88,19 +88,19 @@
   {
    "t": "curso",
    "nome": "Profissional 2030 · Consultor de IA",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Diagnóstico, piloto e mediçêo de valor para ajudar empresas a adotar IA."
   },
   {
    "t": "curso",
    "nome": "Formaçêo Vendas com IA 1 — 43 oportunidades",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Escolha o seu papel antes de vender: consultor, auditor, treinador ou técnico."
   },
   {
    "t": "projeto",
    "nome": "raio-x-margem",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Kit para mostrar, em reais, onde um negócio perde dinheiro.",
    "i18n": true
   }
@@ -109,7 +109,7 @@
   {
    "t": "projeto",
    "nome": "empresa-de-ia",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Calculadora de custo por tarefa: ajuda a montar o gasto mensal antes de decidir quanto captar.",
    "i18n": true
   }
@@ -118,7 +118,7 @@
   {
    "t": "projeto",
    "nome": "empresa-de-ia",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Raio-X de processos e calculadora de custo por tarefa feita com IA.",
    "i18n": true
   }
@@ -127,21 +127,21 @@
   {
    "t": "projeto",
    "nome": "ia-sem-censura-defensiva",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Teste a segurança do seu próprio app, com prompts e regras de escopo.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "blinda-site",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Diagnóstico local, plano e backup antes de mexer em produçêo.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "auditoria-seguranca",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Verificaçêo rápida, só de leitura, das conexões do servidor.",
    "i18n": true
   }
@@ -150,14 +150,14 @@
   {
    "t": "projeto",
    "nome": "ia-sem-censura-defensiva",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Modelo sem travas usado do jeito certo: só no que é seu, com escopo escrito.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "ARCKHÉ-agent-runtime",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Como o agente descobre e usa ferramentas com regras claras.",
    "i18n": true
   }
@@ -166,20 +166,20 @@
   {
    "t": "curso",
    "nome": "Kit Local — o laboratório local",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Rodar modelos na sua máquina com Ollama: o que cabe em cada configuraçêo."
   },
   {
    "t": "projeto",
    "nome": "Qual modelo de IA usar",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "O modelo certo para cada tarefa, com regras simples de escolha.",
    "i18n": true
   },
   {
    "t": "curso",
    "nome": "CCOpen — Claude Code de graça ou por quase nada",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Trocar o modelo por um local ou por um provedor barato."
   }
  ],
@@ -187,21 +187,21 @@
   {
    "t": "projeto",
    "nome": "Qual modelo de IA usar",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Quando vale o modelo de ponta e quando o menor resolve.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "7pa — Ficha do Agente",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Sete perguntas simples que viram a instruçêo pronta do agente.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "diga-o-que-importa",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Regra 5-4-3 para ensinar o agente: perguntas, autonomia e casos de teste.",
    "i18n": true
   }
@@ -210,21 +210,21 @@
   {
    "t": "projeto",
    "nome": "execucao-longa",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Critério de pronto verificável e arquivos de estado para o agente nêo se perder.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "hindsight",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Memória de longo prazo: o agente guarda e consolida o que aprendeu.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "sil-loop-r",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Registre falhas e aprove os aprendizados antes de virarem regra.",
    "i18n": true
   }
@@ -233,13 +233,13 @@
   {
    "t": "curso",
    "nome": "Do chat ao agente, degrau 1 — o terminal",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "O mínimo de terminal, Git e servidor para entender o que vai testar."
   },
   {
    "t": "curso",
    "nome": "Profissional 2030 · Auditor de IA",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Inventário, triagem de riscos e relatório, sem precisar ser programador."
   }
  ],
@@ -247,19 +247,19 @@
   {
    "t": "curso",
    "nome": "Profissional 2030 · Auditor de IA",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Escopo e autorizaçêo, inventário de riscos e relatório (nêo é pentest)."
   },
   {
    "t": "projeto",
    "nome": "prof2030-lab",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Empresa fictícia com 12 falhas de IA plantadas para você treinar."
   },
   {
    "t": "projeto",
    "nome": "ia-sem-censura-defensiva",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Pratique testando o seu próprio app, com regras de escopo.",
    "i18n": true
   }
@@ -268,19 +268,19 @@
   {
    "t": "curso",
    "nome": "Formaçêo Vendas com IA 4 — do zero ao primeiro cliente",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Auditoria com autorizaçêo por escrito como porta de entrada."
   },
   {
    "t": "curso",
    "nome": "Profissional 2030 · Auditor de IA",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Como montar o escopo e entregar um relatório que o cliente entende."
   },
   {
    "t": "projeto",
    "nome": "blinda-site",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Diagnóstico para oferecer depois da autorizaçêo: analisa o site sem alterar nada.",
    "i18n": true
   }
@@ -289,19 +289,19 @@
   {
    "t": "curso",
    "nome": "Consultor de IA — do rótulo ao resultado",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Comece pela restriçêo real do negócio, nêo pelo rótulo do sistema."
   },
   {
    "t": "curso",
    "nome": "Engenharia de Sistemas Operacionais de IA",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Depois de entender o problema do cliente: as seis camadas de um centro de comando de IA."
   },
   {
    "t": "projeto",
    "nome": "os-agentes",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Skill que guia a montagem da base do sistema de agentes, camada por camada.",
    "i18n": true
   }
@@ -310,20 +310,20 @@
   {
    "t": "curso",
    "nome": "MCP — Model Context Protocol do zero",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Do conceito à construçêo do seu próprio servidor MCP."
   },
   {
    "t": "projeto",
    "nome": "ARCKHÉ-agent-runtime",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Escada de vias: API, MCP, CLI ou tela, e quando usar cada uma.",
    "i18n": true
   },
   {
    "t": "projeto",
    "nome": "faxina-agentes",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Um AGENTS.md único e organizado, com as regras que o agente segue.",
    "i18n": true
   }
@@ -332,14 +332,14 @@
   {
    "t": "projeto",
    "nome": "ia-sem-censura-defensiva",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Os três caminhos (provedor, local, nuvem) e as regras de escopo de cada um.",
    "i18n": true
   },
   {
    "t": "curso",
    "nome": "LOOP-R Engenharia 4 · Segurança do loop autônomo",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Permissões e travas para quem coloca agentes para testar sistemas."
   }
  ],
@@ -347,13 +347,13 @@
   {
    "t": "curso",
    "nome": "Kit Local — o laboratório local",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Antes de treinar, entenda o que os modelos prontos já fazem na sua máquina."
   },
   {
    "t": "projeto",
    "nome": "Qual modelo de IA usar",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Antes de treinar, veja qual modelo pronto já resolve a sua tarefa.",
    "i18n": true
   }
@@ -362,20 +362,20 @@
   {
    "t": "curso",
    "nome": "Kit Local — o laboratório local",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Simule quanto modelo cabe na sua memória antes de baixar."
   },
   {
    "t": "projeto",
    "nome": "jarvis-local",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Um assistente de voz 100% na sua máquina, com Ollama.",
    "i18n": true
   },
   {
    "t": "curso",
    "nome": "CCOpen — Claude Code de graça ou por quase nada",
-   "url": "https://linnoff88-dev.github.io/
+   "url": "https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
    "d": "Use um modelo local da sua máquina como motor do agente."
   }
  ]
