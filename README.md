@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![IA na prática: 20 respostas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-20-respostas/guia/)
+[![IA na prática: 20 respostas](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-20-respostas/guia/index.html)
 
 ## O que é
 
@@ -60,4 +60,4 @@ scripts/gerar-imagens.sh q21
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-20-respostas)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-20-respostas/guia/index.html)
