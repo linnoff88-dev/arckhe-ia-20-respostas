@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How should you approach a company about potential security issues? — AI in Practice</title>
-<meta name="description" content="Don&#x27;t show up saying their system is terrible: offer to help check it and ask for permission.">
-<meta property="og:title" content="How should you approach a company about potential security issues? — AI in Practice">
-<meta property="og:description" content="Don&#x27;t show up saying their system is terrible: offer to help check it and ask for permission.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="en"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How should you approach a company about potential security issues? — AI in Practice</title><meta name="description" content="Don&#x27;t show up saying their system is terrible: offer to help check it and ask for permission."><meta property="og:title" content="How should you approach a company about potential security issues? — AI in Practice"><meta property="og:description" content="Don&#x27;t show up saying their system is terrible: offer to help check it and ask for permission."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Questions</a>
-    <span class="lang"><a href="../../../p/q15/">PT</a><a class="on" href="../../../en/p/q15/">EN</a><a href="../../../es/p/q15/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q15">← All questions</a><br>
-  <span class="chip">Question 15 · 🎓 Learning security and talking to clients</span>
-  <h1>How should you approach a company about potential security issues?</h1>
-  <div class="curta"><small>Short answer</small>Don&#x27;t show up saying their system is terrible: offer to help check it and ask for permission.</div>
-  <figure><img src="../../../assets/img/q15.jpg" alt="Illustration for question 15: How should you approach a company about potential security issues?" width="1280" height="720"></figure>
-  <p class="intro">You may think a company is exposed to a problem and want to help. How you approach them determines whether they become a client, shut the door, or even create a legal problem.</p>
-  <div class="lbl">The answer</div><p>A better approach: companies in their industry are facing certain issues—would they like help checking whether those issues affect them too?</p><p>Give them a reason to talk. Ask for permission. Explain what you can examine and what you&#x27;re qualified to do.</p><p>Showing up and saying “I&#x27;ve found all your flaws” is a terrible way to start a relationship.</p>
-  <h2>No testing before contact</h2><p>Don’t test any of the company’s systems before getting written permission. Not even a small test or one to use as an example. Without permission, it may be treated as an intrusion.</p><p>Also, don’t publicly expose anyone’s flaw, whether on social media, in a group, or as an example in a talk. That damages the relationship and may harm the company and its customers.</p><h2>Start the conversation with the industry</h2><p>Talk about problems companies in the same industry are facing, based on public information: common scams, reported data breaches, and risks from tools the industry often uses.</p><p>Then ask whether they’d like help checking whether any of this affects them. That gives the conversation a reason, avoids accusing anyone, and leaves the decision to the company.</p><h2>Be clear about what you do</h2><p>Explain what you can examine and what you’re qualified to do. For example, you can review account settings and permissions but not conduct a full penetration test. If the work goes beyond your limits, say that you can refer a specialist.</p><p>Once they agree, put the scope, dates, company contact, and what to do if anything unexpected happens in writing.</p><h2>If the company already has a channel</h2><p>Some companies have a vulnerability disclosure program with rules for people who find flaws. If one exists, follow its rules. If not, keep the conversation respectful and get formal permission.</p>
-  <div class="ex"><small>An example</small>A consultant notices that many clinics in town use the same online scheduling system. Instead of testing one clinic’s website, they contact the manager and explain that clinics have been hit by message scams using patient data. They ask whether she wants an access settings review. She agrees, and they sign a document defining the scope before any checks begin.</div>
-  <div class="diag"><div class="dt">The idea in one image</div><div class="dc c2"><div class="col alerta" data-i style="--i:0"><h4><span class="t" aria-hidden="true">✗</span>Don&#x27;t</h4><ul><li>“Your system is terrible”</li><li>“I&#x27;ve found all your flaws”</li></ul></div><div class="col bom" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✓</span>Do</h4><ul><li>“Companies in your industry are seeing X”</li><li>“Would you like help checking?”</li><li>Ask for permission</li></ul></div></div></div>
-  <div class="lbl">In practice</div><ol class="passos"><li>Research public, known risks in the company’s industry.</li><li>Prepare a short message about the industry, not the company’s flaws.</li><li>Explain what you can examine and what is outside your expertise.</li><li>Ask permission and wait for a response without testing anything first.</li><li>Put the scope, dates, and contact in writing before starting.</li><li>Deliver the results privately to the company.</li></ol>
-  <div class="lbl">Common mistakes</div><ul class="erros"><li>Testing the system before getting permission to have proof, which may be a crime and destroys trust.</li><li>Opening by saying you found all their flaws, which puts the company on the defensive.</li><li>Publicly exposing a flaw to apply pressure, which harms customers and your reputation.</li><li>Promising more than you know how to do, which creates problems in the middle of the work.</li></ul>
-  <div class="lbl">Key takeaway</div><ul class="pontos"><li>Talk about the industry, not their flaws.</li><li>Ask permission before looking.</li><li>Be clear about what you can do.</li></ul>
-  <div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Formaçêo Vendas com IA 4 — from zero to the first client</span><span class="ds">An authorized audit as a first step into the field.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Profissional 2030 · Auditor de IA</span><span class="ds">How to define the scope and deliver a report the client can understand.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">blinda-site</span><span class="ds">A diagnosis to offer after authorization: analyzes the website without changing anything.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p>
-  <nav class="pn" aria-label="Questions"><a class="pv" href="../q14/"><small>← Previous question</small>How can I learn security? Is there a course you&#x27;d recommend?</a><a class="nx" href="../q16/"><small>Next question →</small>Is there still a market for selling a custom “AI operating system”?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">AI in Practice · Free, open content from ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Questions</a><span class="lang"><a href="../../../p/q15/">PT</a><a class="on" href="../../../en/p/q15/">EN</a><a href="../../../es/p/q15/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q15">← All questions</a><br><span class="chip">Question 15 · 🎓 Learning security and talking to clients</span><h1>How should you approach a company about potential security issues?</h1><div class="curta"><small>Short answer</small>Don&#x27;t show up saying their system is terrible: offer to help check it and ask for permission.</div><figure><img src="../../../assets/img/q15.jpg" alt="Illustration for question 15: How should you approach a company about potential security issues?" width="1280" height="720"></figure><p class="intro">You may think a company is exposed to a problem and want to help. How you approach them determines whether they become a client, shut the door, or even create a legal problem.</p><div class="lbl">The answer</div><p>A better approach: companies in their industry are facing certain issues—would they like help checking whether those issues affect them too?</p><p>Give them a reason to talk. Ask for permission. Explain what you can examine and what you&#x27;re qualified to do.</p><p>Showing up and saying “I&#x27;ve found all your flaws” is a terrible way to start a relationship.</p><h2>No testing before contact</h2><p>Don’t test any of the company’s systems before getting written permission. Not even a small test or one to use as an example. Without permission, it may be treated as an intrusion.</p><p>Also, don’t publicly expose anyone’s flaw, whether on social media, in a group, or as an example in a talk. That damages the relationship and may harm the company and its customers.</p><h2>Start the conversation with the industry</h2><p>Talk about problems companies in the same industry are facing, based on public information: common scams, reported data breaches, and risks from tools the industry often uses.</p><p>Then ask whether they’d like help checking whether any of this affects them. That gives the conversation a reason, avoids accusing anyone, and leaves the decision to the company.</p><h2>Be clear about what you do</h2><p>Explain what you can examine and what you’re qualified to do. For example, you can review account settings and permissions but not conduct a full penetration test. If the work goes beyond your limits, say that you can refer a specialist.</p><p>Once they agree, put the scope, dates, company contact, and what to do if anything unexpected happens in writing.</p><h2>If the company already has a channel</h2><p>Some companies have a vulnerability disclosure program with rules for people who find flaws. If one exists, follow its rules. If not, keep the conversation respectful and get formal permission.</p><div class="ex"><small>An example</small>A consultant notices that many clinics in town use the same online scheduling system. Instead of testing one clinic’s website, they contact the manager and explain that clinics have been hit by message scams using patient data. They ask whether she wants an access settings review. She agrees, and they sign a document defining the scope before any checks begin.</div><div class="diag"><div class="dt">The idea in one image</div><div class="dc c2"><div class="col alerta" data-i style="--i:0"><h4><span class="t" aria-hidden="true">✗</span>Don&#x27;t</h4><ul><li>“Your system is terrible”</li><li>“I&#x27;ve found all your flaws”</li></ul></div><div class="col bom" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✓</span>Do</h4><ul><li>“Companies in your industry are seeing X”</li><li>“Would you like help checking?”</li><li>Ask for permission</li></ul></div></div></div><div class="lbl">In practice</div><ol class="passos"><li>Research public, known risks in the company’s industry.</li><li>Prepare a short message about the industry, not the company’s flaws.</li><li>Explain what you can examine and what is outside your expertise.</li><li>Ask permission and wait for a response without testing anything first.</li><li>Put the scope, dates, and contact in writing before starting.</li><li>Deliver the results privately to the company.</li></ol><div class="lbl">Common mistakes</div><ul class="erros"><li>Testing the system before getting permission to have proof, which may be a crime and destroys trust.</li><li>Opening by saying you found all their flaws, which puts the company on the defensive.</li><li>Publicly exposing a flaw to apply pressure, which harms customers and your reputation.</li><li>Promising more than you know how to do, which creates problems in the middle of the work.</li></ul><div class="lbl">Key takeaway</div><ul class="pontos"><li>Talk about the industry, not their flaws.</li><li>Ask permission before looking.</li><li>Be clear about what you can do.</li></ul><div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Formação Vendas com IA 4 — from zero to the first client</span><span class="ds">An authorized audit as a first step into the field.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Profissional 2030 · Auditor de IA</span><span class="ds">How to define the scope and deliver a report the client can understand.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">blinda-site</span><span class="ds">A diagnosis to offer after authorization: analyzes the website without changing anything.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p><nav class="pn" aria-label="Questions"><a class="pv" href="../q14/"><small>← Previous question</small>How can I learn security? Is there a course you&#x27;d recommend?</a><a class="nx" href="../q16/"><small>Next question →</small>Is there still a market for selling a custom “AI operating system”?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">AI in Practice · Free, open content from Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

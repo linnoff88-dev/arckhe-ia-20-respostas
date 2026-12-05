@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia? — IA en la práctica</title>
-<meta name="description" content="Sí: con los modelos pequeños, sé mucho más explícito.">
-<meta property="og:title" content="¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia? — IA en la práctica">
-<meta property="og:description" content="Sí: con los modelos pequeños, sé mucho más explícito.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="es"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia? — IA en la práctica</title><meta name="description" content="Sí: con los modelos pequeños, sé mucho más explícito."><meta property="og:title" content="¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia? — IA en la práctica"><meta property="og:description" content="Sí: con los modelos pequeños, sé mucho más explícito."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Preguntas</a>
-    <span class="lang"><a href="../../../p/q11/">PT</a><a href="../../../en/p/q11/">EN</a><a class="on" href="../../../es/p/q11/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q11">← Todas las preguntas</a><br>
-  <span class="chip">Pregunta 11 · 🛡️ Pruebas de seguridad</span>
-  <h1>¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia?</h1>
-  <div class="curta"><small>Respuesta breve</small>Sí: con los modelos pequeños, sé mucho más explícito.</div>
-  <figure><img src="../../../assets/img/q11.jpg" alt="Ilustración de la pregunta 11: ¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia?" width="1280" height="720"></figure>
-  <p class="intro">Mucha gente cambia de modelo para ahorrar o ganar velocidad y se sorprende cuando empeora el resultado. Casi siempre el problema no es el modelo, sino la instrucción, que se escribió para un modelo que entendía más cosas por su cuenta.</p>
-  <div class="lbl">La respuesta</div><p>Los modelos de vanguardia entienden mejor lo que quisiste decir, así que puedes dejar más cosas implícitas.</p><p>Con modelos pequeños, conviene dar objetivos más claros, más contexto y más orientación cuando se atascan.</p><p>En un trabajo de seguridad, todo empieza con la pregunta concreta del cliente: ¿están expuestos los datos de sus clientes? ¿Se puede burlar una barrera de pago? ¿O se trata de un análisis general? Son trabajos distintos, y la solicitud y el alcance deben reflejarlo.</p>
-  <h2>Qué cambia de un modelo a otro</h2><p>Un modelo de punta completa los vacíos con sentido común. Si le pides que revise un contrato, ya supone que debe mirar los plazos, las multas y las cláusulas extrañas. Un modelo más pequeño hace exactamente lo que está escrito y se detiene ahí.</p><p>Por eso, la misma instrucción (el prompt, el texto que le envías a la IA) puede dar un excelente resultado con un modelo y uno superficial con otro. El modelo pequeño no es tonto: simplemente necesita más orientación.</p><h2>Los tres refuerzos para modelos más pequeños</h2><p>Primero, un objetivo claro: di qué significa tener éxito, de forma verificable. En vez de analizar el sitio, pídele que enumere las páginas que muestran datos de clientes sin pedirles que inicien sesión.</p><p>Segundo, contexto (la información de fondo que necesita la IA para entender el caso): qué sistema es, para quién es y qué se probó. Tercero, una indicación para cuando se atasque: si repitió el mismo intento dos veces, dile que cambie de camino y cuál debe seguir.</p><h2>En seguridad, el alcance va primero</h2><p>El alcance es el límite acordado del trabajo: qué se puede probar, cómo y hasta dónde. Se define a partir de la pregunta del cliente y no de las ganas de probarlo todo.</p><p>Saber si se filtran datos de clientes es una investigación. Saber si se puede eludir la barrera del pago es otra. Un análisis general es una tercera. Cada una requiere instrucciones, herramientas e informes distintos, y el modelo pequeño solo da en el blanco si el alcance está escrito en las instrucciones.</p><h2>Cuándo conviene usar el modelo más pequeño</h2><p>Los modelos más pequeños suelen ser más baratos y rápidos. Valen la pena para tareas repetitivas y bien definidas cuyo paso a paso puedes describir. Para tareas abiertas, en las que ni tú sabes cuál es el camino, el modelo de punta suele rendir más. Prueba ambos con la misma tarea antes de decidir.</p>
-  <div class="ex"><small>Un ejemplo</small>Una empresa quiere saber si el área de clientes de su sitio muestra los datos de otra persona al cambiar el número de pedido en la dirección web. Con un modelo de punta, basta con describir el objetivo. Con un modelo más pequeño, la instrucción debe indicar qué página revisar, qué dos cuentas de prueba usar, qué se considera una filtración de datos y qué hacer si el primer intento no da resultado.</div>
-  <div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>Modelo de vanguardia</h4><ul><li>Solicitud breve</li><li>Entiende lo implícito</li></ul></div><div class="col bom" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✓</span>Modelo pequeño</h4><ul><li>Objetivo claro</li><li>Más contexto</li><li>Orientación cuando se atasca</li></ul></div></div></div>
-  <div class="lbl">En la práctica</div><ol class="passos"><li>Escribe en una frase la pregunta del cliente antes de dar cualquier instrucción.</li><li>Convierte esa pregunta en un alcance: qué se puede hacer, qué no y hasta dónde llegar.</li><li>Define qué cuenta como resultado de forma que se pueda verificar.</li><li>Agrega el contexto que el modelo no puede adivinar.</li><li>Ejecuta la misma tarea con el modelo más pequeño y el de punta, y compara.</li><li>Guarda la instrucción que funcionó para volver a usarla.</li></ol>
-  <div class="lbl">Errores comunes</div><ul class="erros"><li>Usar con el modelo más pequeño el mismo prompt breve del modelo de punta, porque no completa lo que falta.</li><li>Empezar a probar sin dejar el alcance por escrito, lo que mezcla trabajos distintos y confunde el informe.</li><li>Dejar que el agente insista en el mismo camino y desperdicie tiempo y dinero sin avanzar.</li></ul>
-  <div class="lbl">Para recordar</div><ul class="pontos"><li>Modelo de vanguardia: puedes dejar cosas implícitas.</li><li>Modelo pequeño: objetivo, contexto y orientación.</li><li>El alcance nace de la pregunta del cliente.</li></ul>
-  <div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">Qué modelo de IA usar</span><span class="ds">Cuándo conviene un modelo de última generación y cuándo basta con uno más pequeño.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">7pa — Ficha del Agente</span><span class="ds">Siete preguntas sencillas que se convierten en instrucciones listas para el agente.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">diga-o-que-importa</span><span class="ds">Regla 5-4-3 para enseñar al agente: preguntas, autonomía y casos de prueba.</span></span></a></li></ul>
-  <nav class="pn" aria-label="Preguntas"><a class="pv" href="../q10/"><small>← Pregunta anterior</small>¿Ejecuto el modelo en mi máquina, con un proveedor o en un servicio como RunPod?</a><a class="nx" href="../q12/"><small>Pregunta siguiente →</small>¿El agente se vuelve «más inteligente» a medida que prueba? ¿Y tratar de cambiar un precio equivale a lograrlo?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Preguntas</a><span class="lang"><a href="../../../p/q11/">PT</a><a href="../../../en/p/q11/">EN</a><a class="on" href="../../../es/p/q11/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q11">← Todas las preguntas</a><br><span class="chip">Pregunta 11 · 🛡️ Pruebas de seguridad</span><h1>¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia?</h1><div class="curta"><small>Respuesta breve</small>Sí: con los modelos pequeños, sé mucho más explícito.</div><figure><img src="../../../assets/img/q11.jpg" alt="Ilustración de la pregunta 11: ¿Escribes instrucciones distintas para los modelos pequeños y los modelos de vanguardia?" width="1280" height="720"></figure><p class="intro">Mucha gente cambia de modelo para ahorrar o ganar velocidad y se sorprende cuando empeora el resultado. Casi siempre el problema no es el modelo, sino la instrucción, que se escribió para un modelo que entendía más cosas por su cuenta.</p><div class="lbl">La respuesta</div><p>Los modelos de vanguardia entienden mejor lo que quisiste decir, así que puedes dejar más cosas implícitas.</p><p>Con modelos pequeños, conviene dar objetivos más claros, más contexto y más orientación cuando se atascan.</p><p>En un trabajo de seguridad, todo empieza con la pregunta concreta del cliente: ¿están expuestos los datos de sus clientes? ¿Se puede burlar una barrera de pago? ¿O se trata de un análisis general? Son trabajos distintos, y la solicitud y el alcance deben reflejarlo.</p><h2>Qué cambia de un modelo a otro</h2><p>Un modelo de punta completa los vacíos con sentido común. Si le pides que revise un contrato, ya supone que debe mirar los plazos, las multas y las cláusulas extrañas. Un modelo más pequeño hace exactamente lo que está escrito y se detiene ahí.</p><p>Por eso, la misma instrucción (el prompt, el texto que le envías a la IA) puede dar un excelente resultado con un modelo y uno superficial con otro. El modelo pequeño no es tonto: simplemente necesita más orientación.</p><h2>Los tres refuerzos para modelos más pequeños</h2><p>Primero, un objetivo claro: di qué significa tener éxito, de forma verificable. En vez de analizar el sitio, pídele que enumere las páginas que muestran datos de clientes sin pedirles que inicien sesión.</p><p>Segundo, contexto (la información de fondo que necesita la IA para entender el caso): qué sistema es, para quién es y qué se probó. Tercero, una indicación para cuando se atasque: si repitió el mismo intento dos veces, dile que cambie de camino y cuál debe seguir.</p><h2>En seguridad, el alcance va primero</h2><p>El alcance es el límite acordado del trabajo: qué se puede probar, cómo y hasta dónde. Se define a partir de la pregunta del cliente y no de las ganas de probarlo todo.</p><p>Saber si se filtran datos de clientes es una investigación. Saber si se puede eludir la barrera del pago es otra. Un análisis general es una tercera. Cada una requiere instrucciones, herramientas e informes distintos, y el modelo pequeño solo da en el blanco si el alcance está escrito en las instrucciones.</p><h2>Cuándo conviene usar el modelo más pequeño</h2><p>Los modelos más pequeños suelen ser más baratos y rápidos. Valen la pena para tareas repetitivas y bien definidas cuyo paso a paso puedes describir. Para tareas abiertas, en las que ni tú sabes cuál es el camino, el modelo de punta suele rendir más. Prueba ambos con la misma tarea antes de decidir.</p><div class="ex"><small>Un ejemplo</small>Una empresa quiere saber si el área de clientes de su sitio muestra los datos de otra persona al cambiar el número de pedido en la dirección web. Con un modelo de punta, basta con describir el objetivo. Con un modelo más pequeño, la instrucción debe indicar qué página revisar, qué dos cuentas de prueba usar, qué se considera una filtración de datos y qué hacer si el primer intento no da resultado.</div><div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>Modelo de vanguardia</h4><ul><li>Solicitud breve</li><li>Entiende lo implícito</li></ul></div><div class="col bom" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✓</span>Modelo pequeño</h4><ul><li>Objetivo claro</li><li>Más contexto</li><li>Orientación cuando se atasca</li></ul></div></div></div><div class="lbl">En la práctica</div><ol class="passos"><li>Escribe en una frase la pregunta del cliente antes de dar cualquier instrucción.</li><li>Convierte esa pregunta en un alcance: qué se puede hacer, qué no y hasta dónde llegar.</li><li>Define qué cuenta como resultado de forma que se pueda verificar.</li><li>Agrega el contexto que el modelo no puede adivinar.</li><li>Ejecuta la misma tarea con el modelo más pequeño y el de punta, y compara.</li><li>Guarda la instrucción que funcionó para volver a usarla.</li></ol><div class="lbl">Errores comunes</div><ul class="erros"><li>Usar con el modelo más pequeño el mismo prompt breve del modelo de punta, porque no completa lo que falta.</li><li>Empezar a probar sin dejar el alcance por escrito, lo que mezcla trabajos distintos y confunde el informe.</li><li>Dejar que el agente insista en el mismo camino y desperdicie tiempo y dinero sin avanzar.</li></ul><div class="lbl">Para recordar</div><ul class="pontos"><li>Modelo de vanguardia: puedes dejar cosas implícitas.</li><li>Modelo pequeño: objetivo, contexto y orientación.</li><li>El alcance nace de la pregunta del cliente.</li></ul><div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">Qué modelo de IA usar</span><span class="ds">Cuándo conviene un modelo de última generación y cuándo basta con uno más pequeño.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">7pa — Ficha del Agente</span><span class="ds">Siete preguntas sencillas que se convierten en instrucciones listas para el agente.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">diga-o-que-importa</span><span class="ds">Regla 5-4-3 para enseñar al agente: preguntas, autonomía y casos de prueba.</span></span></a></li></ul><nav class="pn" aria-label="Preguntas"><a class="pv" href="../q10/"><small>← Pregunta anterior</small>¿Ejecuto el modelo en mi máquina, con un proveedor o en un servicio como RunPod?</a><a class="nx" href="../q12/"><small>Pregunta siguiente →</small>¿El agente se vuelve «más inteligente» a medida que prueba? ¿Y tratar de cambiar un precio equivale a lograrlo?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

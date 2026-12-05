@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How can I get Codex to manage Claude? Do I need an API integration? — AI in Practice</title>
-<meta name="description" content="No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.">
-<meta property="og:title" content="How can I get Codex to manage Claude? Do I need an API integration? — AI in Practice">
-<meta property="og:description" content="No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="en"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How can I get Codex to manage Claude? Do I need an API integration? — AI in Practice</title><meta name="description" content="No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen."><meta property="og:title" content="How can I get Codex to manage Claude? Do I need an API integration? — AI in Practice"><meta property="og:description" content="No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Questions</a>
-    <span class="lang"><a href="../../../p/q02/">PT</a><a class="on" href="../../../en/p/q02/">EN</a><a href="../../../es/p/q02/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q02">← All questions</a><br>
-  <span class="chip">Question 02 · 🖥️ Tools and desktop workflows</span>
-  <h1>How can I get Codex to manage Claude? Do I need an API integration?</h1>
-  <div class="curta"><small>Short answer</small>No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.</div>
-  <figure><img src="../../../assets/img/q02.jpg" alt="Illustration for question 2: How can I get Codex to manage Claude? Do I need an API integration?" width="1280" height="720"></figure>
-  <p class="intro">Having one agent supervise another sounds like something for programmers, with API integration. In practice, you can set it up with both apps open side by side, as long as you manage the context and security.</p>
-  <div class="lbl">The answer</div><p>With both apps open, you can ask Codex to keep an eye on Claude: check what it produced, navigate, answer a question, open another session, or unblock something that stalled overnight.</p><p>What makes this work is the context you provide: the goal and the decisions you would make in Claude&#x27;s place.</p><p>Note: to interact with the screen, Codex needs permission to control the computer (mouse, keyboard, and windows). Grant that permission only on a machine and account with no sensitive data open, and supervise the first few sessions.</p><p>You can also coordinate the two through the command line, but the desktop apps get the job done without adding another system to maintain.</p>
-  <h2>How it works without an API</h2><p>An API (a direct connection between programs through code) isn’t needed here. Codex uses computer control: it sees the screen, moves the mouse, types, and switches windows, as a person would.</p><p>That lets it read Claude’s response, type the next instruction, approve a step, or open a new session when the previous one gets stuck.</p><h2>Context is what makes the difference</h2><p>Codex can make good decisions only if it knows what you want. Before leaving it on its own, write down the goal, what counts as done, and how it should handle the most likely questions.</p><p>Example: if Claude asks you to choose between two options, pick the simpler one; if it asks to delete files, stop and let me know. The clearer these rules are, the less the supervisor has to improvise.</p><h2>Security comes first</h2><p>Computer control is a powerful permission. The agent can click anything that’s open: email, banking, company folders. So use a separate computer or user account, with no sensitive data open and no passwords saved in the browser.</p><p>For the first few runs, watch the screen and stop it at the first sign of unusual behavior.</p><h2>When to switch to the terminal</h2><p>If coordinating the agents becomes part of your daily routine, the CLI (command-line interface, where programs receive instructions as text) may be worth using. It’s more predictable than clicking around the screen, but you’ll need to build and maintain scripts. To get started, the desktop apps are enough.</p>
-  <div class="ex"><small>An example</small>Imagine an analyst who has Claude organize system documentation overnight. He asks Codex to check at intervals whether Claude has stopped with a question, respond according to the rules in the goal file, and record what it did. In the morning, the analyst reads the notes before checking the result.</div>
-  <div class="diag"><div class="dt">The idea in one image</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>You provide the context</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Codex observes the screen</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Claude does the work</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Codex checks and unblocks</div></div></div>
-  <div class="lbl">In practice</div><ol class="passos"><li>Prepare a separate user account or computer, with no sensitive data open.</li><li>Write the goal, completion criteria, and decision rules in a file.</li><li>Open both apps and give the file to each of them.</li><li>Give Codex computer control permission only in that account.</li><li>Monitor the first runs and adjust the rules wherever it hesitated.</li><li>Ask Codex to record what it did so you can review it later.</li></ol>
-  <div class="lbl">Common mistakes</div><ul class="erros"><li>Giving it computer control on your main computer: one wrong click can affect real data.</li><li>Just saying “take care of Claude”: without criteria, the supervisor is guessing.</li><li>Leaving it unsupervised the first time: problems are most likely to show up at the beginning.</li></ul>
-  <div class="lbl">Key takeaway</div><ul class="pontos"><li>No API: one agent looks at the other&#x27;s screen.</li><li>Explain the goal and your decision criteria.</li><li>Computer control is a powerful permission: use it carefully.</li></ul>
-  <div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">use-both-claude-codex</span><span class="ds">Six workflows for using Claude and Codex together: one plans, the other reviews.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Computer Use com o GPT-6 Astra</span><span class="ds">How AI operates programs through the screen when there’s no API.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">agente-claude-codex</span><span class="ds">Make your setup model-independent: CLAUDE.md becomes AGENTS.md.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p>
-  <nav class="pn" aria-label="Questions"><a class="pv" href="../q01/"><small>← Previous question</small>Is it worth using an app that controls all your agents from your phone?</a><a class="nx" href="../q03/"><small>Next question →</small>With desktop apps this good, when is the terminal still worth using?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">AI in Practice · Free, open content from ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Questions</a><span class="lang"><a href="../../../p/q02/">PT</a><a class="on" href="../../../en/p/q02/">EN</a><a href="../../../es/p/q02/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q02">← All questions</a><br><span class="chip">Question 02 · 🖥️ Tools and desktop workflows</span><h1>How can I get Codex to manage Claude? Do I need an API integration?</h1><div class="curta"><small>Short answer</small>No API (a direct connection between programs) is needed: both desktop apps stay open, and Codex interacts with Claude through the screen.</div><figure><img src="../../../assets/img/q02.jpg" alt="Illustration for question 2: How can I get Codex to manage Claude? Do I need an API integration?" width="1280" height="720"></figure><p class="intro">Having one agent supervise another sounds like something for programmers, with API integration. In practice, you can set it up with both apps open side by side, as long as you manage the context and security.</p><div class="lbl">The answer</div><p>With both apps open, you can ask Codex to keep an eye on Claude: check what it produced, navigate, answer a question, open another session, or unblock something that stalled overnight.</p><p>What makes this work is the context you provide: the goal and the decisions you would make in Claude&#x27;s place.</p><p>Note: to interact with the screen, Codex needs permission to control the computer (mouse, keyboard, and windows). Grant that permission only on a machine and account with no sensitive data open, and supervise the first few sessions.</p><p>You can also coordinate the two through the command line, but the desktop apps get the job done without adding another system to maintain.</p><h2>How it works without an API</h2><p>An API (a direct connection between programs through code) isn’t needed here. Codex uses computer control: it sees the screen, moves the mouse, types, and switches windows, as a person would.</p><p>That lets it read Claude’s response, type the next instruction, approve a step, or open a new session when the previous one gets stuck.</p><h2>Context is what makes the difference</h2><p>Codex can make good decisions only if it knows what you want. Before leaving it on its own, write down the goal, what counts as done, and how it should handle the most likely questions.</p><p>Example: if Claude asks you to choose between two options, pick the simpler one; if it asks to delete files, stop and let me know. The clearer these rules are, the less the supervisor has to improvise.</p><h2>Security comes first</h2><p>Computer control is a powerful permission. The agent can click anything that’s open: email, banking, company folders. So use a separate computer or user account, with no sensitive data open and no passwords saved in the browser.</p><p>For the first few runs, watch the screen and stop it at the first sign of unusual behavior.</p><h2>When to switch to the terminal</h2><p>If coordinating the agents becomes part of your daily routine, the CLI (command-line interface, where programs receive instructions as text) may be worth using. It’s more predictable than clicking around the screen, but you’ll need to build and maintain scripts. To get started, the desktop apps are enough.</p><div class="ex"><small>An example</small>Imagine an analyst who has Claude organize system documentation overnight. He asks Codex to check at intervals whether Claude has stopped with a question, respond according to the rules in the goal file, and record what it did. In the morning, the analyst reads the notes before checking the result.</div><div class="diag"><div class="dt">The idea in one image</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>You provide the context</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Codex observes the screen</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Claude does the work</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Codex checks and unblocks</div></div></div><div class="lbl">In practice</div><ol class="passos"><li>Prepare a separate user account or computer, with no sensitive data open.</li><li>Write the goal, completion criteria, and decision rules in a file.</li><li>Open both apps and give the file to each of them.</li><li>Give Codex computer control permission only in that account.</li><li>Monitor the first runs and adjust the rules wherever it hesitated.</li><li>Ask Codex to record what it did so you can review it later.</li></ol><div class="lbl">Common mistakes</div><ul class="erros"><li>Giving it computer control on your main computer: one wrong click can affect real data.</li><li>Just saying “take care of Claude”: without criteria, the supervisor is guessing.</li><li>Leaving it unsupervised the first time: problems are most likely to show up at the beginning.</li></ul><div class="lbl">Key takeaway</div><ul class="pontos"><li>No API: one agent looks at the other&#x27;s screen.</li><li>Explain the goal and your decision criteria.</li><li>Computer control is a powerful permission: use it carefully.</li></ul><div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">use-both-claude-codex</span><span class="ds">Six workflows for using Claude and Codex together: one plans, the other reviews.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Computer Use com o GPT-6 Astra</span><span class="ds">How AI operates programs through the screen when there’s no API.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">agente-claude-codex</span><span class="ds">Make your setup model-independent: CLAUDE.md becomes AGENTS.md.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p><nav class="pn" aria-label="Questions"><a class="pv" href="../q01/"><small>← Previous question</small>Is it worth using an app that controls all your agents from your phone?</a><a class="nx" href="../q03/"><small>Next question →</small>With desktop apps this good, when is the terminal still worth using?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">AI in Practice · Free, open content from Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

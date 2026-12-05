@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Como abordar uma empresa sobre possíveis problemas de segurança? — IA na Prática</title>
-<meta name="description" content="Nunca chegue dizendo que o sistema deles é péssimo: ofereça ajuda para verificar e peça permissêo.">
-<meta property="og:title" content="Como abordar uma empresa sobre possíveis problemas de segurança? — IA na Prática">
-<meta property="og:description" content="Nunca chegue dizendo que o sistema deles é péssimo: ofereça ajuda para verificar e peça permissêo.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Como abordar uma empresa sobre possíveis problemas de segurança? — IA na Prática</title><meta name="description" content="Nunca chegue dizendo que o sistema deles é péssimo: ofereça ajuda para verificar e peça permissão."><meta property="og:title" content="Como abordar uma empresa sobre possíveis problemas de segurança? — IA na Prática"><meta property="og:description" content="Nunca chegue dizendo que o sistema deles é péssimo: ofereça ajuda para verificar e peça permissão."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> IA na Prática</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Perguntas</a>
-    <span class="lang"><a class="on" href="../../p/q15/">PT</a><a href="../../en/p/q15/">EN</a><a href="../../es/p/q15/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q15">← Todas as perguntas</a><br>
-  <span class="chip">Pergunta 15 · 🎓 Aprender segurança e falar com clientes</span>
-  <h1>Como abordar uma empresa sobre possíveis problemas de segurança?</h1>
-  <div class="curta"><small>Resposta curta</small>Nunca chegue dizendo que o sistema deles é péssimo: ofereça ajuda para verificar e peça permissêo.</div>
-  <figure><img src="../../assets/img/q15.jpg" alt="Ilustraçêo da pergunta 15: Como abordar uma empresa sobre possíveis problemas de segurança?" width="1280" height="720"></figure>
-  <p class="intro">Você pode achar que uma empresa está exposta a um problema e querer ajudar. O jeito de chegar decide se vira um cliente, uma porta fechada ou até um problema jurídico.</p>
-  <div class="lbl">A resposta</div><p>Uma abordagem melhor: empresas do setor deles estêo enfrentando certos problemas — eles gostariam de ajuda para verificar se isso os afeta também?</p><p>Dê um motivo para a conversa. Peça permissêo. Explique o que você pode examinar e para o que está qualificado.</p><p>Chegar dizendo “encontrei todos os seus defeitos” é um péssimo começo de relacionamento.</p>
-  <h2>Antes do contato, nada de testes</h2><p>Nêo teste nenhum sistema da empresa antes de ter autorizaçêo por escrito. Nem um teste leve, nem para ter um exemplo para mostrar. Sem permissêo, isso pode ser tratado como invasêo.</p><p>Também nêo exponha falha de ninguém em público, nem em redes sociais, nem em grupo, nem como exemplo em palestra. Isso queima a relaçêo e pode prejudicar a empresa e os clientes dela.</p><h2>Abra a conversa pelo setor</h2><p>Fale de problemas que empresas do mesmo setor estêo enfrentando, com base em informaçêo pública: golpes comuns, vazamentos noticiados, riscos de ferramentas que o setor costuma usar.</p><p>Depois pergunte se eles gostariam de ajuda para verificar se isso os afeta. Assim a conversa tem um motivo, nêo acusa ninguém e deixa a decisêo com a empresa.</p><h2>Deixe claro o que você faz</h2><p>Explique o que você pode examinar e para o que está qualificado. Por exemplo: revisar configurações de contas e permissões, mas nêo fazer teste de invasêo completo. Quando o caso passar do seu limite, diga que indica um especialista.</p><p>Ao receber o sim, formalize por escrito o escopo, as datas, quem é o contato na empresa e o que fazer se algo sair do previsto.</p><h2>Se a empresa já tem um canal</h2><p>Algumas empresas mantêm um programa de divulgaçêo de vulnerabilidades, com regras próprias para quem encontra falhas. Se existir, siga essas regras. Se nêo existir, o caminho continua sendo a conversa respeitosa e a autorizaçêo formal.</p>
-  <div class="ex"><small>Um exemplo</small>Um consultor percebe que muitas clínicas da cidade usam o mesmo sistema de agendamento on-line. Em vez de testar o site de uma delas, ele procura a gestora e conta que clínicas têm sofrido com golpes por mensagem usando dados de pacientes. Pergunta se ela quer uma revisêo das configurações de acesso. Ela aceita, e os dois assinam um documento com o escopo antes de qualquer verificaçêo.</div>
-  <div class="diag"><div class="dt">A ideia em uma imagem</div><div class="dc c2"><div class="col alerta" data-i style="--i:0"><h4><span class="t" aria-hidden="true">✗</span>Nêo faça</h4><ul><li>“Seu sistema é péssimo”</li><li>“Achei todos os seus defeitos”</li></ul></div><div class="col bom" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✓</span>Faça</h4><ul><li>“Empresas do seu setor estêo vendo X”</li><li>“Quer ajuda para verificar?”</li><li>Peça permissêo</li></ul></div></div></div>
-  <div class="lbl">Na prática</div><ol class="passos"><li>Pesquise riscos públicos e conhecidos do setor da empresa.</li><li>Prepare uma mensagem curta que fale do setor, nêo dos defeitos dela.</li><li>Explique o que você pode examinar e o que está fora do seu alcance.</li><li>Peça permissêo e espere a resposta, sem testar nada antes.</li><li>Formalize por escrito escopo, datas e contato antes de começar.</li><li>Entregue os resultados só à empresa, de forma reservada.</li></ol>
-  <div class="lbl">Erros comuns</div><ul class="erros"><li>Testar o sistema antes da autorizaçêo para ter prova, o que pode ser crime e acaba com a confiança.</li><li>Abrir dizendo que encontrou todos os defeitos, o que coloca a empresa na defensiva.</li><li>Expor a falha em público para pressionar, o que prejudica clientes e sua reputaçêo.</li><li>Prometer mais do que sabe fazer, o que vira problema no meio do trabalho.</li></ul>
-  <div class="lbl">Para guardar</div><ul class="pontos"><li>Fale do setor, nêo dos defeitos deles.</li><li>Peça permissêo antes de olhar.</li><li>Diga com clareza o que você sabe fazer.</li></ul>
-  <div class="lbl">Projetos e cursos ARCKHÉ sobre isso</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Formaçêo Vendas com IA 4 — do zero ao primeiro cliente</span><span class="ds">Auditoria com autorizaçêo por escrito como porta de entrada.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Profissional 2030 · Auditor de IA</span><span class="ds">Como montar o escopo e entregar um relatório que o cliente entende.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Projeto</span><span><span class="nm">blinda-site</span><span class="ds">Diagnóstico para oferecer depois da autorizaçêo: analisa o site sem alterar nada.</span></span></a></li></ul>
-  <nav class="pn" aria-label="Perguntas"><a class="pv" href="../q14/"><small>← Pergunta anterior</small>Como aprender segurança? Tem curso recomendado?</a><a class="nx" href="../q16/"><small>Próxima pergunta →</small>Ainda existe mercado para vender um “sistema operacional de IA” sob medida?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">IA na Prática · Conteúdo aberto e gratuito do ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> IA na Prática</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Perguntas</a><span class="lang"><a class="on" href="../../p/q15/">PT</a><a href="../../en/p/q15/">EN</a><a href="../../es/p/q15/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q15">← Todas as perguntas</a><br><span class="chip">Pergunta 15 · 🎓 Aprender segurança e falar com clientes</span><h1>Como abordar uma empresa sobre possíveis problemas de segurança?</h1><div class="curta"><small>Resposta curta</small>Nunca chegue dizendo que o sistema deles é péssimo: ofereça ajuda para verificar e peça permissão.</div><figure><img src="../../assets/img/q15.jpg" alt="Ilustração da pergunta 15: Como abordar uma empresa sobre possíveis problemas de segurança?" width="1280" height="720"></figure><p class="intro">Você pode achar que uma empresa está exposta a um problema e querer ajudar. O jeito de chegar decide se vira um cliente, uma porta fechada ou até um problema jurídico.</p><div class="lbl">A resposta</div><p>Uma abordagem melhor: empresas do setor deles estão enfrentando certos problemas — eles gostariam de ajuda para verificar se isso os afeta também?</p><p>Dê um motivo para a conversa. Peça permissão. Explique o que você pode examinar e para o que está qualificado.</p><p>Chegar dizendo “encontrei todos os seus defeitos” é um péssimo começo de relacionamento.</p><h2>Antes do contato, nada de testes</h2><p>Não teste nenhum sistema da empresa antes de ter autorização por escrito. Nem um teste leve, nem para ter um exemplo para mostrar. Sem permissão, isso pode ser tratado como invasão.</p><p>Também não exponha falha de ninguém em público, nem em redes sociais, nem em grupo, nem como exemplo em palestra. Isso queima a relação e pode prejudicar a empresa e os clientes dela.</p><h2>Abra a conversa pelo setor</h2><p>Fale de problemas que empresas do mesmo setor estão enfrentando, com base em informação pública: golpes comuns, vazamentos noticiados, riscos de ferramentas que o setor costuma usar.</p><p>Depois pergunte se eles gostariam de ajuda para verificar se isso os afeta. Assim a conversa tem um motivo, não acusa ninguém e deixa a decisão com a empresa.</p><h2>Deixe claro o que você faz</h2><p>Explique o que você pode examinar e para o que está qualificado. Por exemplo: revisar configurações de contas e permissões, mas não fazer teste de invasão completo. Quando o caso passar do seu limite, diga que indica um especialista.</p><p>Ao receber o sim, formalize por escrito o escopo, as datas, quem é o contato na empresa e o que fazer se algo sair do previsto.</p><h2>Se a empresa já tem um canal</h2><p>Algumas empresas mantêm um programa de divulgação de vulnerabilidades, com regras próprias para quem encontra falhas. Se existir, siga essas regras. Se não existir, o caminho continua sendo a conversa respeitosa e a autorização formal.</p><div class="ex"><small>Um exemplo</small>Um consultor percebe que muitas clínicas da cidade usam o mesmo sistema de agendamento on-line. Em vez de testar o site de uma delas, ele procura a gestora e conta que clínicas têm sofrido com golpes por mensagem usando dados de pacientes. Pergunta se ela quer uma revisão das configurações de acesso. Ela aceita, e os dois assinam um documento com o escopo antes de qualquer verificação.</div><div class="diag"><div class="dt">A ideia em uma imagem</div><div class="dc c2"><div class="col alerta" data-i style="--i:0"><h4><span class="t" aria-hidden="true">✗</span>Não faça</h4><ul><li>“Seu sistema é péssimo”</li><li>“Achei todos os seus defeitos”</li></ul></div><div class="col bom" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✓</span>Faça</h4><ul><li>“Empresas do seu setor estão vendo X”</li><li>“Quer ajuda para verificar?”</li><li>Peça permissão</li></ul></div></div></div><div class="lbl">Na prática</div><ol class="passos"><li>Pesquise riscos públicos e conhecidos do setor da empresa.</li><li>Prepare uma mensagem curta que fale do setor, não dos defeitos dela.</li><li>Explique o que você pode examinar e o que está fora do seu alcance.</li><li>Peça permissão e espere a resposta, sem testar nada antes.</li><li>Formalize por escrito escopo, datas e contato antes de começar.</li><li>Entregue os resultados só à empresa, de forma reservada.</li></ol><div class="lbl">Erros comuns</div><ul class="erros"><li>Testar o sistema antes da autorização para ter prova, o que pode ser crime e acaba com a confiança.</li><li>Abrir dizendo que encontrou todos os defeitos, o que coloca a empresa na defensiva.</li><li>Expor a falha em público para pressionar, o que prejudica clientes e sua reputação.</li><li>Prometer mais do que sabe fazer, o que vira problema no meio do trabalho.</li></ul><div class="lbl">Para guardar</div><ul class="pontos"><li>Fale do setor, não dos defeitos deles.</li><li>Peça permissão antes de olhar.</li><li>Diga com clareza o que você sabe fazer.</li></ul><div class="lbl">Projetos e cursos ARCKHÉ sobre isso</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Formação Vendas com IA 4 — do zero ao primeiro cliente</span><span class="ds">Auditoria com autorização por escrito como porta de entrada.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Profissional 2030 · Auditor de IA</span><span class="ds">Como montar o escopo e entregar um relatório que o cliente entende.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Projeto</span><span><span class="nm">blinda-site</span><span class="ds">Diagnóstico para oferecer depois da autorização: analisa o site sem alterar nada.</span></span></a></li></ul><nav class="pn" aria-label="Perguntas"><a class="pv" href="../q14/"><small>← Pergunta anterior</small>Como aprender segurança? Tem curso recomendado?</a><a class="nx" href="../q16/"><small>Próxima pergunta →</small>Ainda existe mercado para vender um “sistema operacional de IA” sob medida?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">IA na Prática · Conteúdo aberto e gratuito do Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

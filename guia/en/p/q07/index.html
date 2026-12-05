@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What should you calculate before deciding how much to raise? — AI in Practice</title>
-<meta name="description" content="Model what you&#x27;ll do with the money in both the good and bad scenarios.">
-<meta property="og:title" content="What should you calculate before deciding how much to raise? — AI in Practice">
-<meta property="og:description" content="Model what you&#x27;ll do with the money in both the good and bad scenarios.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="en"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What should you calculate before deciding how much to raise? — AI in Practice</title><meta name="description" content="Model what you&#x27;ll do with the money in both the good and bad scenarios."><meta property="og:title" content="What should you calculate before deciding how much to raise? — AI in Practice"><meta property="og:description" content="Model what you&#x27;ll do with the money in both the good and bad scenarios."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Questions</a>
-    <span class="lang"><a href="../../../p/q07/">PT</a><a class="on" href="../../../en/p/q07/">EN</a><a href="../../../es/p/q07/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q07">← All questions</a><br>
-  <span class="chip">Question 07 · 💰 Fundraising</span>
-  <h1>What should you calculate before deciding how much to raise?</h1>
-  <div class="curta"><small>Short answer</small>Model what you&#x27;ll do with the money in both the good and bad scenarios.</div>
-  <figure><img src="../../../assets/img/q07.jpg" alt="Illustration for question 7: What should you calculate before deciding how much to raise?" width="1280" height="720"></figure>
-  <p class="intro">How much to raise isn’t a guess or the maximum someone offers. It comes from a simple spreadsheet showing what the money will pay for and how long it will last.</p>
-  <div class="lbl">The answer</div><p>Answer with numbers: what are your monthly fixed costs? How much does growth cost? If the product gets more customers, how much will the infrastructure bill increase? How much buffer do you need for delays or a contract that takes longer than expected?</p><p>Run both an optimistic and a pessimistic scenario. Then ask whether you&#x27;ll need another round.</p><p>Watch out for the valuation trap (the value an investor says the company is worth): raising at a high valuation and then needing money at a lower one can force you to give up far more of the company than you expected. The largest available round isn&#x27;t always the best one.</p>
-  <h2>Build the basic spreadsheet</h2><p>Separate costs into three groups. Fixed costs: salaries, rent, tools, accountant. Growth costs: planned hires, marketing, sales. Variable costs: anything that increases with each new customer, such as servers, AI model usage, and support.</p><p>For AI products, pay special attention to the third group. Each customer who uses the product more may generate more API calls (paid connections your system makes to the model service). Measure the cost per customer using real usage data, not the price list.</p><h2>Two scenarios, month by month</h2><p>Project both scenarios month by month, not just as totals. In the optimistic scenario, sales come in at the planned pace. In the pessimistic scenario, sales come in more slowly, contracts take longer to sign, and some costs rise. See which month cash runs out in each case.</p><p>The difference between the two scenarios shows the size of the risk. If it’s large, you need more buffer or a ready-to-use cost-cutting plan.</p><h2>The next round</h2><p>Ask whether this money will get the company to the point where it can support itself or whether it will need another round. If it will need another, what needs to be ready for that round to succeed? That becomes the goal for this raise.</p><h2>Valuation and dilution</h2><p>Valuation is the amount an investor says the company is worth. Dilution is the share of the company you give up in each round. Hypothetical example: raising 2 million at a 10 million post-money valuation costs you 20% of the company.</p><p>If the company doesn’t grow as expected and the next round happens at a lower valuation, the same amount costs a much larger share. There may also be clauses that protect the previous investor. A realistic valuation today is often safer than an inflated one. This isn’t financial advice; consult a lawyer about contracts.</p>
-  <div class="ex"><small>An example</small>Hypothetical example: fixed costs of 60,000 per month, plus 30,000 per month for growth and about 20 reais in server costs per customer. In the optimistic scenario, the company reaches 1,000 customers in 18 months. In the pessimistic one, it reaches 600. The spreadsheet makes it clear that the ask needs to cover the pessimistic scenario and still leave a few months of runway.</div>
-  <div class="diag"><div class="dt">The idea in one image</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>Monthly fixed costs</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Cost of growth</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Infrastructure (servers) per new customer</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Buffer for delays</div><div class="ar" data-i style="--i:4" aria-hidden="true"></div><div class="st" data-i style="--i:4"><b>5</b>Good and bad scenarios</div></div></div>
-  <div class="lbl">In practice</div><ol class="passos"><li>List monthly fixed costs using actual amounts.</li><li>Separate the cost of growing from the cost of running the business.</li><li>Measure infrastructure cost per customer using usage data.</li><li>Project the optimistic and pessimistic scenarios month by month.</li><li>Decide what needs to be ready before the next round.</li><li>Calculate what percentage of the company each offer costs.</li></ol>
-  <div class="lbl">Common mistakes</div><ul class="erros"><li>Using cloud list prices instead of actual usage, which is often higher.</li><li>Looking only at the total without seeing which month cash runs out.</li><li>Choosing the offer with the highest valuation and ignoring the clauses.</li></ul>
-  <div class="lbl">Key takeaway</div><ul class="pontos"><li>Fixed costs, cost of growth, infrastructure per customer, and a buffer.</li><li>Always model two scenarios: good and bad.</li><li>A high valuation today can cost you dearly tomorrow.</li></ul>
-  <div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">empresa-de-ia</span><span class="ds">A process X-ray and an AI-powered cost-per-task calculator.</span></span></a></li></ul>
-  <nav class="pn" aria-label="Questions"><a class="pv" href="../q06/"><small>← Previous question</small>If you&#x27;re raising investment today, should you aim for 18 months of runway, 24 months, or more?</a><a class="nx" href="../q08/"><small>Next question →</small>How often should you run automated security tests?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">AI in Practice · Free, open content from ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Questions</a><span class="lang"><a href="../../../p/q07/">PT</a><a class="on" href="../../../en/p/q07/">EN</a><a href="../../../es/p/q07/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q07">← All questions</a><br><span class="chip">Question 07 · 💰 Fundraising</span><h1>What should you calculate before deciding how much to raise?</h1><div class="curta"><small>Short answer</small>Model what you&#x27;ll do with the money in both the good and bad scenarios.</div><figure><img src="../../../assets/img/q07.jpg" alt="Illustration for question 7: What should you calculate before deciding how much to raise?" width="1280" height="720"></figure><p class="intro">How much to raise isn’t a guess or the maximum someone offers. It comes from a simple spreadsheet showing what the money will pay for and how long it will last.</p><div class="lbl">The answer</div><p>Answer with numbers: what are your monthly fixed costs? How much does growth cost? If the product gets more customers, how much will the infrastructure bill increase? How much buffer do you need for delays or a contract that takes longer than expected?</p><p>Run both an optimistic and a pessimistic scenario. Then ask whether you&#x27;ll need another round.</p><p>Watch out for the valuation trap (the value an investor says the company is worth): raising at a high valuation and then needing money at a lower one can force you to give up far more of the company than you expected. The largest available round isn&#x27;t always the best one.</p><h2>Build the basic spreadsheet</h2><p>Separate costs into three groups. Fixed costs: salaries, rent, tools, accountant. Growth costs: planned hires, marketing, sales. Variable costs: anything that increases with each new customer, such as servers, AI model usage, and support.</p><p>For AI products, pay special attention to the third group. Each customer who uses the product more may generate more API calls (paid connections your system makes to the model service). Measure the cost per customer using real usage data, not the price list.</p><h2>Two scenarios, month by month</h2><p>Project both scenarios month by month, not just as totals. In the optimistic scenario, sales come in at the planned pace. In the pessimistic scenario, sales come in more slowly, contracts take longer to sign, and some costs rise. See which month cash runs out in each case.</p><p>The difference between the two scenarios shows the size of the risk. If it’s large, you need more buffer or a ready-to-use cost-cutting plan.</p><h2>The next round</h2><p>Ask whether this money will get the company to the point where it can support itself or whether it will need another round. If it will need another, what needs to be ready for that round to succeed? That becomes the goal for this raise.</p><h2>Valuation and dilution</h2><p>Valuation is the amount an investor says the company is worth. Dilution is the share of the company you give up in each round. Hypothetical example: raising 2 million at a 10 million post-money valuation costs you 20% of the company.</p><p>If the company doesn’t grow as expected and the next round happens at a lower valuation, the same amount costs a much larger share. There may also be clauses that protect the previous investor. A realistic valuation today is often safer than an inflated one. This isn’t financial advice; consult a lawyer about contracts.</p><div class="ex"><small>An example</small>Hypothetical example: fixed costs of 60,000 per month, plus 30,000 per month for growth and about 20 reais in server costs per customer. In the optimistic scenario, the company reaches 1,000 customers in 18 months. In the pessimistic one, it reaches 600. The spreadsheet makes it clear that the ask needs to cover the pessimistic scenario and still leave a few months of runway.</div><div class="diag"><div class="dt">The idea in one image</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>Monthly fixed costs</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Cost of growth</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Infrastructure (servers) per new customer</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Buffer for delays</div><div class="ar" data-i style="--i:4" aria-hidden="true"></div><div class="st" data-i style="--i:4"><b>5</b>Good and bad scenarios</div></div></div><div class="lbl">In practice</div><ol class="passos"><li>List monthly fixed costs using actual amounts.</li><li>Separate the cost of growing from the cost of running the business.</li><li>Measure infrastructure cost per customer using usage data.</li><li>Project the optimistic and pessimistic scenarios month by month.</li><li>Decide what needs to be ready before the next round.</li><li>Calculate what percentage of the company each offer costs.</li></ol><div class="lbl">Common mistakes</div><ul class="erros"><li>Using cloud list prices instead of actual usage, which is often higher.</li><li>Looking only at the total without seeing which month cash runs out.</li><li>Choosing the offer with the highest valuation and ignoring the clauses.</li></ul><div class="lbl">Key takeaway</div><ul class="pontos"><li>Fixed costs, cost of growth, infrastructure per customer, and a buffer.</li><li>Always model two scenarios: good and bad.</li><li>A high valuation today can cost you dearly tomorrow.</li></ul><div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">empresa-de-ia</span><span class="ds">A process X-ray and an AI-powered cost-per-task calculator.</span></span></a></li></ul><nav class="pn" aria-label="Questions"><a class="pv" href="../q06/"><small>← Previous question</small>If you&#x27;re raising investment today, should you aim for 18 months of runway, 24 months, or more?</a><a class="nx" href="../q08/"><small>Next question →</small>How often should you run automated security tests?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">AI in Practice · Free, open content from Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

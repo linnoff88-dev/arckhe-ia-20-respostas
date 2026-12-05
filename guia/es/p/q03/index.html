@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal? — IA en la práctica</title>
-<meta name="description" content="Cuando necesitas ver exactamente qué está pasando, paso a paso.">
-<meta property="og:title" content="Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal? — IA en la práctica">
-<meta property="og:description" content="Cuando necesitas ver exactamente qué está pasando, paso a paso.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="es"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal? — IA en la práctica</title><meta name="description" content="Cuando necesitas ver exactamente qué está pasando, paso a paso."><meta property="og:title" content="Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal? — IA en la práctica"><meta property="og:description" content="Cuando necesitas ver exactamente qué está pasando, paso a paso."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Preguntas</a>
-    <span class="lang"><a href="../../../p/q03/">PT</a><a href="../../../en/p/q03/">EN</a><a class="on" href="../../../es/p/q03/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q03">← Todas las preguntas</a><br>
-  <span class="chip">Pregunta 03 · 🖥️ Herramientas y flujos en la computadora</span>
-  <h1>Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal?</h1>
-  <div class="curta"><small>Respuesta breve</small>Cuando necesitas ver exactamente qué está pasando, paso a paso.</div>
-  <figure><img src="../../../assets/img/q03.jpg" alt="Ilustración de la pregunta 3: Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal?" width="1280" height="720"></figure>
-  <p class="intro">Las apps de escritorio resuelven la mayor parte del trabajo con IA. Aun así, hay situaciones en las que ver cada paso marca la diferencia, y saber reconocerlas evita tanto el exceso de control como la falta de supervisión.</p>
-  <div class="lbl">La respuesta</div><p>Un ejemplo: sacar las pruebas automáticas de GitHub Actions (el servicio de GitHub que ejecuta tareas en la nube y cobra por el tiempo de uso) y pasarlas a computadoras propias de la oficina. Desde la terminal (con Warp, por ejemplo, que permite acceder a otras máquinas de la red), puedes ver cada solicitud que llega y asegurarte de que cada tarea se ejecute en la computadora correcta.</p><p>En una implementación común no hace falta seguir cada línea de código. Basta con que el resultado funcione y pasen las pruebas adecuadas.</p><p>Nadie necesita copiar la configuración de otra persona. Cada quien tendrá su propia combinación de herramientas; lo importante es que se comuniquen entre sí.</p>
-  <h2>Qué muestra la terminal</h2><p>La terminal (la pantalla de comandos de texto) muestra lo que ocurre en tiempo real: cada solicitud que llega, cada error y en qué computadora se ejecuta cada tarea. La app de escritorio suele resumirlo y mostrar solo el resultado.</p><p>Cuando el problema ocurre a mitad del proceso y no al final, ese detalle permite encontrar la causa.</p><h2>Señales de que conviene usar la terminal</h2><p>Conviene cuando el trabajo involucra varias computadoras, cuando algo falla sin un mensaje claro, cuando hay costos por tiempo de uso o cuando necesitas saber dónde se ejecuta cada tarea.</p><p>Es el caso de llevar las pruebas automáticas de GitHub Actions a las computadoras propias de la oficina: hay que ver si cada tarea llega a la máquina correcta y si no queda nada ejecutándose y generando cargos en la nube.</p><h2>Cuándo basta con la app</h2><p>En la mayoría de los proyectos, seguir cada línea no aporta nada. El criterio es otro: que el resultado funcione y pasen las pruebas adecuadas. Las pruebas adecuadas verifican lo que importa al usuario, no solo si compila el código.</p><p>Si confías en las pruebas, puedes confiar en el resultado sin observar el proceso.</p><h2>La combinación depende de ti</h2><p>No existe una configuración ideal que puedas copiar. Una persona usa la app para todo y la terminal solo para depurar; otra hace lo contrario. Lo importante es que las herramientas intercambien información entre sí, sin que tengas que copiar y pegar entre ellas.</p>
-  <div class="ex"><small>Un ejemplo</small>Imagina al responsable técnico de una oficina que quiere dejar de pagar por las pruebas en la nube. Le pide al asistente que configure dos computadoras propias para ejecutarlas. Desde la terminal, sigue cada tarea y confirma que ninguna quedó en la nube. Cuando todo se estabiliza, vuelve a usar solo la app en el día a día.</div>
-  <div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>Terminal</h4><ul><li>Ver cada solicitud que llega</li><li>Elegir la máquina para cada tarea</li><li>Control preciso</li></ul></div><div class="col neutro" data-i style="--i:1"><h4><span class="t" aria-hidden="true">•</span>Aplicación de escritorio</h4><ul><li>Ver el resultado</li><li>Pruebas aprobadas</li><li>Menos mantenimiento</li></ul></div></div></div>
-  <div class="lbl">En la práctica</div><ol class="passos"><li>Pregúntate si el problema está en el resultado o en el proceso para llegar a él.</li><li>Usa la app cuando basta con revisar el resultado y las pruebas.</li><li>Abre la terminal cuando haya varias computadoras, costos por tiempo o fallas sin explicación.</li><li>Confirma que las pruebas cubran lo importante antes de confiar solo en el resultado.</li><li>Vuelve a la app cuando el proceso esté estable.</li></ol>
-  <div class="lbl">Errores comunes</div><ul class="erros"><li>Seguir cada línea en todos los proyectos: consume atención sin mejorar el resultado.</li><li>Confiar solo en el «salió bien» de la app en una tarea con costos: algo puede seguir ejecutándose y generando cargos.</li><li>Copiar la configuración de otra persona: resuelve sus problemas, no los tuyos.</li></ul>
-  <div class="lbl">Para recordar</div><ul class="pontos"><li>Terminal: cuando necesitas ver cada paso.</li><li>Aplicación: cuando basta con ver el resultado y las pruebas.</li><li>Las herramientas que se comunican entre sí valen más que la interfaz «correcta».</li></ul>
-  <div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Del chat al agente, escalón 1 — la terminal</span><span class="ds">Carpetas, reglas, secretos, Git y VPS para quienes nunca han usado la terminal.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">CLI-x — la terminal como interfaz de los agentes</span><span class="ds">Por qué la terminal se convirtió en la puerta de entrada a los agentes.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Codex Básico</span><span class="ds">Codex en la terminal y en la interfaz gráfica, de lo básico a lo avanzado.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p>
-  <nav class="pn" aria-label="Preguntas"><a class="pv" href="../q02/"><small>← Pregunta anterior</small>¿Cómo hago que Codex gestione Claude? ¿Necesito integración por API?</a><a class="nx" href="../q04/"><small>Pregunta siguiente →</small>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Preguntas</a><span class="lang"><a href="../../../p/q03/">PT</a><a href="../../../en/p/q03/">EN</a><a class="on" href="../../../es/p/q03/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q03">← Todas las preguntas</a><br><span class="chip">Pregunta 03 · 🖥️ Herramientas y flujos en la computadora</span><h1>Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal?</h1><div class="curta"><small>Respuesta breve</small>Cuando necesitas ver exactamente qué está pasando, paso a paso.</div><figure><img src="../../../assets/img/q03.jpg" alt="Ilustración de la pregunta 3: Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal?" width="1280" height="720"></figure><p class="intro">Las apps de escritorio resuelven la mayor parte del trabajo con IA. Aun así, hay situaciones en las que ver cada paso marca la diferencia, y saber reconocerlas evita tanto el exceso de control como la falta de supervisión.</p><div class="lbl">La respuesta</div><p>Un ejemplo: sacar las pruebas automáticas de GitHub Actions (el servicio de GitHub que ejecuta tareas en la nube y cobra por el tiempo de uso) y pasarlas a computadoras propias de la oficina. Desde la terminal (con Warp, por ejemplo, que permite acceder a otras máquinas de la red), puedes ver cada solicitud que llega y asegurarte de que cada tarea se ejecute en la computadora correcta.</p><p>En una implementación común no hace falta seguir cada línea de código. Basta con que el resultado funcione y pasen las pruebas adecuadas.</p><p>Nadie necesita copiar la configuración de otra persona. Cada quien tendrá su propia combinación de herramientas; lo importante es que se comuniquen entre sí.</p><h2>Qué muestra la terminal</h2><p>La terminal (la pantalla de comandos de texto) muestra lo que ocurre en tiempo real: cada solicitud que llega, cada error y en qué computadora se ejecuta cada tarea. La app de escritorio suele resumirlo y mostrar solo el resultado.</p><p>Cuando el problema ocurre a mitad del proceso y no al final, ese detalle permite encontrar la causa.</p><h2>Señales de que conviene usar la terminal</h2><p>Conviene cuando el trabajo involucra varias computadoras, cuando algo falla sin un mensaje claro, cuando hay costos por tiempo de uso o cuando necesitas saber dónde se ejecuta cada tarea.</p><p>Es el caso de llevar las pruebas automáticas de GitHub Actions a las computadoras propias de la oficina: hay que ver si cada tarea llega a la máquina correcta y si no queda nada ejecutándose y generando cargos en la nube.</p><h2>Cuándo basta con la app</h2><p>En la mayoría de los proyectos, seguir cada línea no aporta nada. El criterio es otro: que el resultado funcione y pasen las pruebas adecuadas. Las pruebas adecuadas verifican lo que importa al usuario, no solo si compila el código.</p><p>Si confías en las pruebas, puedes confiar en el resultado sin observar el proceso.</p><h2>La combinación depende de ti</h2><p>No existe una configuración ideal que puedas copiar. Una persona usa la app para todo y la terminal solo para depurar; otra hace lo contrario. Lo importante es que las herramientas intercambien información entre sí, sin que tengas que copiar y pegar entre ellas.</p><div class="ex"><small>Un ejemplo</small>Imagina al responsable técnico de una oficina que quiere dejar de pagar por las pruebas en la nube. Le pide al asistente que configure dos computadoras propias para ejecutarlas. Desde la terminal, sigue cada tarea y confirma que ninguna quedó en la nube. Cuando todo se estabiliza, vuelve a usar solo la app en el día a día.</div><div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>Terminal</h4><ul><li>Ver cada solicitud que llega</li><li>Elegir la máquina para cada tarea</li><li>Control preciso</li></ul></div><div class="col neutro" data-i style="--i:1"><h4><span class="t" aria-hidden="true">•</span>Aplicación de escritorio</h4><ul><li>Ver el resultado</li><li>Pruebas aprobadas</li><li>Menos mantenimiento</li></ul></div></div></div><div class="lbl">En la práctica</div><ol class="passos"><li>Pregúntate si el problema está en el resultado o en el proceso para llegar a él.</li><li>Usa la app cuando basta con revisar el resultado y las pruebas.</li><li>Abre la terminal cuando haya varias computadoras, costos por tiempo o fallas sin explicación.</li><li>Confirma que las pruebas cubran lo importante antes de confiar solo en el resultado.</li><li>Vuelve a la app cuando el proceso esté estable.</li></ol><div class="lbl">Errores comunes</div><ul class="erros"><li>Seguir cada línea en todos los proyectos: consume atención sin mejorar el resultado.</li><li>Confiar solo en el «salió bien» de la app en una tarea con costos: algo puede seguir ejecutándose y generando cargos.</li><li>Copiar la configuración de otra persona: resuelve sus problemas, no los tuyos.</li></ul><div class="lbl">Para recordar</div><ul class="pontos"><li>Terminal: cuando necesitas ver cada paso.</li><li>Aplicación: cuando basta con ver el resultado y las pruebas.</li><li>Las herramientas que se comunican entre sí valen más que la interfaz «correcta».</li></ul><div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Del chat al agente, escalón 1 — la terminal</span><span class="ds">Carpetas, reglas, secretos, Git y VPS para quienes nunca han usado la terminal.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">CLI-x — la terminal como interfaz de los agentes</span><span class="ds">Por qué la terminal se convirtió en la puerta de entrada a los agentes.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Codex Básico</span><span class="ds">Codex en la terminal y en la interfaz gráfica, de lo básico a lo avanzado.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p><nav class="pn" aria-label="Preguntas"><a class="pv" href="../q02/"><small>← Pregunta anterior</small>¿Cómo hago que Codex gestione Claude? ¿Necesito integración por API?</a><a class="nx" href="../q04/"><small>Pregunta siguiente →</small>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

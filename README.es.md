@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![IA en la práctica: 20 respuestas](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+[![IA en la práctica: 20 respuestas](https://linnoff88-dev.github.io/arckhe-ia-20-respostas/guia/)](https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 
 ## Qué es
 

@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>¿Dónde están las oportunidades para quienes venden servicios de IA? — IA en la práctica</title>
-<meta name="description" content="En consultoría, asesoría, educación y concientización sobre seguridad, no solo en construir.">
-<meta property="og:title" content="¿Dónde están las oportunidades para quienes venden servicios de IA? — IA en la práctica">
-<meta property="og:description" content="En consultoría, asesoría, educación y concientización sobre seguridad, no solo en construir.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="es"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>¿Dónde están las oportunidades para quienes venden servicios de IA? — IA en la práctica</title><meta name="description" content="En consultoría, asesoría, educación y concientización sobre seguridad, no solo en construir."><meta property="og:title" content="¿Dónde están las oportunidades para quienes venden servicios de IA? — IA en la práctica"><meta property="og:description" content="En consultoría, asesoría, educación y concientización sobre seguridad, no solo en construir."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Preguntas</a>
-    <span class="lang"><a href="../../../p/q05/">PT</a><a href="../../../en/p/q05/">EN</a><a class="on" href="../../../es/p/q05/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q05">← Todas las preguntas</a><br>
-  <span class="chip">Pregunta 05 · 🧭 Próximos meses y consultoría</span>
-  <h1>¿Dónde están las oportunidades para quienes venden servicios de IA?</h1>
-  <div class="curta"><small>Respuesta breve</small>En consultoría, asesoría, educación y concientización sobre seguridad, no solo en construir.</div>
-  <figure><img src="../../../assets/img/q05.jpg" alt="Ilustración de la pregunta 5: ¿Dónde están las oportunidades para quienes venden servicios de IA?" width="1280" height="720"></figure>
-  <p class="intro">Construir con IA es más fácil para todo el mundo, y eso cambia lo que los clientes están dispuestos a pagar. Quienes venden servicios necesitan saber dónde sigue habiendo un valor que no se consigue en cualquier parte.</p>
-  <div class="lbl">La respuesta</div><p>Quienes solo desarrollan ya sienten la presión: en sitios para freelancers aparecen proyectos complejos ofrecidos por valores muy bajos. Si tu única propuesta es «yo construyo esto con IA», compites con cada vez más personas y herramientas.</p><p>Las empresas siguen necesitando a alguien que entienda qué quieren lograr, sepa dónde conviene invertir, encuentre los problemas y enseñe al equipo a usar las herramientas de la manera adecuada.</p><p>Todavía hay buenos clientes para desarrollo. Pero conviene prestar más atención a la consultoría empresarial y a la capacitación de equipos.</p>
-  <h2>Por qué dedicarse solo a construir presiona los precios</h2><p>Cuando la oferta es solo «hago este sistema con IA», el cliente compara con otros proveedores y con herramientas que puede usar por su cuenta. Más personas pueden entregar algo parecido y el precio baja.</p><p>Por eso aparecen proyectos complejos ofrecidos a precios bajos. La técnica sigue siendo importante, pero por sí sola es fácil de reemplazar.</p><h2>Lo que la empresa no puede resolver por sí sola</h2><p>Saber qué vale la pena automatizar, en qué orden, cuánto invertir y qué dejar fuera exige entender el negocio. Detectar los problemas antes de que causen pérdidas, incluso de seguridad, exige experiencia.</p><p>Y lograr que el equipo use las herramientas en el día a día requiere enseñar. Estas tres cosas pesan más en la decisión del cliente que la construcción en sí.</p><h2>Formatos de servicio</h2><p>Algunos formatos posibles: diagnóstico del uso de IA, con un informe sobre dónde invertir; asesoría mensual para acompañar la adopción; capacitación de equipos por área; concientización sobre estafas y seguridad para todo el personal.</p><p>El desarrollo se incluye como parte del paquete cuando el diagnóstico indica que vale la pena construir algo.</p><h2>Cómo empezar a cambiar la oferta</h2><p>Empieza por los clientes que ya atiendes. Conocen tu trabajo y pueden aceptar un diagnóstico o una capacitación breve como primera experiencia. Cada entrega de este tipo genera ejemplos reales para mostrar a nuevos clientes.</p>
-  <div class="ex"><small>Un ejemplo</small>Imagina a un desarrollador que hacía sitios y automatizaciones a medida y veía cómo bajaban los precios. Empieza a ofrecer primero un diagnóstico: entrevista al equipo, identifica las tareas que más tiempo consumen e indica dónde ayuda la IA. Después, propone una capacitación y, solo cuando tiene sentido, construir una herramienta.</div>
-  <div class="diag"><div class="dt">La idea en una imagen</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>Entender el objetivo</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Indicar dónde invertir</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Encontrar los problemas</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Capacitar al equipo</div></div></div>
-  <div class="lbl">En la práctica</div><ol class="passos"><li>Haz una lista de lo que preguntan tus clientes además de pedirte que construyas algo.</li><li>Prepara una oferta de diagnóstico con un alcance bien definido: qué incluye y qué no.</li><li>Prepara una capacitación breve para equipos, con ejemplos del sector del cliente.</li><li>Incluye una parte de concientización sobre seguridad y estafas.</li><li>Ofrece primero el servicio a tus clientes actuales y registra los resultados.</li><li>Usa esos casos para presentar el servicio a nuevos clientes.</li></ol>
-  <div class="lbl">Errores comunes</div><ul class="erros"><li>Competir solo por precio en sitios de trabajo independiente: siempre habrá alguien más barato.</li><li>Vender consultoría sin conocer el negocio del cliente: se convierte en una opinión con un nombre elegante.</li><li>Abandonar la parte técnica: le da credibilidad al diagnóstico y a la capacitación.</li></ul>
-  <div class="lbl">Para recordar</div><ul class="pontos"><li>«Yo construyo con IA» por sí solo no te distingue.</li><li>Entender el negocio y enseñar al equipo vale más.</li><li>El desarrollo continúa, pero como parte del servicio.</li></ul>
-  <div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Profesional 2030 · Consultor de IA</span><span class="ds">Diagnóstico, piloto y medición de valor para ayudar a las empresas a adoptar IA.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Formación en Ventas con IA 1 — 43 oportunidades</span><span class="ds">Elige tu papel antes de vender: consultor, auditor, capacitador o técnico.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">raio-x-margem</span><span class="ds">Kit para mostrar, en reales, dónde pierde dinero un negocio.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p>
-  <nav class="pn" aria-label="Preguntas"><a class="pv" href="../q04/"><small>← Pregunta anterior</small>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?</a><a class="nx" href="../q06/"><small>Pregunta siguiente →</small>Quienes van a recaudar inversión hoy, ¿deberían buscar capital para 18 meses, 24 meses o más?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Preguntas</a><span class="lang"><a href="../../../p/q05/">PT</a><a href="../../../en/p/q05/">EN</a><a class="on" href="../../../es/p/q05/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q05">← Todas las preguntas</a><br><span class="chip">Pregunta 05 · 🧭 Próximos meses y consultoría</span><h1>¿Dónde están las oportunidades para quienes venden servicios de IA?</h1><div class="curta"><small>Respuesta breve</small>En consultoría, asesoría, educación y concientización sobre seguridad, no solo en construir.</div><figure><img src="../../../assets/img/q05.jpg" alt="Ilustración de la pregunta 5: ¿Dónde están las oportunidades para quienes venden servicios de IA?" width="1280" height="720"></figure><p class="intro">Construir con IA es más fácil para todo el mundo, y eso cambia lo que los clientes están dispuestos a pagar. Quienes venden servicios necesitan saber dónde sigue habiendo un valor que no se consigue en cualquier parte.</p><div class="lbl">La respuesta</div><p>Quienes solo desarrollan ya sienten la presión: en sitios para freelancers aparecen proyectos complejos ofrecidos por valores muy bajos. Si tu única propuesta es «yo construyo esto con IA», compites con cada vez más personas y herramientas.</p><p>Las empresas siguen necesitando a alguien que entienda qué quieren lograr, sepa dónde conviene invertir, encuentre los problemas y enseñe al equipo a usar las herramientas de la manera adecuada.</p><p>Todavía hay buenos clientes para desarrollo. Pero conviene prestar más atención a la consultoría empresarial y a la capacitación de equipos.</p><h2>Por qué dedicarse solo a construir presiona los precios</h2><p>Cuando la oferta es solo «hago este sistema con IA», el cliente compara con otros proveedores y con herramientas que puede usar por su cuenta. Más personas pueden entregar algo parecido y el precio baja.</p><p>Por eso aparecen proyectos complejos ofrecidos a precios bajos. La técnica sigue siendo importante, pero por sí sola es fácil de reemplazar.</p><h2>Lo que la empresa no puede resolver por sí sola</h2><p>Saber qué vale la pena automatizar, en qué orden, cuánto invertir y qué dejar fuera exige entender el negocio. Detectar los problemas antes de que causen pérdidas, incluso de seguridad, exige experiencia.</p><p>Y lograr que el equipo use las herramientas en el día a día requiere enseñar. Estas tres cosas pesan más en la decisión del cliente que la construcción en sí.</p><h2>Formatos de servicio</h2><p>Algunos formatos posibles: diagnóstico del uso de IA, con un informe sobre dónde invertir; asesoría mensual para acompañar la adopción; capacitación de equipos por área; concientización sobre estafas y seguridad para todo el personal.</p><p>El desarrollo se incluye como parte del paquete cuando el diagnóstico indica que vale la pena construir algo.</p><h2>Cómo empezar a cambiar la oferta</h2><p>Empieza por los clientes que ya atiendes. Conocen tu trabajo y pueden aceptar un diagnóstico o una capacitación breve como primera experiencia. Cada entrega de este tipo genera ejemplos reales para mostrar a nuevos clientes.</p><div class="ex"><small>Un ejemplo</small>Imagina a un desarrollador que hacía sitios y automatizaciones a medida y veía cómo bajaban los precios. Empieza a ofrecer primero un diagnóstico: entrevista al equipo, identifica las tareas que más tiempo consumen e indica dónde ayuda la IA. Después, propone una capacitación y, solo cuando tiene sentido, construir una herramienta.</div><div class="diag"><div class="dt">La idea en una imagen</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>Entender el objetivo</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Indicar dónde invertir</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Encontrar los problemas</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Capacitar al equipo</div></div></div><div class="lbl">En la práctica</div><ol class="passos"><li>Haz una lista de lo que preguntan tus clientes además de pedirte que construyas algo.</li><li>Prepara una oferta de diagnóstico con un alcance bien definido: qué incluye y qué no.</li><li>Prepara una capacitación breve para equipos, con ejemplos del sector del cliente.</li><li>Incluye una parte de concientización sobre seguridad y estafas.</li><li>Ofrece primero el servicio a tus clientes actuales y registra los resultados.</li><li>Usa esos casos para presentar el servicio a nuevos clientes.</li></ol><div class="lbl">Errores comunes</div><ul class="erros"><li>Competir solo por precio en sitios de trabajo independiente: siempre habrá alguien más barato.</li><li>Vender consultoría sin conocer el negocio del cliente: se convierte en una opinión con un nombre elegante.</li><li>Abandonar la parte técnica: le da credibilidad al diagnóstico y a la capacitación.</li></ul><div class="lbl">Para recordar</div><ul class="pontos"><li>«Yo construyo con IA» por sí solo no te distingue.</li><li>Entender el negocio y enseñar al equipo vale más.</li><li>El desarrollo continúa, pero como parte del servicio.</li></ul><div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Profesional 2030 · Consultor de IA</span><span class="ds">Diagnóstico, piloto y medición de valor para ayudar a las empresas a adoptar IA.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Formación en Ventas con IA 1 — 43 oportunidades</span><span class="ds">Elige tu papel antes de vender: consultor, auditor, capacitador o técnico.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">raio-x-margem</span><span class="ds">Kit para mostrar, en reales, dónde pierde dinero un negocio.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p><nav class="pn" aria-label="Preguntas"><a class="pv" href="../q04/"><small>← Pregunta anterior</small>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?</a><a class="nx" href="../q06/"><small>Pregunta siguiente →</small>Quienes van a recaudar inversión hoy, ¿deberían buscar capital para 18 meses, 24 meses o más?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

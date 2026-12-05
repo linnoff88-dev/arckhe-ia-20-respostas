@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Should I run the model on my machine, through a provider, or on a service like RunPod? — AI in Practice</title>
-<meta name="description" content="These are three ways to access a model: more control at one end, more convenience at the other.">
-<meta property="og:title" content="Should I run the model on my machine, through a provider, or on a service like RunPod? — AI in Practice">
-<meta property="og:description" content="These are three ways to access a model: more control at one end, more convenience at the other.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="en"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Should I run the model on my machine, through a provider, or on a service like RunPod? — AI in Practice</title><meta name="description" content="These are three ways to access a model: more control at one end, more convenience at the other."><meta property="og:title" content="Should I run the model on my machine, through a provider, or on a service like RunPod? — AI in Practice"><meta property="og:description" content="These are three ways to access a model: more control at one end, more convenience at the other."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Questions</a>
-    <span class="lang"><a href="../../../p/q10/">PT</a><a class="on" href="../../../en/p/q10/">EN</a><a href="../../../es/p/q10/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q10">← All questions</a><br>
-  <span class="chip">Question 10 · 🛡️ Security testing</span>
-  <h1>Should I run the model on my machine, through a provider, or on a service like RunPod?</h1>
-  <div class="curta"><small>Short answer</small>These are three ways to access a model: more control at one end, more convenience at the other.</div>
-  <figure><img src="../../../assets/img/q10.jpg" alt="Illustration for question 10: Should I run the model on my machine, through a provider, or on a service like RunPod?" width="1280" height="720"></figure>
-  <p class="intro">Where the model runs affects cost, privacy, speed, and maintenance work. There’s no right option for everyone; the right one depends on your data, hardware, and usage volume.</p>
-  <div class="lbl">The answer</div><p>Running it yourself gives you more control over the setup. A hosted service takes care of the infrastructure and charges for that convenience. RunPod, a service that rents out powerful GPU computers by the hour, is one option for hosting a model when your machine can&#x27;t handle it.</p><p>Keep separate where the model runs from where the tools run. Moving the model to the cloud doesn&#x27;t automatically move the rest of the testing workflow with it.</p><p>And always: test only with the system owner&#x27;s permission and with the scope (what can and can&#x27;t be tested) agreed in writing beforehand.</p>
-  <h2>On your computer</h2><p>Tools such as Ollama, or MLX on Macs with Apple chips, run open models on your computer. The data stays there, and you control the version and configuration. The limitation is the hardware: large models need a lot of memory and a powerful GPU (a graphics card used for AI calculations). That’s why ordinary computers usually run only smaller models.</p><h2>Through a provider</h2><p>Services such as Claude or Codex provide ready-to-use, advanced models by subscription or API. You don’t manage servers, updates, or capacity. In return, the data passes through the provider, its usage rules apply, and the model may change without notice. Read the data policy and usage rules before sending sensitive information or running security tests.</p><h2>Renting a GPU</h2><p>Services such as RunPod rent a computer with a powerful GPU by the hour. You can run larger open models without buying hardware, but you install, configure, and shut everything down yourself. A machine left running keeps charging you. This works well for short bursts of use: a test lasting a few days, a batch of processing, or a comparison between models.</p><h2>The model and its tools</h2><p>The model can be in the cloud while the testing tools run on your network, or the other way around. Decide where each part belongs based on what it needs to reach and which data it touches. Secure the connection between the two parts so you don’t expose the rented GPU or the test traffic. Always run tests only with written permission and a written scope.</p>
-  <div class="ex"><small>An example</small>A consulting firm tests a client’s system under a signed contract and scope. The client’s data can’t leave its network, so the tools run on a local computer. The larger open model runs on a rented GPU for three days and is accessed through a secure tunnel. When the work is done, the machine is shut down.</div>
-  <div class="diag"><div class="dt">The idea in one image</div><div class="dc c3"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>On your machine</h4><ul><li>Full control</li><li>Depends on your hardware</li></ul></div><div class="col neutro" data-i style="--i:1"><h4><span class="t" aria-hidden="true">•</span>Provider</h4><ul><li>They manage the infrastructure</li><li>You pay for convenience</li></ul></div><div class="col neutro" data-i style="--i:2"><h4><span class="t" aria-hidden="true">•</span>Rented cloud</h4><ul><li>On-demand GPU</li><li>You configure it</li></ul></div></div></div>
-  <div class="lbl">In practice</div><ol class="passos"><li>Classify the data: what can and can’t leave your network.</li><li>Check whether your hardware can run the model you need.</li><li>Estimate how many hours you’ll use it each month.</li><li>Choose where the model runs and, separately, where the tools run.</li><li>Secure the connection between them, and shut down anything rented when you’re done.</li><li>Agree on the scope of any test in writing before you start.</li></ol>
-  <div class="lbl">Common mistakes</div><ul class="erros"><li>Sending sensitive data to a provider without reading its data policy.</li><li>Leaving a rented GPU running and paying for unused hours.</li><li>Assuming that putting the model in the cloud moves the rest of the workflow there too.</li></ul>
-  <div class="lbl">Key takeaway</div><ul class="pontos"><li>Local = control.</li><li>Provider = paid convenience.</li><li>The model and tools can run in different places.</li></ul>
-  <div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Kit Local — the local lab</span><span class="ds">Run models on your machine with Ollama: what fits each configuration.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">Qual modelo de IA usar</span><span class="ds">The right model for each task, with simple rules for choosing.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">CCOpen — Claude Code for free or next to nothing</span><span class="ds">Switch the model to a local one or an inexpensive provider.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p>
-  <nav class="pn" aria-label="Questions"><a class="pv" href="../q09/"><small>← Previous question</small>What&#x27;s the difference between a security agent and an uncensored model with a few tools?</a><a class="nx" href="../q11/"><small>Next question →</small>Do you write different instructions for smaller models than for frontier models?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">AI in Practice · Free, open content from ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Questions</a><span class="lang"><a href="../../../p/q10/">PT</a><a class="on" href="../../../en/p/q10/">EN</a><a href="../../../es/p/q10/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q10">← All questions</a><br><span class="chip">Question 10 · 🛡️ Security testing</span><h1>Should I run the model on my machine, through a provider, or on a service like RunPod?</h1><div class="curta"><small>Short answer</small>These are three ways to access a model: more control at one end, more convenience at the other.</div><figure><img src="../../../assets/img/q10.jpg" alt="Illustration for question 10: Should I run the model on my machine, through a provider, or on a service like RunPod?" width="1280" height="720"></figure><p class="intro">Where the model runs affects cost, privacy, speed, and maintenance work. There’s no right option for everyone; the right one depends on your data, hardware, and usage volume.</p><div class="lbl">The answer</div><p>Running it yourself gives you more control over the setup. A hosted service takes care of the infrastructure and charges for that convenience. RunPod, a service that rents out powerful GPU computers by the hour, is one option for hosting a model when your machine can&#x27;t handle it.</p><p>Keep separate where the model runs from where the tools run. Moving the model to the cloud doesn&#x27;t automatically move the rest of the testing workflow with it.</p><p>And always: test only with the system owner&#x27;s permission and with the scope (what can and can&#x27;t be tested) agreed in writing beforehand.</p><h2>On your computer</h2><p>Tools such as Ollama, or MLX on Macs with Apple chips, run open models on your computer. The data stays there, and you control the version and configuration. The limitation is the hardware: large models need a lot of memory and a powerful GPU (a graphics card used for AI calculations). That’s why ordinary computers usually run only smaller models.</p><h2>Through a provider</h2><p>Services such as Claude or Codex provide ready-to-use, advanced models by subscription or API. You don’t manage servers, updates, or capacity. In return, the data passes through the provider, its usage rules apply, and the model may change without notice. Read the data policy and usage rules before sending sensitive information or running security tests.</p><h2>Renting a GPU</h2><p>Services such as RunPod rent a computer with a powerful GPU by the hour. You can run larger open models without buying hardware, but you install, configure, and shut everything down yourself. A machine left running keeps charging you. This works well for short bursts of use: a test lasting a few days, a batch of processing, or a comparison between models.</p><h2>The model and its tools</h2><p>The model can be in the cloud while the testing tools run on your network, or the other way around. Decide where each part belongs based on what it needs to reach and which data it touches. Secure the connection between the two parts so you don’t expose the rented GPU or the test traffic. Always run tests only with written permission and a written scope.</p><div class="ex"><small>An example</small>A consulting firm tests a client’s system under a signed contract and scope. The client’s data can’t leave its network, so the tools run on a local computer. The larger open model runs on a rented GPU for three days and is accessed through a secure tunnel. When the work is done, the machine is shut down.</div><div class="diag"><div class="dt">The idea in one image</div><div class="dc c3"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>On your machine</h4><ul><li>Full control</li><li>Depends on your hardware</li></ul></div><div class="col neutro" data-i style="--i:1"><h4><span class="t" aria-hidden="true">•</span>Provider</h4><ul><li>They manage the infrastructure</li><li>You pay for convenience</li></ul></div><div class="col neutro" data-i style="--i:2"><h4><span class="t" aria-hidden="true">•</span>Rented cloud</h4><ul><li>On-demand GPU</li><li>You configure it</li></ul></div></div></div><div class="lbl">In practice</div><ol class="passos"><li>Classify the data: what can and can’t leave your network.</li><li>Check whether your hardware can run the model you need.</li><li>Estimate how many hours you’ll use it each month.</li><li>Choose where the model runs and, separately, where the tools run.</li><li>Secure the connection between them, and shut down anything rented when you’re done.</li><li>Agree on the scope of any test in writing before you start.</li></ol><div class="lbl">Common mistakes</div><ul class="erros"><li>Sending sensitive data to a provider without reading its data policy.</li><li>Leaving a rented GPU running and paying for unused hours.</li><li>Assuming that putting the model in the cloud moves the rest of the workflow there too.</li></ul><div class="lbl">Key takeaway</div><ul class="pontos"><li>Local = control.</li><li>Provider = paid convenience.</li><li>The model and tools can run in different places.</li></ul><div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Kit Local — the local lab</span><span class="ds">Run models on your machine with Ollama: what fits each configuration.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">Qual modelo de IA usar</span><span class="ds">The right model for each task, with simple rules for choosing.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">CCOpen — Claude Code for free or next to nothing</span><span class="ds">Switch the model to a local one or an inexpensive provider.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p><nav class="pn" aria-label="Questions"><a class="pv" href="../q09/"><small>← Previous question</small>What&#x27;s the difference between a security agent and an uncensored model with a few tools?</a><a class="nx" href="../q11/"><small>Next question →</small>Do you write different instructions for smaller models than for frontier models?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">AI in Practice · Free, open content from Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

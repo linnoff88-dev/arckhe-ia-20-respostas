@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa? — IA en la práctica</title>
-<meta name="description" content="La seguridad preocupa más que el entusiasmo por el próximo modelo.">
-<meta property="og:title" content="En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa? — IA en la práctica">
-<meta property="og:description" content="La seguridad preocupa más que el entusiasmo por el próximo modelo.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="es"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa? — IA en la práctica</title><meta name="description" content="La seguridad preocupa más que el entusiasmo por el próximo modelo."><meta property="og:title" content="En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa? — IA en la práctica"><meta property="og:description" content="La seguridad preocupa más que el entusiasmo por el próximo modelo."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Preguntas</a>
-    <span class="lang"><a href="../../../p/q04/">PT</a><a href="../../../en/p/q04/">EN</a><a class="on" href="../../../es/p/q04/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q04">← Todas las preguntas</a><br>
-  <span class="chip">Pregunta 04 · 🧭 Próximos meses y consultoría</span>
-  <h1>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?</h1>
-  <div class="curta"><small>Respuesta breve</small>La seguridad preocupa más que el entusiasmo por el próximo modelo.</div>
-  <figure><img src="../../../assets/img/q04.jpg" alt="Ilustración de la pregunta 4: En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?" width="1280" height="720"></figure>
-  <p class="intro">Cada mes aparece un modelo nuevo, y es fácil gastar tiempo comparando cuál es mejor. Para quienes ya usan IA en el trabajo, la pregunta más útil para los próximos meses es otra: ¿lo que ya construiste está protegido?</p>
-  <div class="lbl">La respuesta</div><p>La capacidad actual de los modelos ya alcanza para mucho trabajo útil. El punto de atención es otro: quienes ya saben atacar sistemas empiezan a hacerlo con más automatización y a una escala mucho mayor.</p><p>Al mismo tiempo, las empresas siguen lanzando aplicaciones que no entienden por completo.</p><p>Por eso tiene sentido dedicar más tiempo a proteger lo que ya se construyó, ayudar a las empresas a reconocer sus riesgos y preparar el propio negocio para un entorno más difícil.</p>
-  <h2>Los modelos actuales ya son suficientes</h2><p>Para resumir, escribir, analizar hojas de cálculo, automatizar rutinas y programar, los modelos disponibles hoy ya resuelven la mayoría de las tareas. Un modelo nuevo suele mejorar lo que ya funciona, no abrir una puerta que estaba cerrada.</p><p>Esperar el próximo lanzamiento para empezar suele ser solo una forma de postergar.</p><h2>Qué cambia en seguridad</h2><p>Quienes ya saben atacar sistemas empiezan a usar IA para automatizarlo mejor: buscar fallas en muchos sitios a la vez, redactar mensajes de estafa más convincentes y probar contraseñas y configuraciones incorrectas a gran escala.</p><p>Por otro lado, muchas empresas publican aplicaciones creadas con ayuda de IA sin entender por completo lo que contienen. Esa combinación aumenta el riesgo.</p><h2>Dónde están los puntos débiles</h2><p>Los problemas más comunes son sencillos: claves de acceso olvidadas en el código, sistemas sin actualizar, cuentas sin verificación en dos pasos y permisos demasiado amplios para agentes y conectores.</p><p>Nada de eso requiere un modelo nuevo para corregirse. Requiere tiempo, una lista y disciplina.</p><h2>Cómo repartir la atención</h2><p>Una distribución razonable es reservar un tiempo fijo de la semana para la protección: revisar accesos, actualizar sistemas y probar copias de seguridad. Cada revisión debe hacerse solo en sistemas propios o con autorización por escrito del dueño.</p><p>El resto del tiempo sigue dedicado a construir y seguir los lanzamientos, sin apuro.</p>
-  <div class="ex"><small>Un ejemplo</small>Imagina una pequeña oficina contable que creó con IA un portal para que sus clientes envíen documentos. En vez de cambiar de modelo, el socio dedica una tarde a revisar quién tiene acceso al portal, activa la verificación en dos pasos y le pide al asistente que busque claves expuestas en el código. Encuentra una contraseña antigua guardada en un archivo y la cambia.</div>
-  <div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>Entusiasma menos</h4><ul><li>Otro modelo nuevo</li><li>Pequeña mejora frente al actual</li></ul></div><div class="col alerta" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✗</span>Preocupa más</h4><ul><li>Ataques a gran escala</li><li>Aplicaciones lanzadas sin entenderlas</li><li>Empresas sin protección</li></ul></div></div></div>
-  <div class="lbl">En la práctica</div><ol class="passos"><li>Haz una lista de todo lo que ya publicaste o automatizaste con IA.</li><li>Revisa quiénes y qué agentes tienen acceso a cada sistema, y reduce los permisos que sobren.</li><li>Activa la verificación en dos pasos en las cuentas importantes.</li><li>Busca claves y contraseñas guardadas en el código y cambia las que encuentres.</li><li>Prueba que las copias de seguridad realmente se puedan restaurar.</li><li>Reserva un horario fijo de la semana para repetir esta revisión.</li></ol>
-  <div class="lbl">Errores comunes</div><ul class="erros"><li>Cambiar de modelo con la esperanza de resolver un problema de proceso: el riesgo sigue siendo el mismo.</li><li>Creer que un sistema pequeño no es un objetivo: los ataques automatizados no eligen según el tamaño.</li><li>Probar la seguridad de sistemas ajenos sin autorización por escrito: es ilegal, aunque tengas buenas intenciones.</li></ul>
-  <div class="lbl">Para recordar</div><ul class="pontos"><li>Los modelos actuales ya resuelven muchas tareas.</li><li>Los ataques automatizados crecen más rápido que la protección.</li><li>Proteger lo que ya existe se volvió una prioridad.</li></ul>
-  <div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">auditoria-seguranca</span><span class="ds">Script de solo lectura que prueba las conexiones de tu servidor frente a fallas recientes.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">blinda-site</span><span class="ds">La seguridad del sitio desde adentro: diagnóstico, plan, respaldo y simulación.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">LOOP-R Engenharia 4 · Segurança do loop autônomo</span><span class="ds">Permisos por etapa, inyección a través del contenido leído y barreras para agentes.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p>
-  <nav class="pn" aria-label="Preguntas"><a class="pv" href="../q03/"><small>← Pregunta anterior</small>Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal?</a><a class="nx" href="../q05/"><small>Pregunta siguiente →</small>¿Dónde están las oportunidades para quienes venden servicios de IA?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Preguntas</a><span class="lang"><a href="../../../p/q04/">PT</a><a href="../../../en/p/q04/">EN</a><a class="on" href="../../../es/p/q04/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q04">← Todas las preguntas</a><br><span class="chip">Pregunta 04 · 🧭 Próximos meses y consultoría</span><h1>En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?</h1><div class="curta"><small>Respuesta breve</small>La seguridad preocupa más que el entusiasmo por el próximo modelo.</div><figure><img src="../../../assets/img/q04.jpg" alt="Ilustración de la pregunta 4: En los próximos seis meses, ¿a qué hay que prestar más atención: a los nuevos modelos o a otra cosa?" width="1280" height="720"></figure><p class="intro">Cada mes aparece un modelo nuevo, y es fácil gastar tiempo comparando cuál es mejor. Para quienes ya usan IA en el trabajo, la pregunta más útil para los próximos meses es otra: ¿lo que ya construiste está protegido?</p><div class="lbl">La respuesta</div><p>La capacidad actual de los modelos ya alcanza para mucho trabajo útil. El punto de atención es otro: quienes ya saben atacar sistemas empiezan a hacerlo con más automatización y a una escala mucho mayor.</p><p>Al mismo tiempo, las empresas siguen lanzando aplicaciones que no entienden por completo.</p><p>Por eso tiene sentido dedicar más tiempo a proteger lo que ya se construyó, ayudar a las empresas a reconocer sus riesgos y preparar el propio negocio para un entorno más difícil.</p><h2>Los modelos actuales ya son suficientes</h2><p>Para resumir, escribir, analizar hojas de cálculo, automatizar rutinas y programar, los modelos disponibles hoy ya resuelven la mayoría de las tareas. Un modelo nuevo suele mejorar lo que ya funciona, no abrir una puerta que estaba cerrada.</p><p>Esperar el próximo lanzamiento para empezar suele ser solo una forma de postergar.</p><h2>Qué cambia en seguridad</h2><p>Quienes ya saben atacar sistemas empiezan a usar IA para automatizarlo mejor: buscar fallas en muchos sitios a la vez, redactar mensajes de estafa más convincentes y probar contraseñas y configuraciones incorrectas a gran escala.</p><p>Por otro lado, muchas empresas publican aplicaciones creadas con ayuda de IA sin entender por completo lo que contienen. Esa combinación aumenta el riesgo.</p><h2>Dónde están los puntos débiles</h2><p>Los problemas más comunes son sencillos: claves de acceso olvidadas en el código, sistemas sin actualizar, cuentas sin verificación en dos pasos y permisos demasiado amplios para agentes y conectores.</p><p>Nada de eso requiere un modelo nuevo para corregirse. Requiere tiempo, una lista y disciplina.</p><h2>Cómo repartir la atención</h2><p>Una distribución razonable es reservar un tiempo fijo de la semana para la protección: revisar accesos, actualizar sistemas y probar copias de seguridad. Cada revisión debe hacerse solo en sistemas propios o con autorización por escrito del dueño.</p><p>El resto del tiempo sigue dedicado a construir y seguir los lanzamientos, sin apuro.</p><div class="ex"><small>Un ejemplo</small>Imagina una pequeña oficina contable que creó con IA un portal para que sus clientes envíen documentos. En vez de cambiar de modelo, el socio dedica una tarde a revisar quién tiene acceso al portal, activa la verificación en dos pasos y le pide al asistente que busque claves expuestas en el código. Encuentra una contraseña antigua guardada en un archivo y la cambia.</div><div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col neutro" data-i style="--i:0"><h4><span class="t" aria-hidden="true">•</span>Entusiasma menos</h4><ul><li>Otro modelo nuevo</li><li>Pequeña mejora frente al actual</li></ul></div><div class="col alerta" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✗</span>Preocupa más</h4><ul><li>Ataques a gran escala</li><li>Aplicaciones lanzadas sin entenderlas</li><li>Empresas sin protección</li></ul></div></div></div><div class="lbl">En la práctica</div><ol class="passos"><li>Haz una lista de todo lo que ya publicaste o automatizaste con IA.</li><li>Revisa quiénes y qué agentes tienen acceso a cada sistema, y reduce los permisos que sobren.</li><li>Activa la verificación en dos pasos en las cuentas importantes.</li><li>Busca claves y contraseñas guardadas en el código y cambia las que encuentres.</li><li>Prueba que las copias de seguridad realmente se puedan restaurar.</li><li>Reserva un horario fijo de la semana para repetir esta revisión.</li></ol><div class="lbl">Errores comunes</div><ul class="erros"><li>Cambiar de modelo con la esperanza de resolver un problema de proceso: el riesgo sigue siendo el mismo.</li><li>Creer que un sistema pequeño no es un objetivo: los ataques automatizados no eligen según el tamaño.</li><li>Probar la seguridad de sistemas ajenos sin autorización por escrito: es ilegal, aunque tengas buenas intenciones.</li></ul><div class="lbl">Para recordar</div><ul class="pontos"><li>Los modelos actuales ya resuelven muchas tareas.</li><li>Los ataques automatizados crecen más rápido que la protección.</li><li>Proteger lo que ya existe se volvió una prioridad.</li></ul><div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">auditoria-seguranca</span><span class="ds">Script de solo lectura que prueba las conexiones de tu servidor frente a fallas recientes.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">blinda-site</span><span class="ds">La seguridad del sitio desde adentro: diagnóstico, plan, respaldo y simulación.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">LOOP-R Engenharia 4 · Segurança do loop autônomo</span><span class="ds">Permisos por etapa, inyección a través del contenido leído y barreras para agentes.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p><nav class="pn" aria-label="Preguntas"><a class="pv" href="../q03/"><small>← Pregunta anterior</small>Con aplicaciones de escritorio tan buenas, ¿cuándo sigue valiendo la pena usar la terminal?</a><a class="nx" href="../q05/"><small>Pregunta siguiente →</small>¿Dónde están las oportunidades para quienes venden servicios de IA?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura? — IA en la práctica</title>
-<meta name="description" content="No: un flujo de seguridad aprobado por el proveedor y un modelo al que le quitaron las barreras son cosas distintas.">
-<meta property="og:title" content="¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura? — IA en la práctica">
-<meta property="og:description" content="No: un flujo de seguridad aprobado por el proveedor y un modelo al que le quitaron las barreras son cosas distintas.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="es"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura? — IA en la práctica</title><meta name="description" content="No: un flujo de seguridad aprobado por el proveedor y un modelo al que le quitaron las barreras son cosas distintas."><meta property="og:title" content="¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura? — IA en la práctica"><meta property="og:description" content="No: un flujo de seguridad aprobado por el proveedor y un modelo al que le quitaron las barreras son cosas distintas."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Preguntas</a>
-    <span class="lang"><a href="../../../p/q18/">PT</a><a href="../../../en/p/q18/">EN</a><a class="on" href="../../../es/p/q18/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q18">← Todas las preguntas</a><br>
-  <span class="chip">Pregunta 18 · 🧠 Acceso a modelos y modelos locales</span>
-  <h1>¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura?</h1>
-  <div class="curta"><small>Respuesta breve</small>No: un flujo de seguridad aprobado por el proveedor y un modelo al que le quitaron las barreras son cosas distintas.</div>
-  <figure><img src="../../../assets/img/q18.jpg" alt="Ilustración de la pregunta 18: ¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura?" width="1280" height="720"></figure>
-  <p class="intro">Quienes trabajan en seguridad a veces necesitan respuestas que un asistente común rechaza. Hay dos caminos para obtenerlas, con riesgos y responsabilidades muy diferentes.</p>
-  <div class="lbl">La respuesta</div><p>Algunos proveedores de IA tienen programas para profesionales de seguridad: te identificas, explicas el trabajo y el proveedor habilita un uso más amplio, con reglas y supervisión. Un modelo al que le quitaron las barreras no ofrece nada de eso.</p><p>En el trabajo defensivo, deja claro qué es tuyo, qué autorizó el cliente y qué estás probando. No esperes que el proveedor adivine el contexto de una solicitud ambigua.</p><p>Una diferencia práctica: en el programa del proveedor, pagas por el uso y el proveedor se encarga del alojamiento; el modelo propio lo alojas y mantienes tú.</p>
-  <h2>Qué ofrece un programa</h2><p>En un programa de ciberseguridad, el proveedor sabe quién eres y en qué trabajas. A cambio, permite respuestas más técnicas para tareas defensivas, como analizar una falla o revisar código vulnerable.</p><p>Siguen existiendo reglas, registros de uso y la posibilidad de que revisen el acceso. Esto también te protege: queda constancia de que el uso fue legítimo.</p><h2>Qué cambia al quitar las restricciones</h2><p>Un modelo sin restricciones (una versión modificada para que no rechace solicitudes) responde cualquier cosa, incluso si se equivoca, y con seguridad. No hay nadie del otro lado que revise el contexto.</p><p>Toda la responsabilidad queda en quien ejecuta el modelo: qué pidió, dónde lo usó y qué salió mal. Úsalo solo en sistemas propios o con autorización por escrito.</p><h2>El contexto por escrito evita rechazos</h2><p>Muchas solicitudes se rechazan porque parecen ataques. Ayuda decir de quién es el sistema, cuál es el alcance autorizado y cuál es el objetivo, por ejemplo, corregir o detectar una falla.</p><p>Guardar la autorización del cliente y el alcance acordado es una práctica básica de esta área, con o sin IA.</p><h2>Costo y funcionamiento</h2><p>En un programa, pagas por el uso y el proveedor se encarga de los servidores, las actualizaciones y el rendimiento. Con un modelo propio, necesitas una computadora, mantenimiento y controlar quién tiene acceso. La elección depende del volumen de uso, la sensibilidad de los datos y el equipo disponible.</p>
-  <div class="ex"><small>Un ejemplo</small>Una empresa contrata a un profesional para probar su propio sistema de pagos. Usa el programa del proveedor, describe el alcance autorizado en la solicitud y guarda el contrato. Cuando necesita analizar datos que no pueden salir de la empresa, ejecuta un modelo local dentro de la red del cliente, con autorización por escrito para hacerlo.</div>
-  <div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col bom" data-i style="--i:0"><h4><span class="t" aria-hidden="true">✓</span>Programa del proveedor</h4><ul><li>Aprobado y con reglas</li><li>Contexto declarado</li><li>Autorización del cliente</li></ul></div><div class="col alerta" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✗</span>Modelo sin barreras</h4><ul><li>Restricciones eliminadas</li><li>Sin supervisión</li><li>Mayor riesgo</li></ul></div></div></div>
-  <div class="lbl">En la práctica</div><ol class="passos"><li>Comprueba si el proveedor que ya usas tiene un programa para profesionales de seguridad.</li><li>Reúne la documentación de tu trabajo y las autorizaciones de los clientes antes de solicitar acceso.</li><li>En cada solicitud, indica de quién es el sistema, el alcance y el objetivo defensivo.</li><li>Guarda el registro de las conversaciones relacionadas con cada trabajo.</li><li>Usa un modelo local sin restricciones solo en un entorno propio o autorizado, separado del resto.</li></ol>
-  <div class="lbl">Errores comunes</div><ul class="erros"><li>Creer que un modelo sin restricciones es más preciso: puede equivocarse con la misma seguridad.</li><li>Probar un sistema ajeno sin autorización por escrito: es un delito, con o sin IA.</li><li>Ocultar el contexto para evitar un rechazo: una solicitud ambigua genera más bloqueos y menos confianza.</li></ul>
-  <div class="lbl">Para recordar</div><ul class="pontos"><li>Programa aprobado ≠ modelo sin barreras.</li><li>El contexto y la autorización siempre deben ser explícitos.</li><li>En el programa, el proveedor se encarga de la operación.</li></ul>
-  <div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">ia-sem-censura-defensiva</span><span class="ds">Las tres opciones (proveedor, local, nube) y las reglas de alcance de cada una.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">LOOP-R Engenharia 4 · Segurança do loop autônomo</span><span class="ds">Permisos y barreras para quienes ponen a agentes a probar sistemas.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p>
-  <nav class="pn" aria-label="Preguntas"><a class="pv" href="../q17/"><small>← Pregunta anterior</small>¿Cómo mantener actualizados un servidor MCP y una CLI cuando cambia la API?</a><a class="nx" href="../q19/"><small>Pregunta siguiente →</small>¿Todavía vale la pena aprender a construir un modelo desde cero?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> IA en la práctica</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Preguntas</a><span class="lang"><a href="../../../p/q18/">PT</a><a href="../../../en/p/q18/">EN</a><a class="on" href="../../../es/p/q18/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q18">← Todas las preguntas</a><br><span class="chip">Pregunta 18 · 🧠 Acceso a modelos y modelos locales</span><h1>¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura?</h1><div class="curta"><small>Respuesta breve</small>No: un flujo de seguridad aprobado por el proveedor y un modelo al que le quitaron las barreras son cosas distintas.</div><figure><img src="../../../assets/img/q18.jpg" alt="Ilustración de la pregunta 18: ¿Tener acceso a un programa de ciberseguridad de un proveedor equivale a usar un modelo sin censura?" width="1280" height="720"></figure><p class="intro">Quienes trabajan en seguridad a veces necesitan respuestas que un asistente común rechaza. Hay dos caminos para obtenerlas, con riesgos y responsabilidades muy diferentes.</p><div class="lbl">La respuesta</div><p>Algunos proveedores de IA tienen programas para profesionales de seguridad: te identificas, explicas el trabajo y el proveedor habilita un uso más amplio, con reglas y supervisión. Un modelo al que le quitaron las barreras no ofrece nada de eso.</p><p>En el trabajo defensivo, deja claro qué es tuyo, qué autorizó el cliente y qué estás probando. No esperes que el proveedor adivine el contexto de una solicitud ambigua.</p><p>Una diferencia práctica: en el programa del proveedor, pagas por el uso y el proveedor se encarga del alojamiento; el modelo propio lo alojas y mantienes tú.</p><h2>Qué ofrece un programa</h2><p>En un programa de ciberseguridad, el proveedor sabe quién eres y en qué trabajas. A cambio, permite respuestas más técnicas para tareas defensivas, como analizar una falla o revisar código vulnerable.</p><p>Siguen existiendo reglas, registros de uso y la posibilidad de que revisen el acceso. Esto también te protege: queda constancia de que el uso fue legítimo.</p><h2>Qué cambia al quitar las restricciones</h2><p>Un modelo sin restricciones (una versión modificada para que no rechace solicitudes) responde cualquier cosa, incluso si se equivoca, y con seguridad. No hay nadie del otro lado que revise el contexto.</p><p>Toda la responsabilidad queda en quien ejecuta el modelo: qué pidió, dónde lo usó y qué salió mal. Úsalo solo en sistemas propios o con autorización por escrito.</p><h2>El contexto por escrito evita rechazos</h2><p>Muchas solicitudes se rechazan porque parecen ataques. Ayuda decir de quién es el sistema, cuál es el alcance autorizado y cuál es el objetivo, por ejemplo, corregir o detectar una falla.</p><p>Guardar la autorización del cliente y el alcance acordado es una práctica básica de esta área, con o sin IA.</p><h2>Costo y funcionamiento</h2><p>En un programa, pagas por el uso y el proveedor se encarga de los servidores, las actualizaciones y el rendimiento. Con un modelo propio, necesitas una computadora, mantenimiento y controlar quién tiene acceso. La elección depende del volumen de uso, la sensibilidad de los datos y el equipo disponible.</p><div class="ex"><small>Un ejemplo</small>Una empresa contrata a un profesional para probar su propio sistema de pagos. Usa el programa del proveedor, describe el alcance autorizado en la solicitud y guarda el contrato. Cuando necesita analizar datos que no pueden salir de la empresa, ejecuta un modelo local dentro de la red del cliente, con autorización por escrito para hacerlo.</div><div class="diag"><div class="dt">La idea en una imagen</div><div class="dc c2"><div class="col bom" data-i style="--i:0"><h4><span class="t" aria-hidden="true">✓</span>Programa del proveedor</h4><ul><li>Aprobado y con reglas</li><li>Contexto declarado</li><li>Autorización del cliente</li></ul></div><div class="col alerta" data-i style="--i:1"><h4><span class="t" aria-hidden="true">✗</span>Modelo sin barreras</h4><ul><li>Restricciones eliminadas</li><li>Sin supervisión</li><li>Mayor riesgo</li></ul></div></div></div><div class="lbl">En la práctica</div><ol class="passos"><li>Comprueba si el proveedor que ya usas tiene un programa para profesionales de seguridad.</li><li>Reúne la documentación de tu trabajo y las autorizaciones de los clientes antes de solicitar acceso.</li><li>En cada solicitud, indica de quién es el sistema, el alcance y el objetivo defensivo.</li><li>Guarda el registro de las conversaciones relacionadas con cada trabajo.</li><li>Usa un modelo local sin restricciones solo en un entorno propio o autorizado, separado del resto.</li></ol><div class="lbl">Errores comunes</div><ul class="erros"><li>Creer que un modelo sin restricciones es más preciso: puede equivocarse con la misma seguridad.</li><li>Probar un sistema ajeno sin autorización por escrito: es un delito, con o sin IA.</li><li>Ocultar el contexto para evitar un rechazo: una solicitud ambigua genera más bloqueos y menos confianza.</li></ul><div class="lbl">Para recordar</div><ul class="pontos"><li>Programa aprobado ≠ modelo sin barreras.</li><li>El contexto y la autorización siempre deben ser explícitos.</li><li>En el programa, el proveedor se encarga de la operación.</li></ul><div class="lbl">Proyectos y cursos ARCKHÉ sobre este tema</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Proyecto</span><span><span class="nm">ia-sem-censura-defensiva</span><span class="ds">Las tres opciones (proveedor, local, nube) y las reglas de alcance de cada una.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">LOOP-R Engenharia 4 · Segurança do loop autônomo</span><span class="ds">Permisos y barreras para quienes ponen a agentes a probar sistemas.</span></span></a></li></ul><p class="rel-nota">Algunos de estos materiales están en portugués.</p><nav class="pn" aria-label="Preguntas"><a class="pv" href="../q17/"><small>← Pregunta anterior</small>¿Cómo mantener actualizados un servidor MCP y una CLI cuando cambia la API?</a><a class="nx" href="../q19/"><small>Pregunta siguiente →</small>¿Todavía vale la pena aprender a construir un modelo desde cero?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">IA en la práctica · Contenido abierto y gratuito de Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

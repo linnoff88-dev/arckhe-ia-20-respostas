@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Is there still a market for selling a custom “AI operating system”? — AI in Practice</title>
-<meta name="description" content="There might be, but “it&#x27;s a system with AI” isn&#x27;t enough to convince anyone.">
-<meta property="og:title" content="Is there still a market for selling a custom “AI operating system”? — AI in Practice">
-<meta property="og:description" content="There might be, but “it&#x27;s a system with AI” isn&#x27;t enough to convince anyone.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="en"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Is there still a market for selling a custom “AI operating system”? — AI in Practice</title><meta name="description" content="There might be, but “it&#x27;s a system with AI” isn&#x27;t enough to convince anyone."><meta property="og:title" content="Is there still a market for selling a custom “AI operating system”? — AI in Practice"><meta property="og:description" content="There might be, but “it&#x27;s a system with AI” isn&#x27;t enough to convince anyone."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Questions</a>
-    <span class="lang"><a href="../../../p/q16/">PT</a><a class="on" href="../../../en/p/q16/">EN</a><a href="../../../es/p/q16/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q16">← All questions</a><br>
-  <span class="chip">Question 16 · 🧩 Custom AI systems</span>
-  <h1>Is there still a market for selling a custom “AI operating system”?</h1>
-  <div class="curta"><small>Short answer</small>There might be, but “it&#x27;s a system with AI” isn&#x27;t enough to convince anyone.</div>
-  <figure><img src="../../../assets/img/q16.jpg" alt="Illustration for question 16: Is there still a market for selling a custom “AI operating system”?" width="1280" height="720"></figure>
-  <p class="intro">Many people who have learned to build agents and automations think about packaging them as a custom product for companies. The question is whether anyone will buy it, and why.</p>
-  <div class="lbl">The answer</div><p>The company may already have a tool that meets all its needs. Saying your version is more customizable may not make a difference to them.</p><p>A foundational business system gives people something to build on—it doesn&#x27;t promise that every company needs someone to install that exact thing.</p><p>The offer is stronger as part of a broader service: understand the business, find what&#x27;s missing, and deliver the system if it solves that problem. Another feature on its own doesn&#x27;t create demand.</p>
-  <h2>Buyers want results</h2><p>A manager isn’t looking for an AI system. They want to serve more customers with the same team, make fewer order mistakes, or close the books faster. If the conversation starts with technology, they have to figure out for themselves how it changes their day. Almost no one makes that effort.</p><p>So the right question isn’t whether there’s a market for the system, but whether there’s a problem expensive enough that someone will pay to solve it.</p><h2>The competitor is already installed</h2><p>Most companies already use spreadsheets, an ERP (business management system), a CRM (customer management system), or a paid AI assistant. Even if it’s imperfect, it already works and the team knows how to use it.</p><p>Switching has a cost: training people, migrating data, and taking on risk. Your solution needs to do much better to make that worthwhile. Being a little more customized rarely covers the cost of switching.</p><h2>Sell the assessment first</h2><p>The strongest approach is a service with several stages. First, you understand the process, measure where time or money is lost, and suggest an improvement. Only then do you bring in a tool, which could be your system, an off-the-shelf tool, or a simple integration.</p><p>That way you’re paid for understanding the business, which is harder to copy than code. The system is the result of the assessment, not the starting point.</p><h2>A foundation isn’t a product</h2><p>A foundational system with agents, memory, and connectors is great for helping you build faster. By itself, it isn’t something the client understands or wants to buy.</p><p>The value appears when that foundation becomes a narrow, clear solution, such as sorting orders for a specific industry, with results you can measure.</p>
-  <div class="ex"><small>An example</small>A consulting firm offers an AI operating system for accounting firms but can’t close contracts. It changes its approach: it spends two weeks measuring where the team loses hours and discovers the bottleneck is following up with clients for documents. It delivers just one agent that handles those follow-ups, shows the hours saved, and then sells the rest in stages.</div>
-  <div class="diag"><div class="dt">The idea in one image</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>Understand the business</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Find what&#x27;s missing</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Will the system solve it?</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Deliver it</div></div></div>
-  <div class="lbl">In practice</div><ol class="passos"><li>Choose a type of company and a process you know well.</li><li>Talk with a few managers and record how much the problem costs in time or money.</li><li>List what they already use and why it doesn’t solve the problem.</li><li>Offer a short assessment with a defined deliverable before talking about a system.</li><li>Deliver the smallest solution that solves the problem and measure before and after.</li><li>Use the measured result to make the case for the next step.</li></ol>
-  <div class="lbl">Common mistakes</div><ul class="erros"><li>Starting with the technical architecture: the client can’t evaluate it and loses interest.</li><li>Ignoring the tool the company already uses: it’s your real competitor.</li><li>Promising a system that does everything: an open-ended scope becomes a project without an end or a clear result.</li></ul>
-  <div class="lbl">Key takeaway</div><ul class="pontos"><li>A new feature doesn&#x27;t create demand.</li><li>Start with the business problem.</li><li>Bring in the system if it solves the problem.</li></ul>
-  <div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">AI Consultant — from label to results</span><span class="ds">Start with the business’s real constraint, not the system’s label.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Engenharia de Sistemas Operacionais de IA</span><span class="ds">After understanding the client’s problem: the six layers of an AI command center.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">os-agentes</span><span class="ds">A skill that guides you through building the foundation of an agent system, one layer at a time.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p>
-  <nav class="pn" aria-label="Questions"><a class="pv" href="../q15/"><small>← Previous question</small>How should you approach a company about potential security issues?</a><a class="nx" href="../q17/"><small>Next question →</small>How do you keep an MCP server and a CLI up to date when the API changes?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">AI in Practice · Free, open content from ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> AI in Practice</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Questions</a><span class="lang"><a href="../../../p/q16/">PT</a><a class="on" href="../../../en/p/q16/">EN</a><a href="../../../es/p/q16/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q16">← All questions</a><br><span class="chip">Question 16 · 🧩 Custom AI systems</span><h1>Is there still a market for selling a custom “AI operating system”?</h1><div class="curta"><small>Short answer</small>There might be, but “it&#x27;s a system with AI” isn&#x27;t enough to convince anyone.</div><figure><img src="../../../assets/img/q16.jpg" alt="Illustration for question 16: Is there still a market for selling a custom “AI operating system”?" width="1280" height="720"></figure><p class="intro">Many people who have learned to build agents and automations think about packaging them as a custom product for companies. The question is whether anyone will buy it, and why.</p><div class="lbl">The answer</div><p>The company may already have a tool that meets all its needs. Saying your version is more customizable may not make a difference to them.</p><p>A foundational business system gives people something to build on—it doesn&#x27;t promise that every company needs someone to install that exact thing.</p><p>The offer is stronger as part of a broader service: understand the business, find what&#x27;s missing, and deliver the system if it solves that problem. Another feature on its own doesn&#x27;t create demand.</p><h2>Buyers want results</h2><p>A manager isn’t looking for an AI system. They want to serve more customers with the same team, make fewer order mistakes, or close the books faster. If the conversation starts with technology, they have to figure out for themselves how it changes their day. Almost no one makes that effort.</p><p>So the right question isn’t whether there’s a market for the system, but whether there’s a problem expensive enough that someone will pay to solve it.</p><h2>The competitor is already installed</h2><p>Most companies already use spreadsheets, an ERP (business management system), a CRM (customer management system), or a paid AI assistant. Even if it’s imperfect, it already works and the team knows how to use it.</p><p>Switching has a cost: training people, migrating data, and taking on risk. Your solution needs to do much better to make that worthwhile. Being a little more customized rarely covers the cost of switching.</p><h2>Sell the assessment first</h2><p>The strongest approach is a service with several stages. First, you understand the process, measure where time or money is lost, and suggest an improvement. Only then do you bring in a tool, which could be your system, an off-the-shelf tool, or a simple integration.</p><p>That way you’re paid for understanding the business, which is harder to copy than code. The system is the result of the assessment, not the starting point.</p><h2>A foundation isn’t a product</h2><p>A foundational system with agents, memory, and connectors is great for helping you build faster. By itself, it isn’t something the client understands or wants to buy.</p><p>The value appears when that foundation becomes a narrow, clear solution, such as sorting orders for a specific industry, with results you can measure.</p><div class="ex"><small>An example</small>A consulting firm offers an AI operating system for accounting firms but can’t close contracts. It changes its approach: it spends two weeks measuring where the team loses hours and discovers the bottleneck is following up with clients for documents. It delivers just one agent that handles those follow-ups, shows the hours saved, and then sells the rest in stages.</div><div class="diag"><div class="dt">The idea in one image</div><div class="df"><div class="st" data-i style="--i:0"><b>1</b>Understand the business</div><div class="ar" data-i style="--i:1" aria-hidden="true"></div><div class="st" data-i style="--i:1"><b>2</b>Find what&#x27;s missing</div><div class="ar" data-i style="--i:2" aria-hidden="true"></div><div class="st" data-i style="--i:2"><b>3</b>Will the system solve it?</div><div class="ar" data-i style="--i:3" aria-hidden="true"></div><div class="st" data-i style="--i:3"><b>4</b>Deliver it</div></div></div><div class="lbl">In practice</div><ol class="passos"><li>Choose a type of company and a process you know well.</li><li>Talk with a few managers and record how much the problem costs in time or money.</li><li>List what they already use and why it doesn’t solve the problem.</li><li>Offer a short assessment with a defined deliverable before talking about a system.</li><li>Deliver the smallest solution that solves the problem and measure before and after.</li><li>Use the measured result to make the case for the next step.</li></ol><div class="lbl">Common mistakes</div><ul class="erros"><li>Starting with the technical architecture: the client can’t evaluate it and loses interest.</li><li>Ignoring the tool the company already uses: it’s your real competitor.</li><li>Promising a system that does everything: an open-ended scope becomes a project without an end or a clear result.</li></ul><div class="lbl">Key takeaway</div><ul class="pontos"><li>A new feature doesn&#x27;t create demand.</li><li>Start with the business problem.</li><li>Bring in the system if it solves the problem.</li></ul><div class="lbl">ARCKHÉ projects and courses about this</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">AI Consultant — from label to results</span><span class="ds">Start with the business’s real constraint, not the system’s label.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Course</span><span><span class="nm">Engenharia de Sistemas Operacionais de IA</span><span class="ds">After understanding the client’s problem: the six layers of an AI command center.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Project</span><span><span class="nm">os-agentes</span><span class="ds">A skill that guides you through building the foundation of an agent system, one layer at a time.</span></span></a></li></ul><p class="rel-nota">Some of these materials are in Portuguese.</p><nav class="pn" aria-label="Questions"><a class="pv" href="../q15/"><small>← Previous question</small>How should you approach a company about potential security issues?</a><a class="nx" href="../q17/"><small>Next question →</small>How do you keep an MCP server and a CLI up to date when the API changes?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">AI in Practice · Free, open content from Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>

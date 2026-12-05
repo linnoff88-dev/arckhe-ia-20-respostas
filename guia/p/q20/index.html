@@ -1,21 +1,39 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Qual tamanho de modelo local começar num Mac com 48 GB de RAM? — IA na Prática</title>
-<meta name="description" content="Comece por volta de 15 a 20 bilhões de parâmetros, para sobrar folga.">
-<meta property="og:title" content="Qual tamanho de modelo local começar num Mac com 48 GB de RAM? — IA na Prática">
-<meta property="og:description" content="Comece por volta de 15 a 20 bilhões de parâmetros, para sobrar folga.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
+<!DOCTYPE html><html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Qual tamanho de modelo local começar num Mac com 48 GB de RAM? — IA na Prática</title><meta name="description" content="Comece por volta de 15 a 20 bilhões de parâmetros, para sobrar folga."><meta property="og:title" content="Qual tamanho de modelo local começar num Mac com 48 GB de RAM? — IA na Prática"><meta property="og:description" content="Comece por volta de 15 a 20 bilhões de parâmetros, para sobrar folga."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#34d399;--bad:#f87171;color-scheme:dark}
-body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--pro:#b45309;--ok:#047857;--bad:#b91c1c;color-scheme:light}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93;--ok:#34d399;--bad:#f87171;color-scheme:dark}
+body.light{--bg:#0a0a14;--bg2:#14141f;--card:#fff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#6C67BD;--amb2:#6C67BD;--sky:#697B93;--ok:#047857;--bad:#b91c1c;color-scheme:light}
 body.light .hero .glow{opacity:.5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -31,8 +49,8 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
 nav .sep{color:var(--mut);opacity:.45}
 nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
-nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+
+nav .brandlinks{display:inline-flex;align-items:center;gap:6px}
 nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
 nav .links a.sec{color:var(--mut)}nav .links a.sec:hover{color:var(--txt)}
 .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
@@ -178,41 +196,7 @@ body.light .det .curta{background:#fff8d6;border-color:#f3d97a}
 .det .pn a:hover{border-color:var(--amb)}.det .pn a small{display:block;color:var(--mut);font-weight:400;font-size:.75rem;margin-bottom:.2em}
 .det .pn a.nx{text-align:right;grid-column:2}
 @media(max-width:560px){.det .pn{grid-template-columns:1fr}.det .pn a.nx{grid-column:1}}
-</style>
-</head>
-<body><nav><div class="wrap">
-  <a class="brand" href="../../#top"><span class="emoji">💬</span> IA na Prática</a>
-  <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a></span>
-  <div class="links">
-    <a class="sec" href="../../#rapido">Perguntas</a>
-    <span class="lang"><a class="on" href="../../p/q20/">PT</a><a href="../../en/p/q20/">EN</a><a href="../../es/p/q20/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</div></nav>
-<main class="det">
-  <a class="volta" href="../../#q20">← Todas as perguntas</a><br>
-  <span class="chip">Pergunta 20 · 🧠 Acesso a modelos e modelos locais</span>
-  <h1>Qual tamanho de modelo local começar num Mac com 48 GB de RAM?</h1>
-  <div class="curta"><small>Resposta curta</small>Comece por volta de 15 a 20 bilhões de parâmetros, para sobrar folga.</div>
-  <figure><img src="../../assets/img/q20.jpg" alt="Ilustraçêo da pergunta 20: Qual tamanho de modelo local começar num Mac com 48 GB de RAM?" width="1280" height="720"></figure>
-  <p class="intro">Rodar um modelo no próprio Mac dá privacidade e uso sem custo por pergunta. Mas escolher grande demais deixa tudo lento, e a conta de memória ajuda a acertar de primeira.</p>
-  <div class="lbl">A resposta</div><p>Parâmetros sêo os “números aprendidos” do modelo; quanto mais parâmetros, mais memória ele ocupa. Uma regra prática aproximada é reservar para o modelo cerca de metade da RAM — aqui, uns 24 GB. É uma regra conservadora para começar (o Mac até permite usar mais), nêo um limite técnico.</p><p>A conta: na versêo comprimida mais comum (quantizada em 4 bits), cada bilhêo de parâmetros ocupa por volta de 0,6 GB. Um modelo de 20 bilhões fica perto de 12 GB, e o resto dos 24 GB cobre a memória da conversa. O sistema e os outros programas continuam com a outra metade.</p><p>Nêo escolha de cara o maior modelo que cabe na máquina: com folga, o computador continua usável enquanto o modelo roda. Em Mac, procure a versêo MLX do modelo, feita para os chips da Apple.</p>
-  <h2>Memória unificada do Mac</h2><p>Nos Macs com chip da Apple, a memória é unificada: o processador e a parte gráfica usam a mesma RAM. Por isso os 48 GB servem para rodar o modelo, sem uma placa de vídeo separada.</p><p>Em compensaçêo, tudo disputa o mesmo espaço: modelo, navegador, programas abertos e o próprio sistema.</p><h2>Peso do modelo e da conversa</h2><p>O modelo ocupa memória de dois jeitos. O primeiro é o arquivo em si: em 4 bits, cerca de 0,6 GB por bilhêo de parâmetros. A quantizaçêo (compressêo dos números do modelo) em 8 bits ocupa perto do dobro, numa estimativa.</p><p>O segundo é o contexto (o quanto de conversa e documentos o modelo considera de uma vez). Quanto maior o texto colado, mais memória ele usa, além do arquivo.</p><h2>A conta, passo a passo</h2><p>Reserve cerca de metade da RAM: 24 GB. Um modelo de 20 bilhões em 4 bits ocupa uns 12 GB. Sobram uns 12 GB para o contexto, o que permite conversas longas e documentos médios sem aperto.</p><p>Um modelo bem maior até pode carregar, mas deixa pouca folga e o Mac pode ficar lento para o resto do trabalho.</p><h2>Ferramentas para começar</h2><p>O LM Studio e o Ollama baixam e rodam modelos com poucos cliques ou um comando. No Hugging Face (repositório público de modelos), procure versões MLX (formato otimizado para os chips da Apple) ou quantizadas em 4 bits. Teste com tarefas reais suas antes de decidir que o modelo serve.</p>
-  <div class="ex"><small>Um exemplo</small>Uma pessoa com Mac de 48 GB instala o LM Studio e baixa um modelo de cerca de 20 bilhões em versêo MLX de 4 bits. Usa para resumir contratos e responder e-mails, com o navegador e a planilha abertos ao mesmo tempo. Como o computador segue fluido, ela testa um modelo um pouco maior e compara a qualidade nas mesmas tarefas.</div>
-  <div class="diag"><div class="dt">A ideia em uma imagem</div><div class="db"><div class="br"><div class="l"><span>RAM do Mac</span><span>48 GB</span></div><div class="tr"><div class="fl" style="--i:0;--w:100%"></div></div></div><div class="br"><div class="l"><span>Reserva para o modelo (metade)</span><span>24 GB</span></div><div class="tr"><div class="fl" style="--i:1;--w:50%"></div></div></div><div class="br"><div class="l"><span>Modelo de 20 bi em 4 bits</span><span>12 GB</span></div><div class="tr"><div class="fl" style="--i:2;--w:25%"></div></div></div><div class="nota">O que sobra da reserva vai para a memória da conversa. Valores aproximados.</div></div></div>
-  <div class="lbl">Na prática</div><ol class="passos"><li>Veja quanto de memória o Mac usa hoje no seu trabalho normal, pelo Monitor de Atividade.</li><li>Instale o LM Studio ou o Ollama.</li><li>Baixe um modelo entre 15 e 20 bilhões de parâmetros em 4 bits, de preferência em versêo MLX.</li><li>Teste com três ou quatro tarefas reais e anote a qualidade e a velocidade.</li><li>Observe a pressêo de memória durante o uso, com seus programas abertos.</li><li>Só suba de tamanho se houver folga e a qualidade atual nêo bastar.</li></ol>
-  <div class="lbl">Erros comuns</div><ul class="erros"><li>Escolher o maior modelo que cabe: sobra pouca memória e o Mac fica lento.</li><li>Esquecer o contexto na conta: documentos longos consomem memória além do arquivo do modelo.</li><li>Julgar o modelo por um único teste: compare sempre nas suas tarefas reais.</li></ul>
-  <div class="lbl">Para guardar</div><ul class="pontos"><li>48 GB ÷ 2 ≈ 24 GB para o modelo.</li><li>4 bits: ~0,6 GB por bilhêo → 20 bi ≈ 12 GB.</li><li>No Mac, versêo MLX.</li></ul>
-  <div class="lbl">Projetos e cursos ARCKHÉ sobre isso</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Kit Local — o laboratório local</span><span class="ds">Simule quanto modelo cabe na sua memória antes de baixar.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Projeto</span><span><span class="nm">jarvis-local</span><span class="ds">Um assistente de voz 100% na sua máquina, com Ollama.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">CCOpen — Claude Code de graça ou por quase nada</span><span class="ds">Use um modelo local da sua máquina como motor do agente.</span></span></a></li></ul>
-  <nav class="pn" aria-label="Perguntas"><a class="pv" href="../q19/"><small>← Pergunta anterior</small>Ainda vale a pena aprender a construir um modelo do zero?</a></nav>
-</main>
-<footer><div class="wrap">
-  <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">IA na Prática · Conteúdo aberto e gratuito do ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
-</div></footer>
-<script>
+/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F7F4EC;--bg2:#EFEAD9;--card:#FFFFFF;--line:#E2DACB;--txt:#23201A;--mut:#6B6459;--amb:#6C67BD;--amb2:#AA85B1;--sky:#697B93}html[data-theme=sepia]{--bg:#F1E9D8;--bg2:#E9DFC8;--card:#FBF6E9;--line:#D9CBAE;--txt:#332A1C;--mut:#7C6A50;--amb:#6C67BD;--amb2:#AA85B1;--sky:#5A6E82}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito]{--read:54ch}html[data-line-width="70"],html[data-line-width=largo]{--read:66ch}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><nav><div class="wrap"><a class="brand" href="../../#top"><span class="emoji">💬</span> IA na Prática</a><span class="sep">|</span><span class="brandlinks"><a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">Arckhé</a></span><div class="links"><a class="sec" href="../../#rapido">Perguntas</a><span class="lang"><a class="on" href="../../p/q20/">PT</a><a href="../../en/p/q20/">EN</a><a href="../../es/p/q20/">ES</a></span><button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button><a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas" target="_blank" rel="noopener">GitHub</a></div></div></nav><main class="det"><a class="volta" href="../../#q20">← Todas as perguntas</a><br><span class="chip">Pergunta 20 · 🧠 Acesso a modelos e modelos locais</span><h1>Qual tamanho de modelo local começar num Mac com 48 GB de RAM?</h1><div class="curta"><small>Resposta curta</small>Comece por volta de 15 a 20 bilhões de parâmetros, para sobrar folga.</div><figure><img src="../../assets/img/q20.jpg" alt="Ilustração da pergunta 20: Qual tamanho de modelo local começar num Mac com 48 GB de RAM?" width="1280" height="720"></figure><p class="intro">Rodar um modelo no próprio Mac dá privacidade e uso sem custo por pergunta. Mas escolher grande demais deixa tudo lento, e a conta de memória ajuda a acertar de primeira.</p><div class="lbl">A resposta</div><p>Parâmetros são os “números aprendidos” do modelo; quanto mais parâmetros, mais memória ele ocupa. Uma regra prática aproximada é reservar para o modelo cerca de metade da RAM — aqui, uns 24 GB. É uma regra conservadora para começar (o Mac até permite usar mais), não um limite técnico.</p><p>A conta: na versão comprimida mais comum (quantizada em 4 bits), cada bilhão de parâmetros ocupa por volta de 0,6 GB. Um modelo de 20 bilhões fica perto de 12 GB, e o resto dos 24 GB cobre a memória da conversa. O sistema e os outros programas continuam com a outra metade.</p><p>Não escolha de cara o maior modelo que cabe na máquina: com folga, o computador continua usável enquanto o modelo roda. Em Mac, procure a versão MLX do modelo, feita para os chips da Apple.</p><h2>Memória unificada do Mac</h2><p>Nos Macs com chip da Apple, a memória é unificada: o processador e a parte gráfica usam a mesma RAM. Por isso os 48 GB servem para rodar o modelo, sem uma placa de vídeo separada.</p><p>Em compensação, tudo disputa o mesmo espaço: modelo, navegador, programas abertos e o próprio sistema.</p><h2>Peso do modelo e da conversa</h2><p>O modelo ocupa memória de dois jeitos. O primeiro é o arquivo em si: em 4 bits, cerca de 0,6 GB por bilhão de parâmetros. A quantização (compressão dos números do modelo) em 8 bits ocupa perto do dobro, numa estimativa.</p><p>O segundo é o contexto (o quanto de conversa e documentos o modelo considera de uma vez). Quanto maior o texto colado, mais memória ele usa, além do arquivo.</p><h2>A conta, passo a passo</h2><p>Reserve cerca de metade da RAM: 24 GB. Um modelo de 20 bilhões em 4 bits ocupa uns 12 GB. Sobram uns 12 GB para o contexto, o que permite conversas longas e documentos médios sem aperto.</p><p>Um modelo bem maior até pode carregar, mas deixa pouca folga e o Mac pode ficar lento para o resto do trabalho.</p><h2>Ferramentas para começar</h2><p>O LM Studio e o Ollama baixam e rodam modelos com poucos cliques ou um comando. No Hugging Face (repositório público de modelos), procure versões MLX (formato otimizado para os chips da Apple) ou quantizadas em 4 bits. Teste com tarefas reais suas antes de decidir que o modelo serve.</p><div class="ex"><small>Um exemplo</small>Uma pessoa com Mac de 48 GB instala o LM Studio e baixa um modelo de cerca de 20 bilhões em versão MLX de 4 bits. Usa para resumir contratos e responder e-mails, com o navegador e a planilha abertos ao mesmo tempo. Como o computador segue fluido, ela testa um modelo um pouco maior e compara a qualidade nas mesmas tarefas.</div><div class="diag"><div class="dt">A ideia em uma imagem</div><div class="db"><div class="br"><div class="l"><span>RAM do Mac</span><span>48 GB</span></div><div class="tr"><div class="fl" style="--i:0;--w:100%"></div></div></div><div class="br"><div class="l"><span>Reserva para o modelo (metade)</span><span>24 GB</span></div><div class="tr"><div class="fl" style="--i:1;--w:50%"></div></div></div><div class="br"><div class="l"><span>Modelo de 20 bi em 4 bits</span><span>12 GB</span></div><div class="tr"><div class="fl" style="--i:2;--w:25%"></div></div></div><div class="nota">O que sobra da reserva vai para a memória da conversa. Valores aproximados.</div></div></div><div class="lbl">Na prática</div><ol class="passos"><li>Veja quanto de memória o Mac usa hoje no seu trabalho normal, pelo Monitor de Atividade.</li><li>Instale o LM Studio ou o Ollama.</li><li>Baixe um modelo entre 15 e 20 bilhões de parâmetros em 4 bits, de preferência em versão MLX.</li><li>Teste com três ou quatro tarefas reais e anote a qualidade e a velocidade.</li><li>Observe a pressão de memória durante o uso, com seus programas abertos.</li><li>Só suba de tamanho se houver folga e a qualidade atual não bastar.</li></ol><div class="lbl">Erros comuns</div><ul class="erros"><li>Escolher o maior modelo que cabe: sobra pouca memória e o Mac fica lento.</li><li>Esquecer o contexto na conta: documentos longos consomem memória além do arquivo do modelo.</li><li>Julgar o modelo por um único teste: compare sempre nas suas tarefas reais.</li></ul><div class="lbl">Para guardar</div><ul class="pontos"><li>48 GB ÷ 2 ≈ 24 GB para o modelo.</li><li>4 bits: ~0,6 GB por bilhão → 20 bi ≈ 12 GB.</li><li>No Mac, versão MLX.</li></ul><div class="lbl">Projetos e cursos ARCKHÉ sobre isso</div><ul class="rel"><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">Kit Local — o laboratório local</span><span class="ds">Simule quanto modelo cabe na sua memória antes de baixar.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp projeto">Projeto</span><span><span class="nm">jarvis-local</span><span class="ds">Um assistente de voz 100% na sua máquina, com Ollama.</span></span></a></li><li><a href="https://linnoff88-dev.github.io/arckhe-ia-20-respostas/" target="_blank" rel="noopener"><span class="tp curso">Curso</span><span><span class="nm">CCOpen — Claude Code de graça ou por quase nada</span><span class="ds">Use um modelo local da sua máquina como motor do agente.</span></span></a></li></ul><nav class="pn" aria-label="Perguntas"><a class="pv" href="../q19/"><small>← Pergunta anterior</small>Ainda vale a pena aprender a construir um modelo do zero?</a></nav></main><footer><div class="wrap"><span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span><p style="margin-top:18px">IA na Prática · Conteúdo aberto e gratuito do Arckhé · <a href="https://github.com/linnoff88-dev/arckhe-ia-20-respostas">linnoff88-dev/ia-20-respostas</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a></p></div></footer><script>
 (function(){var K='ia-20-respostas-theme',b=document.body,t=document.getElementById('themeToggle');
 if(localStorage.getItem(K)==='light'){b.classList.add('light');t.textContent='☀️';}
 t.addEventListener('click',function(){var l=b.classList.toggle('light');t.textContent=l?'☀️':'🌙';localStorage.setItem(K,l?'light':'dark');});
@@ -220,6 +204,45 @@ var ds=document.querySelectorAll('.diag');
 if(!('IntersectionObserver' in window)){ds.forEach(function(d){d.classList.add('vis')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}})},{threshold:.25});
 ds.forEach(function(d){io.observe(d)});})();
-</script>
-</body>
-</html>
+</script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html>
