@@ -56,7 +56,7 @@ scripts/gerar-imagens.sh q21
 5. ⚙️ `python3 scripts/build.py` — monta as 3 páginas e as 60 páginas de explicação detalhada.
 6. ⚙️ `gerar-banner.sh` (skill projetos-landing-guia) — banners PT/EN/ES.
 7. 🧠 Conferir no navegador (360 px e desktop) e publicar: `git push` (GitHub Pages pelo Actions).
-8. 🧠 Portal (https://linnoff88-dev.github.io/arckhe-ia-20-respostas) e tópico no Telegram ARCKHÉ AI.IA.
+8. 🧠 Portal (https://linnoff88-dev.github.io/arckhe-ia-20-respostas/) e tópico no Telegram ARCKHÉ AI.IA.
 
 ---
 
